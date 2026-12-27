@@ -1,6 +1,4 @@
-from copy import deepcopy
 from pathlib import Path
-from tempfile import TemporaryDirectory
 from threading import Thread
 from unittest.mock import patch
 from urllib.request import Request, urlopen

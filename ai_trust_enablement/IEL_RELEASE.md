@@ -13,7 +13,7 @@ python3.12 -B -m ai_trust_enablement.iel_release setup
 python3.12 -B -m unittest ai_trust_enablement.iel_release_suite -v
 ```
 
-Setup prints the path to the pinned IEL checkout. Its `covariant/examples/applications/registry.json` contains synthetic sample contracts. The verifier operator controls the registry path and source contents. Set `AI_TRUST_IEL_REGISTRY` to its absolute path, and configure a private `AI_TRUST_API_TOKEN`. Run the existing server on loopback (see `AI_TRUST_HOST` and `AI_TRUST_PORT` in server.py). For CLI use, save an answer request as JSON with exactly two fields.
+Setup prints the path to the pinned IEL checkout. Its `covariant/examples/applications/registry.json` contains synthetic sample contracts. The verifier operator controls the registry path and source contents. Set `AI_TRUST_IEL_REGISTRY` to its absolute path, and configure a private `AI_TRUST_API_TOKEN`. Set `AI_TRUST_HOST=127.0.0.1` and `AI_TRUST_PORT=8080`, then run `python3.12 -B -m ai_trust_enablement.server`. The server defaults to all interfaces, so set the loopback host explicitly before using example evidence. For CLI use, save an answer request as JSON with exactly two fields.
 
 ```json
 {"claim_id":"grid-site","value":50}

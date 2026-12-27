@@ -9,10 +9,10 @@ import argparse
 import hashlib
 import json
 import os
-import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from time import sleep
 from urllib.request import urlopen
 
 MANIFEST = json.loads(Path(__file__).with_name("iel_sources.json").read_text())
@@ -45,8 +45,16 @@ def setup(checkout=None):
             if checkout:
                 data = (Path(checkout)/file).read_bytes()
             else:
-                with urlopen(f"https://raw.githubusercontent.com/Parveen117/IEL-Information-Entropy-Ledger/{REVISION}/{file}", timeout=45) as response:
-                    data=response.read(262145)
+                url=f"https://raw.githubusercontent.com/Parveen117/IEL-Information-Entropy-Ledger/{REVISION}/{file}"
+                for attempt in range(4):
+                    try:
+                        with urlopen(url, timeout=45) as response:
+                            data=response.read(262145)
+                        break
+                    except OSError:
+                        if attempt==3:
+                            raise
+                        sleep(2**attempt)
             target.write_bytes(data)
         verify(source)
         source.rename(root)
