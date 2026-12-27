@@ -6,6 +6,11 @@
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## AI we can trust with a reason
+
+Imagine a future in which an AI can explain why an answer is supported, show what is missing, and give the user a receipt to check. The [typed Covariant IEL release path](ai_trust_enablement/IEL_RELEASE.md) already implements this for registered exact numeric claims. Connect an independent source of observations and a declared question. The gate releases the value only when all compatible completions agree. Other answers ask for evidence, reject contradictions or request a source review. [Try the API and sample cases](ai_trust_enablement/IEL_RELEASE.md).
+
+
 <!-- GLOBAL_APPLICATIONS:START -->
 ## Applications: read alongside this README
 

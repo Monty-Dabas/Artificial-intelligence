@@ -24,3 +24,14 @@ jobs:
         run: python ai_trust_enablement/run_enablement_tests.py
       - name: Run batch evaluator
         run: python ai_trust_enablement/batch_evaluator.py --input ai_trust_enablement/sample_cases.jsonl --output ai_trust_enablement/batch_certificates.jsonl --summary ai_trust_enablement/batch_summary.json
+
+  typed-iel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m ai_trust_enablement.iel_release setup
+      - run: python -B -m unittest ai_trust_enablement.iel_release_suite -v

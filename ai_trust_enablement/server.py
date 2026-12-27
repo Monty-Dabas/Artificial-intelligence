@@ -28,6 +28,7 @@ try:  # package execution
     from .topological_memory_operator import TopologicalMemoryOperator, TopologicalMemoryConfig
     from .release_controller import ReleaseController
     from .retrieval_resolution_engine import RetrievalResolutionEngine
+    from .iel_release import check as iel_check, unique as unique_json
     from .service_contract import SERVICE_NAME, SERVICE_VERSION, health_payload, version_payload
 except ImportError:  # direct script execution
     from ai_hallucination_recognition_engine import AIHallucinationRecognitionEngine, sha256_json
@@ -37,6 +38,7 @@ except ImportError:  # direct script execution
     from topological_memory_operator import TopologicalMemoryOperator, TopologicalMemoryConfig
     from release_controller import ReleaseController
     from retrieval_resolution_engine import RetrievalResolutionEngine
+    from iel_release import check as iel_check, unique as unique_json
     from service_contract import SERVICE_NAME, SERVICE_VERSION, health_payload, version_payload
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -111,6 +113,16 @@ class AITrustHandler(BaseHTTPRequestHandler):
             return
         try:
             payload = self._read_json_body()
+            if self.path == "/v1/evidence-release":
+                # Opt-in. Registry and verifier are operator configuration, never request fields.
+                registry = os.getenv("AI_TRUST_IEL_REGISTRY")
+                if not registry or not os.getenv("AI_TRUST_API_TOKEN"):
+                    json_response(self, HTTPStatus.SERVICE_UNAVAILABLE,
+                                  {"error":"typed_release_not_configured"})
+                    return
+                result = iel_check(payload, registry)
+                json_response(self, HTTPStatus.OK, result)
+                return
             if self.path == "/v1/evaluate":
                 result = self._handle_evaluate(payload)
                 json_response(self, HTTPStatus.OK, result)
@@ -178,7 +190,7 @@ class AITrustHandler(BaseHTTPRequestHandler):
             raise ValueError(f"request_body_too_large:max={max_body}")
         raw = self.rfile.read(content_length)
         try:
-            payload = json.loads(raw.decode("utf-8"))
+            payload = json.loads(raw.decode("utf-8"), object_pairs_hook=unique_json)
         except json.JSONDecodeError as exc:
             raise ValueError(f"invalid_json:{exc.msg}") from exc
         if not isinstance(payload, dict):

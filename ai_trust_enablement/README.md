@@ -1,5 +1,7 @@
 # AI Trust Enablement Walkthrough
 
+**[Evidence before action](IEL_RELEASE.md)** adds an opt-in, typed numeric release path. A registered fact travels with an exact Covariant IEL witness and replayable receipt. If evidence is missing, the system asks for it before releasing the value.
+
 This folder provides a deterministic implementation for evaluating generated answers against supplied context, classifying recognition residue, and producing machine-readable certificates and release-control actions.
 
 ## Files
