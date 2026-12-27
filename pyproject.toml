@@ -13,7 +13,11 @@ dependencies = []
 [tool.setuptools]
 packages = ["ai_trust_enablement"]
 
+[tool.setuptools.package-data]
+ai_trust_enablement = ["iel_sources.json"]
+
 [project.scripts]
+ai-trust-iel = "ai_trust_enablement.iel_release:main"
 ai-trust-evaluate = "ai_trust_enablement.ai_hallucination_recognition_engine:main"
 ai-trust-server = "ai_trust_enablement.server:run"
 ai-trust-batch = "ai_trust_enablement.batch_evaluator:main"

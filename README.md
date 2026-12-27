@@ -1,6 +1,6 @@
 # Recognition Null Kernel Engine (RNKE)
 
-**Company vision — Celextrix Private Limited:** [A coherence-based civilization — beyond the seam (27 cinematic scenes)](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). Imagine matter, energy, knowledge, intelligence and trust evolving together through a common relational foundation. A long-horizon cinematic vision reflecting the framework's scope, separate from demonstrated results.
+**Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
 **Start here — [Relational Science: science you can execute and challenge](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/RELATIONAL_SCIENCE.md).** The programme connects mathematical statements, executable verification, model discrimination and physical observations through retained relations. Evidence travels with the claim: declared assumptions, a runnable verifier, a replayable record and a condition that can reject it. [Try the IEL demonstration](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/main/relational_science_demo.py): two different histories produce the same final state, but their transition commitments differ and an unrehashed edit fails verification. Read the [applications and comparative results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) to understand how this architecture is tested across mathematics, AI, language, quantum simulation, thermodynamics and real-data analysis. Each evidence class has its own scope; a replay is not automatic validation of a physical law.
 
@@ -23,6 +23,11 @@
 
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
+
+## AI we can trust with a reason
+
+Imagine a future in which an AI can explain why an answer is supported, show what is missing, and give the user a receipt to check. The [typed Covariant IEL release path](ai_trust_enablement/IEL_RELEASE.md) already implements this for registered exact numeric claims. Connect an independent source of observations and a declared question. The gate releases the value only when all compatible completions agree. Other answers ask for evidence, reject contradictions or request a source review. [Try the API and sample cases](ai_trust_enablement/IEL_RELEASE.md).
+
 
 <!-- GLOBAL_APPLICATIONS:START -->
 ## Applications: read alongside this README
@@ -64,6 +69,11 @@ This Pāṇini-inspired [elision ledger](ai_trust_enablement/paninian_elision_le
 
 > **Research record:** [Dated snapshot, content hashes and archive links](RESEARCH_PROVENANCE.md) · [Canonical repository governance](GOVERNANCE.md). Cite the exact version used.
 
+
+## New external hallucination screening benchmark
+
+[20 December source-evidence audit and training](ai_trust_enablement/SOURCE_EVIDENCE_BENCHMARK.md) · [Python certificate](ai_trust_enablement/FEVER_SYMMETRIC_CERTIFICATE.json).
+A source-only regression closes one prompt-as-evidence failure in the standalone answer detector. Three small screening models were fitted on externally labelled FEVER Symmetric claim/evidence pairs (548 training, 200 calibration, 208 grouped test examples). The learned scores remain shadow-only: relation features achieve 63.94% binary accuracy versus 63.46% for lexical logistic, and none of the calibrated scorers reaches 90% precision among accepted test claims. The existing fusion comparator accepts only 1/208 with no observed false acceptance; low coverage is not general correctness. No LLM weights were fine-tuned and no autonomous release or universal hallucination solution is claimed. Use the recorded reproduction and independent validation gates.
 
 ## Artificial Intelligence Trust Enablement and Challenge Engine
 
