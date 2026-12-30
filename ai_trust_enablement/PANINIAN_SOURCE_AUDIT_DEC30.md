@@ -48,3 +48,10 @@ Do not change frozen certificate pins to achieve a pass. The canonical
 PG-RC adapter's 18 checks, including the 9 vs 14 fixed-context comparison
 (active-only comparator 7), belong to that grammar package, not to this AI
 benchmark. AI runtime, tests, and previous evidence are unchanged here.
+
+## Source inspection pins
+
+- [Legacy rule metadata](https://github.com/Monty-Dabas/Artificial-intelligence/blob/c45ad11c98686c3dd2f53f35e9e2372303f9d1f7/ai_trust_enablement/paninian_meta_engine.py)
+- [Historical certificate adapter](https://github.com/Monty-Dabas/Artificial-intelligence/blob/c45ad11c98686c3dd2f53f35e9e2372303f9d1f7/ai_trust_enablement/paninian_certificate_adapter.py)
+
+These pins make the identifier audit reviewable independently of future schema changes.
