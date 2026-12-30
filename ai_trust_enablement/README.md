@@ -1,5 +1,7 @@
 # AI Trust Enablement Walkthrough
 
+**[30 December — Pāṇinian recognition source audit](PANINIAN_SOURCE_AUDIT_DEC30.md).** Canonical grammar draft PG-RC links typed source-bound recognition and mantra paths. Legacy AI trace identifiers are not canonical sūtra citations; runtime/evidence migration is a separate review gate.
+
 **[Evidence before action](IEL_RELEASE.md)** adds an opt-in, typed numeric release path. A registered fact travels with an exact Covariant IEL witness and replayable receipt. If evidence is missing, the system asks for it before releasing the value.
 
 This folder provides a deterministic implementation for evaluating generated answers against supplied context, classifying recognition residue, and producing machine-readable certificates and release-control actions.
