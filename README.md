@@ -1,5 +1,7 @@
 # Recognition Null Kernel Engine (RNKE)
 
+**30 December archival update — [Zenodo source supplement](https://doi.org/10.5281/zenodo.25800958).** Separately pinned public PR #28 evidence planning, #30 Pāṇinian source audit and [draft #29 RDLC law discovery](https://github.com/Monty-Dabas/Artificial-intelligence/pull/29), with exact source files and certificates. Law discovery is a bounded advisory verifier experiment, not a production release authorization.
+
 **[30 December — Pāṇinian recognition source audit](ai_trust_enablement/PANINIAN_SOURCE_AUDIT_DEC30.md).** Canonical grammar draft PG-RC links typed source-bound recognition and mantra paths. Legacy AI trace identifiers are not canonical sūtra citations; runtime/evidence migration is a separate review gate.
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
