@@ -13,6 +13,9 @@
 <!-- RELATIONAL_INTELLIGENCE:END -->
 
 <!-- latest-research-navigation:start -->
+
+**[30 December — exact next-evidence planning](ai_trust_enablement/EVIDENCE_PLANNING.md).** Operator-only adapter to the merged IEL adaptive planner: the existing strict AI gate still blocks unsupported answers, but now a trusted catalog can identify a minimum sufficient follow-up or prove that the available observations cannot settle the claim. Three end-to-end test groups cover exact synthetic acquisition, blind catalogs and injection controls. Upstream matched conventional minimum-set comparison: 127/127; no measured raw-language improvement or general speed claim.
+
 **20 December 2026 — [latest verified and falsifiable research results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) (start here):**
 
 - **Relational Intelligence / model adequacy:** independent confirmation reduced false admissions from **3,623 to 1** in 4,096 materially off-model simulated quantum trials; matched conventional validation also admitted one, with extra measurements and lower coverage. [Exact counterexample, experiment and Python replay](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/6ef0bd9f2194867ad6c889739f1003a62233f003/applications/external_benchmarks/MODEL_ADEQUACY.md).

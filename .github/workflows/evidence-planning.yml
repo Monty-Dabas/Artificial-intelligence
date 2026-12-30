@@ -1,0 +1,32 @@
+name: Exact AI evidence planning
+on:
+  pull_request:
+    paths:
+      - 'ai_trust_enablement/evidence_planning.py'
+      - 'ai_trust_enablement/evidence_planning_suite.py'
+      - 'ai_trust_enablement/iel_release.py'
+      - 'ai_trust_enablement/iel_sources.json'
+      - '.github/workflows/evidence-planning.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/IEL-Information-Entropy-Ledger
+          ref: c8eeb86bef3bc694617f63fdf70eca21a29811f9
+          path: pinned-iel
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          AI_TRUST_ADAPTIVE_IEL_ROOT: ${{ github.workspace }}/pinned-iel
+        run: |
+          python -B -m unittest ai_trust_enablement.evidence_planning_suite
+          python -OB -m unittest ai_trust_enablement.evidence_planning_suite
