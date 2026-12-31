@@ -1,0 +1,25 @@
+name: Invariant and rational recognition laws
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact and optimized invariant replays
+        run: |
+          python -B -m ai_trust_enablement.law_discovery.invariant.replay
+          python -OB -m ai_trust_enablement.law_discovery.invariant.replay
+          python -B -m ai_trust_enablement.law_discovery.invariant.cli field > /tmp/invariant-field.json
+      - name: Exact and optimized rational replays
+        run: |
+          python -B -m ai_trust_enablement.law_discovery.rational.replay
+          python -OB -m ai_trust_enablement.law_discovery.rational.replay
+          python -B -m ai_trust_enablement.law_discovery.rational.cli --fixture scaled_radial --degree 2 > /tmp/rational-law.json

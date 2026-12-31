@@ -1,0 +1,1645 @@
+{
+  "damped": {
+    "basis_dimension": 13,
+    "degree": 3,
+    "full_wedge_replay_sha256": "d20e12ae3226e7a82aea54a9267e1c2d4a43690e828af681a7ecb2b9468e6a3c",
+    "monomials": 10,
+    "nondecomposable_count": 13,
+    "pairs": 45,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "proof_calls": 45,
+    "rank": 32,
+    "ratio_count": 0,
+    "ratio_examples": [],
+    "ratio_guards_checked": 0,
+    "rejected_examples": [
+      {
+        "expected": "3",
+        "law_index": 0,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          6,
+          1,
+          3
+        ]
+      },
+      {
+        "expected": "-2",
+        "law_index": 1,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "expected": "2",
+        "law_index": 2,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          7,
+          1,
+          4
+        ]
+      },
+      {
+        "expected": "1",
+        "law_index": 3,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          8,
+          1,
+          5
+        ]
+      }
+    ],
+    "source_sha256": "0594184e703dd3107ddb3398efda148c05c4e29ed6ca05536d694ac7812de2ae"
+  },
+  "implementation_sha256": {
+    "cli.py": "863fe2793244ca454fcea8752d49d6cb92dbaeb9bb03fd3cd889c97aeb161fc4",
+    "exterior.py": "250122af61421540799eb44058eb5be4bd32fd18b5396656dcd156e7b48fe5bc",
+    "replay.py": "f01503cd4bcf3e138e366b428bb90e132f093d42601f99e7b9a31b1d2ff46dbc"
+  },
+  "nambu": {
+    "basis_dimension": 9,
+    "degree": 2,
+    "full_wedge_replay_sha256": "05ae735827fa3eff35621e06dd23205b3f44a7a6085471e296eb6e24ce82e983",
+    "monomials": 10,
+    "nondecomposable_count": 6,
+    "pairs": 45,
+    "points": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "proof_calls": 45,
+    "rank": 36,
+    "ratio_count": 3,
+    "ratio_examples": [
+      {
+        "denominator": [
+          [
+            [
+              0,
+              2,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 0,
+        "numerator": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [],
+        "source_sha256": "3b4d30db30d42a5ca5ecaccf2dca66d7f04c95370b75f55da9e1a2cbaa17cb18",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 1,
+        "numerator": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [],
+        "source_sha256": "3b4d30db30d42a5ca5ecaccf2dca66d7f04c95370b75f55da9e1a2cbaa17cb18",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              0,
+              2
+            ],
+            "2"
+          ],
+          [
+            [
+              0,
+              2,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 8,
+        "numerator": [
+          [
+            [
+              0,
+              0,
+              2
+            ],
+            "-1"
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [],
+        "source_sha256": "3b4d30db30d42a5ca5ecaccf2dca66d7f04c95370b75f55da9e1a2cbaa17cb18",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      }
+    ],
+    "ratio_guards_checked": 81,
+    "rejected_examples": [
+      {
+        "expected": "1",
+        "law_index": 2,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          1,
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "expected": "1",
+        "law_index": 3,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          1,
+          5,
+          2,
+          4
+        ]
+      },
+      {
+        "expected": "1",
+        "law_index": 4,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          1,
+          4,
+          3,
+          6
+        ]
+      },
+      {
+        "expected": "1",
+        "law_index": 5,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          1,
+          6,
+          2,
+          8
+        ]
+      }
+    ],
+    "source_sha256": "3b4d30db30d42a5ca5ecaccf2dca66d7f04c95370b75f55da9e1a2cbaa17cb18"
+  },
+  "negative_controls": {
+    "forged_linear_zero_not_decomposable": {
+      "expected": "1",
+      "rank_two_prediction": "0",
+      "status": "NOT_DECOMPOSABLE",
+      "witness": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    "mutated_source_sha256": "2deeb789f7c969779aff4ccca5caf07d78c76809ebb0c7eb74f30ede19af0dfe",
+    "raw_only": {
+      "points": [
+        [
+          0,
+          0
+        ]
+      ],
+      "ratios": [],
+      "status": "PROVISIONAL",
+      "wedge_laws": []
+    },
+    "reciprocal_chart_overlap": 16,
+    "reciprocal_chart_singular": 9,
+    "source_mismatch_refused": true,
+    "stale_ratio_residual": [
+      [
+        [
+          1,
+          1
+        ],
+        "-1"
+      ]
+    ]
+  },
+  "quartic": {
+    "basis_dimension": 52,
+    "degree": 4,
+    "full_wedge_replay_sha256": "5e70ca8b96cad97e8681af3b8e499fbd41b9a011b3bac1d0a89d799d51c1a068",
+    "monomials": 15,
+    "nondecomposable_count": 51,
+    "pairs": 105,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "proof_calls": 105,
+    "rank": 53,
+    "ratio_count": 1,
+    "ratio_examples": [
+      {
+        "denominator": [
+          [
+            [
+              0,
+              2
+            ],
+            "2"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "2"
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 0,
+        "numerator": [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [],
+        "source_sha256": "25c469806d6c88396bcb58683b8618b052b1a3c4297567f1a89d1cbf32889369",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      }
+    ],
+    "ratio_guards_checked": 9,
+    "rejected_examples": [
+      {
+        "expected": "3",
+        "law_index": 1,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          6,
+          1,
+          3
+        ]
+      },
+      {
+        "expected": "1",
+        "law_index": 2,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "expected": "3",
+        "law_index": 3,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          6,
+          1,
+          5
+        ]
+      },
+      {
+        "expected": "2",
+        "law_index": 4,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          7,
+          1,
+          4
+        ]
+      }
+    ],
+    "source_sha256": "25c469806d6c88396bcb58683b8618b052b1a3c4297567f1a89d1cbf32889369"
+  },
+  "radial": {
+    "basis_dimension": 6,
+    "degree": 2,
+    "full_wedge_replay_sha256": "7ed22bd5e761315d581f4159c1e093a94f7f968e8315491227e8fc353dd914d3",
+    "monomials": 6,
+    "nondecomposable_count": 2,
+    "pairs": 15,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "proof_calls": 15,
+    "rank": 9,
+    "ratio_count": 4,
+    "ratio_examples": [
+      {
+        "denominator": [
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 0,
+        "numerator": [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "source_sha256": "420f5334b79795eeea6fce94cb1f7cc8dc6613b0f750d188e1c4eb0c7082a6c8",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              1,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 3,
+        "numerator": [
+          [
+            [
+              2,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              0,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "source_sha256": "420f5334b79795eeea6fce94cb1f7cc8dc6613b0f750d188e1c4eb0c7082a6c8",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 4,
+        "numerator": [
+          [
+            [
+              2,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              0,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "source_sha256": "420f5334b79795eeea6fce94cb1f7cc8dc6613b0f750d188e1c4eb0c7082a6c8",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 5,
+        "numerator": [
+          [
+            [
+              1,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              0,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "source_sha256": "420f5334b79795eeea6fce94cb1f7cc8dc6613b0f750d188e1c4eb0c7082a6c8",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      }
+    ],
+    "ratio_guards_checked": 36,
+    "rejected_examples": [
+      {
+        "expected": "1",
+        "law_index": 1,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          1,
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "expected": "1",
+        "law_index": 2,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          1,
+          5,
+          2,
+          4
+        ]
+      }
+    ],
+    "source_sha256": "420f5334b79795eeea6fce94cb1f7cc8dc6613b0f750d188e1c4eb0c7082a6c8"
+  },
+  "release_authorized": false,
+  "scaled_radial": {
+    "basis_dimension": 25,
+    "degree": 3,
+    "full_wedge_replay_sha256": "5f581f3d43d6b863bb614e1ac48f18474e3ec1f89558c40c5a63e7a6d0520ecb",
+    "monomials": 10,
+    "nondecomposable_count": 15,
+    "pairs": 45,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "proof_calls": 45,
+    "rank": 20,
+    "ratio_count": 10,
+    "ratio_examples": [
+      {
+        "denominator": [
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 0,
+        "numerator": [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              1,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 10,
+        "numerator": [
+          [
+            [
+              2,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 11,
+        "numerator": [
+          [
+            [
+              2,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 12,
+        "numerator": [
+          [
+            [
+              1,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "2"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              2,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 19,
+        "numerator": [
+          [
+            [
+              3,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "3"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              1,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 20,
+        "numerator": [
+          [
+            [
+              3,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "3"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              3
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 21,
+        "numerator": [
+          [
+            [
+              3,
+              0
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "3"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              1,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 22,
+        "numerator": [
+          [
+            [
+              2,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "3"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              3
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 23,
+        "numerator": [
+          [
+            [
+              2,
+              1
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "3"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      },
+      {
+        "denominator": [
+          [
+            [
+              0,
+              3
+            ],
+            "1"
+          ]
+        ],
+        "guard": "denominator != 0",
+        "law_index": 24,
+        "numerator": [
+          [
+            [
+              1,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "residual": [],
+        "shared_polynomial_cofactor": [
+          [
+            [
+              1,
+              0
+            ],
+            "3"
+          ]
+        ],
+        "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331",
+        "status": "PROVED_RATIONAL_INVARIANT"
+      }
+    ],
+    "ratio_guards_checked": 90,
+    "rejected_examples": [
+      {
+        "expected": "3",
+        "law_index": 1,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          6,
+          1,
+          3
+        ]
+      },
+      {
+        "expected": "3",
+        "law_index": 2,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          7,
+          1,
+          4
+        ]
+      },
+      {
+        "expected": "3",
+        "law_index": 3,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          8,
+          1,
+          5
+        ]
+      },
+      {
+        "expected": "3",
+        "law_index": 4,
+        "rank_two_prediction": "0",
+        "status": "NOT_DECOMPOSABLE",
+        "witness": [
+          0,
+          7,
+          2,
+          3
+        ]
+      }
+    ],
+    "source_sha256": "61827364b7ab10f01777174d55fd742c1cfc3b5404d025ee9ecbd2bd1f99b331"
+  },
+  "schema": "rational-recognition-law/1"
+}
