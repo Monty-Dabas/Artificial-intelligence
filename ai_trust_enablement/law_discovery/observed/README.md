@@ -87,3 +87,5 @@ trajectory are compatible. No physical law is uniquely identified.
   authorization.
 - Existing declared-source laboratory modules and frozen certificates
   are preserved. This is a new observation-facing entry point.
+
+For candidate discovery when no source library has yet been supplied, see [ORQ-1–8: source-free observed relations](../relations/README.md). Its sample-only quotient is complementary to, not a substitute for, the source and uncertainty gates above.
