@@ -1,0 +1,23 @@
+{
+  "category_order": [
+    "OBSERVATIONAL_CANDIDATES_ONLY",
+    "NORMALIZED_OUTER_CANDIDATES_ONLY",
+    "ALL_NONCONSTANT_CANDIDATES_EXCLUDED"
+  ],
+  "chronology_reconstructible": false,
+  "counts": [
+    3,
+    1,
+    1
+  ],
+  "matched_conventional_bytes": 16,
+  "physical_joules_measured": false,
+  "raw_payload_bytes": 24,
+  "relative_payload_bytes": 16,
+  "relative_rank": 2,
+  "release_authorized": false,
+  "schema": "crd-domain-checkpoint/1",
+  "shared_metadata_excluded": true,
+  "source_sha256": "40f371a7461cd00a09736635d35a6e8a347195f3daad287709b2446391713b5f",
+  "total": 5
+}
