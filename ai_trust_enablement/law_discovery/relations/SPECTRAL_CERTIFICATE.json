@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "r1_correct": {
+      "bank_rank": 6,
+      "nonzero_residuals": 0,
+      "pointwise_pass": true,
+      "samples": 6
+    },
+    "r1_wrong": {
+      "bank_rank": 6,
+      "nonzero_residuals": 6,
+      "pointwise_pass": false,
+      "samples": 6
+    },
+    "r2_correct": {
+      "bank_rank": 6,
+      "nonzero_residuals": 0,
+      "pointwise_pass": true,
+      "samples": 6
+    },
+    "r2_wrong": {
+      "bank_rank": 6,
+      "nonzero_residuals": 6,
+      "pointwise_pass": false,
+      "samples": 6
+    }
+  },
+  "limits": "Synthetic grouped rational observations, labels supplied; finite spectral audit is not law discovery, universal proof, generalization or neural compute saving.",
+  "negative_control": {
+    "additional_query_detects": true,
+    "pointwise_violations": 2,
+    "quarter_queries_all_zero": true
+  },
+  "source_sha256": "14121a50c20791a40eb2571609b8547a572f7a7a1c97a05e0e98fbdad6aaf767",
+  "status": "PASS"
+}
