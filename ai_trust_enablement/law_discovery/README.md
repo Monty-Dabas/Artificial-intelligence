@@ -26,3 +26,7 @@ and scope are documented in the theorem.
 ## Uncertainty-aware recognition extension (31 December)
 
 [UARL-1–8](uncertain/THEOREM.md) preserves compatible source sets, proves robust invariant kernels and an all-degree fixed-law obstruction, distinguishes parametric storage from fixed conservation, and selects measurements for target recognition. [Certificate](uncertain/CERTIFICATE.json) · [Example](uncertain/EXAMPLE.json). Exact rational interval contracts; no new foundational assumptions or unrestricted empirical law discovery.
+
+## Local field recognition and integrability extension (31 December)
+
+[LFRI-1–10](field/THEOREM.md) recovers formal PDE generators and exact local density/flux pairs, quotients total derivatives and extends finite KdV discovery by the classical all-order Riccati generating proof and a complete all-weight polynomial density classification. Complete all-degree heat, Airy, Burgers and viscous KdV classifications; explicit source-change refusal. [Certificate](field/CERTIFICATE.json) · [CLI](field/cli.py). Source models explicitly declared, no new foundation or unrestricted physical-law inference.
