@@ -34,3 +34,7 @@ and scope are documented in the theorem.
 ## Generalized field integrability discriminator (31 December)
 
 [GFID-1–9](integrability/THEOREM.md) upgrades the field discovery into a source-family classifier. Exact adaptive recovery of nonlinear coefficient f, complete normal form through derivative order two, a sharp f''' gate, symbolic function-jet certificate and seven fixture classifications and entire-catalogue inverse equivalence with a minimum complementary report theorem. [Certificate](integrability/CERTIFICATE.json) · [CLI](integrability/cli.py).
+
+## Run the integrated laboratory on a new mathematical source
+
+[Laboratory guide](lab/README.md) · [Four exact source profiles](lab/EXAMPLES.json) · [Integration certificate](lab/CERTIFICATE.json). One offline CLI over the new engines, with strict JSON source contracts, explicit refusal and provisional modes, source-bound output hashes and deterministic replay. Historical certificates are unchanged.
