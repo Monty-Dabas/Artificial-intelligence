@@ -1,6 +1,8 @@
 # Recognition Null Kernel Engine (RNKE)
 
-**30 December archival update — [Zenodo source supplement](https://doi.org/10.5281/zenodo.25800958).** Separately pinned public PR #28 evidence planning, #30 Pāṇinian source audit and [draft #29 RDLC law discovery](https://github.com/Monty-Dabas/Artificial-intelligence/pull/29), with exact source files and certificates. Law discovery is a bounded advisory verifier experiment, not a production release authorization.
+**[31 December — exact bounded AI law discovery](ai_trust_enablement/law_discovery/THEOREM.md).** From 60 raw training reports of the existing Pāṇinian verifier, recover four observable residuals, nine transformations and 28 nontrivial rewrites; all 36 operator pairs have contextual guards or distinguishing witnesses. [Chart-invariance and REE](ai_trust_enablement/law_discovery/AFFINE_REE.md): three trusted affine report charts preserve the catalogue; fixed repeated workload 1,023 vs 341 oracle calls, identical to conventional memoization. A changed edit port is detected; no universal law discovery, physical energy claim or release authority. [Replay certificate](ai_trust_enablement/law_discovery/AFFINE_REE_CERTIFICATE.json).
+
+**30 December archival update — [Zenodo source supplement](https://doi.org/10.5281/zenodo.25800958).** Separately pinned public PR #28 evidence planning, #30 Pāṇinian source audit and [RDLC law discovery #29](https://github.com/Monty-Dabas/Artificial-intelligence/pull/29), with exact source files and certificates. Law discovery is a bounded advisory verifier experiment, not a production release authorization.
 
 **[30 December — Pāṇinian recognition source audit](ai_trust_enablement/PANINIAN_SOURCE_AUDIT_DEC30.md).** Canonical grammar draft PG-RC links typed source-bound recognition and mantra paths. Legacy AI trace identifiers are not canonical sūtra citations; runtime/evidence migration is a separate review gate.
 

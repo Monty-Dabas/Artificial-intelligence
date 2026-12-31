@@ -1,0 +1,131 @@
+{
+  "chart_checks": [
+    {
+      "actual_oracle_calls": 1413,
+      "direct_reference_words": 1365,
+      "guards": {
+        "first_example_by_size": {
+          "0": {
+            "guard": [],
+            "u": "a",
+            "v": "b"
+          },
+          "1": {
+            "guard": [
+              "ac"
+            ],
+            "u": "ε",
+            "v": "ac"
+          },
+          "2": {
+            "guard": [
+              "a",
+              "ac"
+            ],
+            "u": "ε",
+            "v": "a"
+          }
+        },
+        "guard_size_histogram": {
+          "0": 16,
+          "1": 8,
+          "2": 12
+        },
+        "raw_context_checks": 576,
+        "unordered_distinct_operator_pairs": 36
+      },
+      "offset": "7/3",
+      "operators": 9,
+      "rank": 4,
+      "scale": "2"
+    },
+    {
+      "actual_oracle_calls": 1413,
+      "direct_reference_words": 1365,
+      "guards": {
+        "first_example_by_size": {
+          "0": {
+            "guard": [],
+            "u": "a",
+            "v": "b"
+          },
+          "1": {
+            "guard": [
+              "ac"
+            ],
+            "u": "ε",
+            "v": "ac"
+          },
+          "2": {
+            "guard": [
+              "a",
+              "ac"
+            ],
+            "u": "ε",
+            "v": "a"
+          }
+        },
+        "guard_size_histogram": {
+          "0": 16,
+          "1": 8,
+          "2": 12
+        },
+        "raw_context_checks": 576,
+        "unordered_distinct_operator_pairs": 36
+      },
+      "offset": "5",
+      "operators": 9,
+      "rank": 4,
+      "scale": "-3/2"
+    },
+    {
+      "actual_oracle_calls": 1413,
+      "direct_reference_words": 1365,
+      "guards": {
+        "first_example_by_size": {
+          "0": {
+            "guard": [],
+            "u": "a",
+            "v": "b"
+          },
+          "1": {
+            "guard": [
+              "ac"
+            ],
+            "u": "ε",
+            "v": "ac"
+          },
+          "2": {
+            "guard": [
+              "a",
+              "ac"
+            ],
+            "u": "ε",
+            "v": "a"
+          }
+        },
+        "guard_size_histogram": {
+          "0": 16,
+          "1": 8,
+          "2": 12
+        },
+        "raw_context_checks": 576,
+        "unordered_distinct_operator_pairs": 36
+      },
+      "offset": "0",
+      "operators": 9,
+      "rank": 4,
+      "scale": "1"
+    }
+  ],
+  "law_book_authorizes_release": false,
+  "negative_controls": 3,
+  "ree": {
+    "avoided_oracle_calls": 682,
+    "matched_memoized_calls": 341,
+    "physical_joules_measured": false,
+    "uncached_calls": 1023,
+    "unique_calls": 341
+  },
+  "schema": "ai-affine-ree/1"
+}
