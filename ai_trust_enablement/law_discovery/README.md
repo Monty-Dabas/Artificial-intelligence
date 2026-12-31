@@ -14,3 +14,7 @@ and scope are documented in the theorem.
 ## Open-depth extension (31 December)
 
 [ODRL-1–8](open_depth/THEOREM.md) removes the fixed finite-rank restriction for an explicitly declared integer-polynomial source. The raw discovery routine, separate proof service, adaptive contrast, source drift, exact certificates and CLI are provided in [open_depth](open_depth/). The original bounded verifier replay remains unchanged. No proof from unbounded black-box samples alone.
+
+## Differential and nonlinear dynamics extension (31 December)
+
+[ADRL-1–8](differential/THEOREM.md): exact adaptive linear kernel discovery of polynomial differential operators; noncommuting path comparisons, infinite-dimensional Lie closure and local nonlinear ODE jets. [Certificate](differential/CERTIFICATE.json). The earlier bounded and open-depth source certificates remain unchanged.

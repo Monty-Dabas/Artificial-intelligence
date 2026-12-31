@@ -1,0 +1,1587 @@
+{
+  "changed_source_sha256": "cd2eb4043fcd985341de55c3066f8b87d05be4164748269a99dbdd49c5b32b56",
+  "discovered_vector_field_commutators": [
+    {
+      "normal": [
+        [
+          1,
+          1,
+          "2"
+        ]
+      ],
+      "ports": [
+        "a",
+        "c"
+      ],
+      "terms": [
+        [
+          "ca",
+          "1"
+        ],
+        [
+          "ac",
+          "-1"
+        ]
+      ]
+    },
+    {
+      "normal": [
+        [
+          2,
+          1,
+          "3"
+        ]
+      ],
+      "ports": [
+        "a",
+        "d"
+      ],
+      "terms": [
+        [
+          "da",
+          "1"
+        ],
+        [
+          "ad",
+          "-1"
+        ]
+      ]
+    },
+    {
+      "normal": [
+        [
+          4,
+          1,
+          "1"
+        ]
+      ],
+      "ports": [
+        "c",
+        "d"
+      ],
+      "terms": [
+        [
+          "dc",
+          "1"
+        ],
+        [
+          "cd",
+          "-1"
+        ]
+      ]
+    }
+  ],
+  "extended": {
+    "anchors": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "extra_contrast_queries": 4,
+    "full_catalogue_sha256": "510a68b7ea12800061ee878a436a6ee229a7b581a00099dd370b16a260a09ec4",
+    "law_count": 291,
+    "matched_direct_symbolic_rank": 50,
+    "proof_calls": 356,
+    "rank": 50,
+    "raw_bank_queries": 1705,
+    "raw_law_controls": 2037,
+    "words": 341
+  },
+  "implementation_sha256": {
+    "cli.py": "2b50d58e71b811197eb5959e352d7721a29fba7fb60d4f7658db00a3cd307cc7",
+    "discover.py": "d1da85d3bf3347776537745c68d0ca3c845a302ae1152e4629a55c02df216415",
+    "replay.py": "60a0d8ce56fd3aecbe6a0a2dfdd0f4f6218a050eb20e22cbaa917ce22091199f",
+    "source.py": "32ed347d2e73478210893e2eef1d746f9af7556c13bd69829a1063f15c9f3204"
+  },
+  "lie_ladder": [
+    [
+      [
+        4,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        5,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        6,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        7,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        8,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        9,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        10,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        11,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        12,
+        1,
+        "1"
+      ]
+    ],
+    [
+      [
+        13,
+        1,
+        "1"
+      ]
+    ]
+  ],
+  "negative_controls": {
+    "delayed_derivative": {
+      "detected_degree": 5,
+      "output": {
+        "0": 120
+      },
+      "silent_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "word": "aaaaa"
+    },
+    "first_stale_proof": {
+      "normal": [
+        [
+          2,
+          0,
+          "1"
+        ]
+      ],
+      "source_sha256": "cd2eb4043fcd985341de55c3066f8b87d05be4164748269a99dbdd49c5b32b56",
+      "status": "NOT_ZERO",
+      "terms": [
+        [
+          "bc",
+          "1"
+        ],
+        [
+          "d",
+          "-1"
+        ],
+        [
+          "bb",
+          "-1"
+        ]
+      ],
+      "witness_degree": 0
+    },
+    "raw_only": {
+      "anchors": [
+        0
+      ],
+      "global_laws": [],
+      "raw_rank": 4,
+      "status": "PROVISIONAL",
+      "words": 21
+    },
+    "source_mismatch_refused": true,
+    "stale_primary_laws": 49
+  },
+  "new_nonlinear_generator_degrees": [
+    4
+  ],
+  "ode_jets": {
+    "2": {
+      "-2": [
+        "-2",
+        "4",
+        "-8",
+        "16",
+        "-32",
+        "64",
+        "-128",
+        "256",
+        "-512"
+      ],
+      "0": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "1": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "2": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "32",
+        "64",
+        "128",
+        "256",
+        "512"
+      ]
+    },
+    "3": {
+      "-2": [
+        "-2",
+        "-8",
+        "-48",
+        "-320",
+        "-2240",
+        "-16128",
+        "-118272",
+        "-878592",
+        "-6589440"
+      ],
+      "0": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "1": [
+        "1",
+        "1",
+        "3/2",
+        "5/2",
+        "35/8",
+        "63/8",
+        "231/16",
+        "429/16",
+        "6435/128"
+      ],
+      "2": [
+        "2",
+        "8",
+        "48",
+        "320",
+        "2240",
+        "16128",
+        "118272",
+        "878592",
+        "6589440"
+      ]
+    },
+    "4": {
+      "-2": [
+        "-2",
+        "16",
+        "-256",
+        "14336/3",
+        "-286720/3",
+        "5963776/3",
+        "-381681664/9",
+        "8287944704/9",
+        "-182334783488/9"
+      ],
+      "0": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "1": [
+        "1",
+        "1",
+        "2",
+        "14/3",
+        "35/3",
+        "91/3",
+        "728/9",
+        "1976/9",
+        "5434/9"
+      ],
+      "2": [
+        "2",
+        "16",
+        "256",
+        "14336/3",
+        "286720/3",
+        "5963776/3",
+        "381681664/9",
+        "8287944704/9",
+        "182334783488/9"
+      ]
+    }
+  },
+  "primary": {
+    "anchors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "basis_words": [
+      "",
+      "a",
+      "b",
+      "c",
+      "d",
+      "aa",
+      "ab",
+      "ac",
+      "ad",
+      "bb",
+      "bd",
+      "cc",
+      "cd",
+      "db",
+      "dd",
+      "aaa",
+      "aab",
+      "aac",
+      "aad",
+      "acc",
+      "acd",
+      "add",
+      "bbd",
+      "bdb",
+      "bdd",
+      "ccd",
+      "cdd",
+      "dbd",
+      "ddb",
+      "ddd"
+    ],
+    "depth": 3,
+    "extra_contrast_queries": 3,
+    "global_laws": [
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "ba",
+            "1"
+          ],
+          [
+            "",
+            "-1"
+          ],
+          [
+            "ab",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bc",
+            "1"
+          ],
+          [
+            "d",
+            "-1"
+          ],
+          [
+            "bb",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "ca",
+            "1"
+          ],
+          [
+            "ab",
+            "-2"
+          ],
+          [
+            "ac",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cb",
+            "1"
+          ],
+          [
+            "d",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "da",
+            "1"
+          ],
+          [
+            "c",
+            "-3"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dc",
+            "1"
+          ],
+          [
+            "cd",
+            "-1"
+          ],
+          [
+            "db",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "aba",
+            "1"
+          ],
+          [
+            "a",
+            "-1"
+          ],
+          [
+            "aab",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "abb",
+            "1"
+          ],
+          [
+            "c",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "abc",
+            "1"
+          ],
+          [
+            "c",
+            "-1"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "abd",
+            "1"
+          ],
+          [
+            "d",
+            "1"
+          ],
+          [
+            "cc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "aca",
+            "1"
+          ],
+          [
+            "aab",
+            "-2"
+          ],
+          [
+            "aac",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "acb",
+            "1"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "ada",
+            "1"
+          ],
+          [
+            "ac",
+            "-3"
+          ],
+          [
+            "aad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "adb",
+            "1"
+          ],
+          [
+            "cc",
+            "-1"
+          ],
+          [
+            "d",
+            "2"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "adc",
+            "1"
+          ],
+          [
+            "cc",
+            "-1"
+          ],
+          [
+            "d",
+            "2"
+          ],
+          [
+            "acd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "baa",
+            "1"
+          ],
+          [
+            "a",
+            "-2"
+          ],
+          [
+            "aab",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bab",
+            "1"
+          ],
+          [
+            "b",
+            "-1"
+          ],
+          [
+            "c",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bac",
+            "1"
+          ],
+          [
+            "c",
+            "-2"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bad",
+            "1"
+          ],
+          [
+            "cc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bba",
+            "1"
+          ],
+          [
+            "b",
+            "-2"
+          ],
+          [
+            "c",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bbb",
+            "1"
+          ],
+          [
+            "bd",
+            "-1"
+          ],
+          [
+            "db",
+            "1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bbc",
+            "1"
+          ],
+          [
+            "bd",
+            "-2"
+          ],
+          [
+            "db",
+            "1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bca",
+            "1"
+          ],
+          [
+            "b",
+            "-2"
+          ],
+          [
+            "c",
+            "-4"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bcb",
+            "1"
+          ],
+          [
+            "bd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bcc",
+            "1"
+          ],
+          [
+            "bd",
+            "-2"
+          ],
+          [
+            "cd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bcd",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ],
+          [
+            "bbd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bda",
+            "1"
+          ],
+          [
+            "d",
+            "-3"
+          ],
+          [
+            "bb",
+            "-3"
+          ],
+          [
+            "cc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "bdc",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ],
+          [
+            "bbd",
+            "-1"
+          ],
+          [
+            "bdb",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "caa",
+            "1"
+          ],
+          [
+            "a",
+            "-2"
+          ],
+          [
+            "aab",
+            "-4"
+          ],
+          [
+            "aac",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cab",
+            "1"
+          ],
+          [
+            "c",
+            "-2"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cac",
+            "1"
+          ],
+          [
+            "c",
+            "-2"
+          ],
+          [
+            "ad",
+            "-2"
+          ],
+          [
+            "acc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cad",
+            "1"
+          ],
+          [
+            "d",
+            "2"
+          ],
+          [
+            "cc",
+            "-2"
+          ],
+          [
+            "acd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cba",
+            "1"
+          ],
+          [
+            "c",
+            "-3"
+          ],
+          [
+            "ad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cbb",
+            "1"
+          ],
+          [
+            "db",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cbc",
+            "1"
+          ],
+          [
+            "cd",
+            "-1"
+          ],
+          [
+            "db",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cbd",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cca",
+            "1"
+          ],
+          [
+            "c",
+            "-6"
+          ],
+          [
+            "ad",
+            "-4"
+          ],
+          [
+            "acc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "ccb",
+            "1"
+          ],
+          [
+            "cd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "ccc",
+            "1"
+          ],
+          [
+            "cd",
+            "-3"
+          ],
+          [
+            "add",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cda",
+            "1"
+          ],
+          [
+            "d",
+            "2"
+          ],
+          [
+            "cc",
+            "-5"
+          ],
+          [
+            "acd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cdb",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ],
+          [
+            "bdb",
+            "2"
+          ],
+          [
+            "bbd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "cdc",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ],
+          [
+            "bdb",
+            "2"
+          ],
+          [
+            "bbd",
+            "-1"
+          ],
+          [
+            "ccd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "daa",
+            "1"
+          ],
+          [
+            "ab",
+            "-6"
+          ],
+          [
+            "ac",
+            "-6"
+          ],
+          [
+            "aad",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dab",
+            "1"
+          ],
+          [
+            "d",
+            "-1"
+          ],
+          [
+            "cc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dac",
+            "1"
+          ],
+          [
+            "d",
+            "2"
+          ],
+          [
+            "cc",
+            "-4"
+          ],
+          [
+            "acd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dad",
+            "1"
+          ],
+          [
+            "cd",
+            "-3"
+          ],
+          [
+            "add",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dba",
+            "1"
+          ],
+          [
+            "d",
+            "-2"
+          ],
+          [
+            "cc",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dbb",
+            "1"
+          ],
+          [
+            "bdb",
+            "-2"
+          ],
+          [
+            "bbd",
+            "1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dbc",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ],
+          [
+            "bdb",
+            "-2"
+          ],
+          [
+            "bbd",
+            "1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dca",
+            "1"
+          ],
+          [
+            "cc",
+            "-6"
+          ],
+          [
+            "acd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dcb",
+            "1"
+          ],
+          [
+            "dd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dcc",
+            "1"
+          ],
+          [
+            "dd",
+            "-2"
+          ],
+          [
+            "ccd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dcd",
+            "1"
+          ],
+          [
+            "cdd",
+            "-1"
+          ],
+          [
+            "dbd",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "dda",
+            "1"
+          ],
+          [
+            "cd",
+            "-6"
+          ],
+          [
+            "db",
+            "-3"
+          ],
+          [
+            "add",
+            "-1"
+          ]
+        ]
+      },
+      {
+        "normal": [],
+        "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+        "status": "PROVED_ALL_SMOOTH",
+        "terms": [
+          [
+            "ddc",
+            "1"
+          ],
+          [
+            "cdd",
+            "-1"
+          ],
+          [
+            "dbd",
+            "-1"
+          ],
+          [
+            "ddb",
+            "-1"
+          ]
+        ]
+      }
+    ],
+    "law_count": 55,
+    "matched_direct_symbolic_rank": 30,
+    "proof_calls": 64,
+    "rank": 30,
+    "raw_bank_queries": 340,
+    "raw_law_controls": 385,
+    "status": "EXACT_LINEAR_KERNEL_FOR_BANK",
+    "trace": [
+      {
+        "contrast": {
+          "normal": [
+            [
+              0,
+              1,
+              "1"
+            ]
+          ],
+          "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+          "status": "NOT_ZERO",
+          "terms": [
+            [
+              "a",
+              "1"
+            ]
+          ],
+          "witness_degree": 1
+        },
+        "degree": 1,
+        "rank_after": 14,
+        "rank_before": 6,
+        "raw_residue": [
+          [
+            0,
+            "1"
+          ]
+        ]
+      },
+      {
+        "contrast": {
+          "normal": [
+            [
+              0,
+              2,
+              "1"
+            ]
+          ],
+          "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+          "status": "NOT_ZERO",
+          "terms": [
+            [
+              "aa",
+              "1"
+            ]
+          ],
+          "witness_degree": 2
+        },
+        "degree": 2,
+        "rank_after": 22,
+        "rank_before": 14,
+        "raw_residue": [
+          [
+            0,
+            "2"
+          ]
+        ]
+      },
+      {
+        "contrast": {
+          "normal": [
+            [
+              0,
+              3,
+              "1"
+            ]
+          ],
+          "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f",
+          "status": "NOT_ZERO",
+          "terms": [
+            [
+              "aaa",
+              "1"
+            ]
+          ],
+          "witness_degree": 3
+        },
+        "degree": 3,
+        "rank_after": 30,
+        "rank_before": 22,
+        "raw_residue": [
+          [
+            0,
+            "6"
+          ]
+        ]
+      }
+    ],
+    "words": 85
+  },
+  "release_authorized": false,
+  "schema": "differential-recognition-law/1",
+  "source_sha256": "b28f9d77ea1e7dc4228856696bfdfda9708c09484d174963f76e0e6effe0ab9f"
+}
