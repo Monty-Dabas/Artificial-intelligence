@@ -22,3 +22,7 @@ and scope are documented in the theorem.
 ## Invariant, symmetry and rational-law extension (31 December)
 
 [IRDD](invariant/THEOREM.md) recovers exact conservation laws, commuting symmetries, dissipative balance, fields and complementary observer memory. It proves all-degree polynomial classifications in declared source families. [RERL](rational/THEOREM.md) extends discovery to rational laws through an exterior kernel and explicit decomposability and denominator gates. [IRDD certificate](invariant/CERTIFICATE.json) · [RERL certificate](rational/CERTIFICATE.json). Prior law discovery evidence remains unchanged.
+
+## Uncertainty-aware recognition extension (31 December)
+
+[UARL-1–8](uncertain/THEOREM.md) preserves compatible source sets, proves robust invariant kernels and an all-degree fixed-law obstruction, distinguishes parametric storage from fixed conservation, and selects measurements for target recognition. [Certificate](uncertain/CERTIFICATE.json) · [Example](uncertain/EXAMPLE.json). Exact rational interval contracts; no new foundational assumptions or unrestricted empirical law discovery.
