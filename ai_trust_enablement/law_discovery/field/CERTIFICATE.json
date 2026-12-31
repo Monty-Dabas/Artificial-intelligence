@@ -1,0 +1,5583 @@
+{
+  "controls": {
+    "airy": {
+      "candidates": 21,
+      "kernel_dimension": 18,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              2,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              4,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              5,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              8,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              9,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              10,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              11,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              12,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              13,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              15,
+              "1"
+            ],
+            [
+              16,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              18,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              19,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        },
+        {
+          "relation": [
+            [
+              20,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-1"
+            ]
+          ],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098",
+          "variational_signature": [
+            [
+              [],
+              "1"
+            ]
+          ]
+        },
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-2"
+            ]
+          ],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098",
+          "variational_signature": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "2"
+            ]
+          ]
+        },
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-1"
+            ]
+          ],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098",
+          "variational_signature": [
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "2"
+            ]
+          ]
+        },
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-1"
+            ]
+          ],
+          "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098",
+          "variational_signature": [
+            [
+              [
+                [
+                  4,
+                  1
+                ]
+              ],
+              "2"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 4,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 3,
+      "raw_jets": 4,
+      "raw_kernel_replay_sha256": "0cc668ac02fc4ae97abb673913f53f001747a4e88611aa2ba1feb79b72c7c059",
+      "source_sha256": "19dd06cba16a753824ca3f1896d7ff92ac4cf94407ac2357cdab7d1437a91098",
+      "through": true,
+      "trivial_dimension": 14,
+      "weight": 8
+    },
+    "burgers": {
+      "candidates": 21,
+      "kernel_dimension": 15,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              4,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              5,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ],
+            [
+              8,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              9,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              10,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              11,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              12,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              13,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              15,
+              "1"
+            ],
+            [
+              16,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "1"
+            ],
+            [
+              18,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "-1"
+            ],
+            [
+              19,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        },
+        {
+          "relation": [
+            [
+              20,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152",
+          "variational_signature": [
+            [
+              [],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 6,
+      "raw_jets": 7,
+      "raw_kernel_replay_sha256": "e29c96926fb80408fa0aa13fff14275815b451758b1e1335a36dc306b88e7732",
+      "source_sha256": "c95eb87bbdb7053aefaa10bfb748f1a3ff0792b4615a196bd74a11a33dee0152",
+      "through": true,
+      "trivial_dimension": 14,
+      "weight": 8
+    },
+    "heat": {
+      "candidates": 21,
+      "kernel_dimension": 15,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              4,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              5,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ],
+            [
+              8,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              9,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              10,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              11,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              12,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              13,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              15,
+              "1"
+            ],
+            [
+              16,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "1"
+            ],
+            [
+              18,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "-1"
+            ],
+            [
+              19,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        },
+        {
+          "relation": [
+            [
+              20,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2",
+          "variational_signature": [
+            [
+              [],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 6,
+      "raw_jets": 7,
+      "raw_kernel_replay_sha256": "c1f5df3588973672bc0e6d939443268b0925d4840d22fd7e6f49ef7fc5653ec9",
+      "source_sha256": "761ad6a7f73ee1bb23f0691db86a66e7c8063af92f9b8fa6041fd7bd91c663f2",
+      "through": true,
+      "trivial_dimension": 14,
+      "weight": 8
+    },
+    "viscous_kdv": {
+      "candidates": 21,
+      "kernel_dimension": 15,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              4,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              5,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ],
+            [
+              8,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              9,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              10,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              11,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              12,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              13,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              15,
+              "1"
+            ],
+            [
+              16,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "1"
+            ],
+            [
+              18,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              17,
+              "-1"
+            ],
+            [
+              19,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        },
+        {
+          "relation": [
+            [
+              20,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "1/1000000000000"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "3"
+            ]
+          ],
+          "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70",
+          "variational_signature": [
+            [
+              [],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 6,
+      "raw_jets": 7,
+      "raw_kernel_replay_sha256": "b80974689882322bfcbf0e1a2c9bb47e96aaae5b9d32ca6c6d712da6b587a31f",
+      "source_sha256": "93d420396f1d1dbb49c76616b35eeb272d36a2df8360a7f55c659831b04bfc70",
+      "through": true,
+      "trivial_dimension": 14,
+      "weight": 8
+    }
+  },
+  "generated_hierarchy": [
+    {
+      "density_sha256": "a53a0c0aa2f672075b3cbc19cc1eee31843bcaefd2b9dd835583d6752ee0adcb",
+      "flux_sha256": "647a8c05e98df850f8d8aa4c0053a7d8a2dc8c3d2fd6d4fb10de9c2c831d93e2",
+      "n": 1,
+      "nontrivial": true,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 2
+    },
+    {
+      "density_sha256": "101a35de1602c185e2beedbd5944e4968bcbbfc846e094239c1b64287353d1aa",
+      "flux_sha256": "2f451ec856b6fdf846b57a35855bb41199c8d79168dec31a6b180e11af5b530d",
+      "n": 2,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 3
+    },
+    {
+      "density_sha256": "8260ae4def74e92d7cf537bcd0c3aa3fefd75c4cca07da7c49fb82c503df1b67",
+      "flux_sha256": "18d5fab1ebbafab70bf6b24a4a662cc31d84cc52583f05e5995a0ee65e2245a4",
+      "n": 3,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "0": "-1/8"
+      },
+      "residual": [],
+      "weight": 4
+    },
+    {
+      "density_sha256": "ef79ef0af75e51e5bf6686c9a426a20a3798e686a421b26f839260bb0b03b475",
+      "flux_sha256": "f742e83dbe94ea9dfb43642be4f9473585bea97bb86eb853c282544d2bbd50fc",
+      "n": 4,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 5
+    },
+    {
+      "density_sha256": "70980b028f4b7c52d1108e80b58fe922dd3cdcc699070133b88273ff5b627ab7",
+      "flux_sha256": "c317f72fffb0d5ec2dbf1d627572761d95a43ca2b18933eb4f7fd2750fe47b02",
+      "n": 5,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "2": "-1/32"
+      },
+      "residual": [],
+      "weight": 6
+    },
+    {
+      "density_sha256": "17f768439114459b58bb9768ca635ca5c720799692b3632b7c43a2b5bca690e1",
+      "flux_sha256": "df55d274c0a95d13ea9143c8fe41b41005f86d81bfb85ecb96de83e8f80ec800",
+      "n": 6,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 7
+    },
+    {
+      "density_sha256": "d1d3e3a84aed915be228ed61e9f2115e42c73cbe0dd23b8cc829b8189a677376",
+      "flux_sha256": "beb895aea8171b82868761d8ff0d270532fb0902a74398ce5636c5ceea809911",
+      "n": 7,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "4": "-1/128"
+      },
+      "residual": [],
+      "weight": 8
+    },
+    {
+      "density_sha256": "c14810bf0842185931501744e486e40be2dd206159fbd6d65248aa6973addf9c",
+      "flux_sha256": "ca118edc6b3470c87682da8f578bf43186a31bd899fa6403793f17b866fe08ca",
+      "n": 8,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 9
+    },
+    {
+      "density_sha256": "5971fcb75f6bbc08599e3a0daf904cc82a094cd7418ee56375fa3ec0b5f065d9",
+      "flux_sha256": "ec49c31849b497ab4003f7e1ca547aa044799f7a31db5a70ec2435e20fa8f8ff",
+      "n": 9,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "6": "-1/512"
+      },
+      "residual": [],
+      "weight": 10
+    },
+    {
+      "density_sha256": "f6fc03e93beb456562e9de5edbc345d104e78a15619e101a09f68ab3b123db64",
+      "flux_sha256": "76a1be52e44a3f73d7bd90337de6afd352a382d3a79d2c1d5c8f10dbeadb438e",
+      "n": 10,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 11
+    },
+    {
+      "density_sha256": "87a2b332606701358e2de4e026022c492ca54b9f7439f672cd5a4bf570d1a597",
+      "flux_sha256": "ba3f633065b4ce5dce4c3141f4e9f9d216a8f7e4ba8e5fcbc81633c6bb7d0e17",
+      "n": 11,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "8": "-1/2048"
+      },
+      "residual": [],
+      "weight": 12
+    },
+    {
+      "density_sha256": "0f7827602f57428a62159897955e2807793f5e7217c3b11af8c6e608fd610aee",
+      "flux_sha256": "1603cb4b01b4fecd29de06e9def7dd01fefa0ecf5fbe135780a9169f288e2fc0",
+      "n": 12,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 13
+    },
+    {
+      "density_sha256": "f0912005e996378073e78e890be0fe5562ea4deda19f97ebc5b4d4f58c50af94",
+      "flux_sha256": "52f3f86aefa6f00ebf9e8cd0b857b07480440609a50309a434f55cae1f4e5975",
+      "n": 13,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "10": "-1/8192"
+      },
+      "residual": [],
+      "weight": 14
+    },
+    {
+      "density_sha256": "6da60b403227dad6645ea6c9c38d9449b5b179ef5bd8e9d705c150001a611eef",
+      "flux_sha256": "61d7d57e9d7ec51c9be4ab97543c5c42ecc83bbbb512cea85a5ee8fd05bc7c45",
+      "n": 14,
+      "nontrivial": false,
+      "quadratic_symbol": {},
+      "residual": [],
+      "weight": 15
+    },
+    {
+      "density_sha256": "6e7b10b607e929f8735d5c38ac5a622145774cb6d99e505595017686448f980f",
+      "flux_sha256": "3162a548c47e64a3c342f81acd932fe61aec41fc0fb6166e332f884119e2bdab",
+      "n": 15,
+      "nontrivial": true,
+      "quadratic_symbol": {
+        "12": "-1/32768"
+      },
+      "residual": [],
+      "weight": 16
+    }
+  ],
+  "generators": {
+    "airy": {
+      "field": [
+        [
+          [
+            [
+              3,
+              1
+            ]
+          ],
+          "-1"
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "proof": {
+        "residual": [],
+        "source_sha256": "865658a342a8d3882ec81a1ffc88aaaf07a530534318230d83c03196a05bd639"
+      },
+      "reports": [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "EXACT_GENERATOR",
+      "trace": [
+        {
+          "candidate": [],
+          "point": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "proof": {
+            "residual": [
+              [
+                [
+                  [
+                    3,
+                    1
+                  ]
+                ],
+                "-1"
+              ]
+            ],
+            "source_sha256": "865658a342a8d3882ec81a1ffc88aaaf07a530534318230d83c03196a05bd639"
+          },
+          "status": "EXACT_CONTRAST",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 1
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 2
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 3
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 4
+        }
+      ],
+      "weight": 5
+    },
+    "burgers": {
+      "field": [
+        [
+          [
+            [
+              2,
+              1
+            ]
+          ],
+          "1"
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "2"
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "proof": {
+        "residual": [],
+        "source_sha256": "14fe5a3cf1228cf3aaef81d7fd712f2109377069383d56199a180a0a5d9f41b5"
+      },
+      "reports": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0"
+      ],
+      "status": "EXACT_GENERATOR",
+      "trace": [
+        {
+          "candidate": [],
+          "point": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "proof": {
+            "residual": [
+              [
+                [
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                "1"
+              ],
+              [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "2"
+              ]
+            ],
+            "source_sha256": "14fe5a3cf1228cf3aaef81d7fd712f2109377069383d56199a180a0a5d9f41b5"
+          },
+          "status": "EXACT_CONTRAST",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 1
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 2
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 3
+        },
+        {
+          "candidate": [
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "point": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "proof": {
+            "residual": [
+              [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "2"
+              ]
+            ],
+            "source_sha256": "14fe5a3cf1228cf3aaef81d7fd712f2109377069383d56199a180a0a5d9f41b5"
+          },
+          "status": "EXACT_CONTRAST",
+          "weight": 4
+        },
+        {
+          "observations": 6,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 4
+        }
+      ],
+      "weight": 5
+    },
+    "heat": {
+      "field": [
+        [
+          [
+            [
+              2,
+              1
+            ]
+          ],
+          "1"
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "proof": {
+        "residual": [],
+        "source_sha256": "45c5d4842b0c37531917bad7b458be04aab3b7fb03717a882438ffb7db376311"
+      },
+      "reports": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "EXACT_GENERATOR",
+      "trace": [
+        {
+          "candidate": [],
+          "point": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "proof": {
+            "residual": [
+              [
+                [
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                "1"
+              ]
+            ],
+            "source_sha256": "45c5d4842b0c37531917bad7b458be04aab3b7fb03717a882438ffb7db376311"
+          },
+          "status": "EXACT_CONTRAST",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 1
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 2
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 3
+        }
+      ],
+      "weight": 4
+    },
+    "kdv": {
+      "field": [
+        [
+          [
+            [
+              3,
+              1
+            ]
+          ],
+          "-1"
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "6"
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "proof": {
+        "residual": [],
+        "source_sha256": "73c8d574d80a87221e4412e3cd9a1ce501131022d3cb2b5cb1fcff36db7f0809"
+      },
+      "reports": [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "6"
+      ],
+      "status": "EXACT_GENERATOR",
+      "trace": [
+        {
+          "candidate": [],
+          "point": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "proof": {
+            "residual": [
+              [
+                [
+                  [
+                    3,
+                    1
+                  ]
+                ],
+                "-1"
+              ],
+              [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "6"
+              ]
+            ],
+            "source_sha256": "73c8d574d80a87221e4412e3cd9a1ce501131022d3cb2b5cb1fcff36db7f0809"
+          },
+          "status": "EXACT_CONTRAST",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 1
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 2
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 3
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 4
+        }
+      ],
+      "weight": 5
+    },
+    "viscous_kdv": {
+      "field": [
+        [
+          [
+            [
+              3,
+              1
+            ]
+          ],
+          "-1"
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ]
+          ],
+          "1/1000000000000"
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "6"
+        ]
+      ],
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "proof": {
+        "residual": [],
+        "source_sha256": "6caf411a13f514d1336b70289bdc83cfc40402a02ef4685d74edea5cf0949ceb"
+      },
+      "reports": [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1/1000000000000",
+        "6"
+      ],
+      "status": "EXACT_GENERATOR",
+      "trace": [
+        {
+          "candidate": [],
+          "point": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "proof": {
+            "residual": [
+              [
+                [
+                  [
+                    3,
+                    1
+                  ]
+                ],
+                "-1"
+              ],
+              [
+                [
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                "1/1000000000000"
+              ],
+              [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "6"
+              ]
+            ],
+            "source_sha256": "6caf411a13f514d1336b70289bdc83cfc40402a02ef4685d74edea5cf0949ceb"
+          },
+          "status": "EXACT_CONTRAST",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 0
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 1
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 2
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 3
+        },
+        {
+          "observations": 2,
+          "status": "INCONSISTENT_TRIAL",
+          "weight": 4
+        }
+      ],
+      "weight": 5
+    }
+  },
+  "implementation_sha256": {
+    "cli.py": "b45e4525a2d7e454d597acac214f0853716531c242e418fb5c1174f94f8cad75",
+    "discover.py": "9b3d9c96aca8cae6acbec8d750909cbe321b0919f710902164b5a07d2522c697",
+    "hierarchy.py": "4e5373c22b6ee185aec953b1f5049f2c16c362c53b0838803b67fb17f036a045",
+    "jets.py": "1bbcdc88aeeb097a1366ca4f6bbfba2bca54c3af5f895b3512483ad6597aecb4",
+    "replay.py": "a50c1d497bcdb37689ff0f0fb3f90642ab15da27334103f5f84e2b0a815d8c2b"
+  },
+  "kdv_weights": {
+    "10": {
+      "candidates": 12,
+      "discovered_matches_generated_factor": "-1536",
+      "kernel_dimension": 9,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "-1"
+            ],
+            [
+              5,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "-42"
+            ],
+            [
+              1,
+              "70"
+            ],
+            [
+              3,
+              "-21"
+            ],
+            [
+              6,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "42"
+            ],
+            [
+              1,
+              "-70"
+            ],
+            [
+              3,
+              "21"
+            ],
+            [
+              8,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "-42"
+            ],
+            [
+              1,
+              "70"
+            ],
+            [
+              3,
+              "-21"
+            ],
+            [
+              9,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "42"
+            ],
+            [
+              1,
+              "-70"
+            ],
+            [
+              3,
+              "21"
+            ],
+            [
+              10,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              11,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "3"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-21"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "70"
+            ],
+            [
+              [
+                [
+                  0,
+                  5
+                ]
+              ],
+              "-42"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-3"
+            ],
+            [
+              [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "60"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "3"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "-180"
+            ],
+            [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-66"
+            ],
+            [
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              "-147"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              "-3"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "180"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "312"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "66"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "588"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "39"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "-588"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "-294"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-196"
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "630"
+            ],
+            [
+              [
+                [
+                  0,
+                  6
+                ]
+              ],
+              "-210"
+            ]
+          ],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+          "variational_signature": [
+            [
+              [
+                [
+                  6,
+                  1
+                ]
+              ],
+              "6"
+            ],
+            [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              "-126"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "-168"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-84"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "420"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "420"
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ]
+              ],
+              "-210"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 3,
+      "raw_jets": 4,
+      "raw_kernel_replay_sha256": "d394dcf0bf519443ed99a3acfa35679873e66aa2cfae4551ea9efff0eb9dbff7",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 8,
+      "weight": 10
+    },
+    "12": {
+      "candidates": 21,
+      "discovered_matches_generated_factor": "-4096",
+      "kernel_dimension": 15,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "4"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "-1"
+            ],
+            [
+              5,
+              "3"
+            ],
+            [
+              7,
+              "6"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "1"
+            ],
+            [
+              8,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "-1"
+            ],
+            [
+              9,
+              "6"
+            ],
+            [
+              10,
+              "4"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "84"
+            ],
+            [
+              1,
+              "-210"
+            ],
+            [
+              3,
+              "35"
+            ],
+            [
+              5,
+              "147"
+            ],
+            [
+              6,
+              "-11"
+            ],
+            [
+              9,
+              "-14"
+            ],
+            [
+              11,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              5,
+              "-3"
+            ],
+            [
+              12,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "-1"
+            ],
+            [
+              9,
+              "2"
+            ],
+            [
+              13,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "1"
+            ],
+            [
+              9,
+              "-2"
+            ],
+            [
+              14,
+              "4"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "-84"
+            ],
+            [
+              1,
+              "210"
+            ],
+            [
+              3,
+              "-35"
+            ],
+            [
+              5,
+              "-147"
+            ],
+            [
+              6,
+              "11"
+            ],
+            [
+              9,
+              "14"
+            ],
+            [
+              15,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "-1"
+            ],
+            [
+              9,
+              "2"
+            ],
+            [
+              16,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "84"
+            ],
+            [
+              1,
+              "-210"
+            ],
+            [
+              3,
+              "35"
+            ],
+            [
+              5,
+              "147"
+            ],
+            [
+              6,
+              "-11"
+            ],
+            [
+              9,
+              "-14"
+            ],
+            [
+              17,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "-84"
+            ],
+            [
+              1,
+              "210"
+            ],
+            [
+              3,
+              "-35"
+            ],
+            [
+              5,
+              "-147"
+            ],
+            [
+              6,
+              "11"
+            ],
+            [
+              9,
+              "14"
+            ],
+            [
+              18,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "84"
+            ],
+            [
+              1,
+              "-210"
+            ],
+            [
+              3,
+              "35"
+            ],
+            [
+              5,
+              "147"
+            ],
+            [
+              6,
+              "-11"
+            ],
+            [
+              9,
+              "-14"
+            ],
+            [
+              19,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              20,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              "2"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-14"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-11"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "147"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "35"
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-210"
+            ],
+            [
+              [
+                [
+                  0,
+                  6
+                ]
+              ],
+              "84"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              "-2"
+            ],
+            [
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "224"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  9,
+                  1
+                ]
+              ],
+              "2"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-434"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "-224"
+            ],
+            [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-74"
+            ],
+            [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "360"
+            ],
+            [
+              [
+                [
+                  1,
+                  3
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "-582"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  10,
+                  1
+                ]
+              ],
+              "-2"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              "434"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "658"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "372"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "-720"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "74"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "1026"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "582"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              "23"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "-513"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-1473"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "-291"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-101"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "2352"
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "420"
+            ],
+            [
+              [
+                [
+                  0,
+                  5
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-1764"
+            ],
+            [
+              [
+                [
+                  0,
+                  7
+                ]
+              ],
+              "432"
+            ]
+          ],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+          "variational_signature": [
+            [
+              [
+                [
+                  8,
+                  1
+                ]
+              ],
+              "4"
+            ],
+            [
+              [
+                [
+                  3,
+                  2
+                ]
+              ],
+              "-276"
+            ],
+            [
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-456"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "-216"
+            ],
+            [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "1848"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-72"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "1512"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "2016"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "504"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "-2520"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-1680"
+            ],
+            [
+              [
+                [
+                  0,
+                  5
+                ]
+              ],
+              "504"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 6,
+      "raw_jets": 7,
+      "raw_kernel_replay_sha256": "7cd599e72f1729abb166d9f1eb5f257b836febe0ae226c5a48323ef2809d8214",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 14,
+      "weight": 12
+    },
+    "2": {
+      "candidates": 1,
+      "discovered_matches_generated_factor": "2",
+      "kernel_dimension": 1,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "3"
+            ]
+          ],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+          "variational_signature": [
+            [
+              [],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 0,
+      "raw_jets": 1,
+      "raw_kernel_replay_sha256": "8fe86dbfe004560fe7923aaf491e583950def2e2646783262496064c7ae374c0",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 0,
+      "weight": 2
+    },
+    "4": {
+      "candidates": 2,
+      "discovered_matches_generated_factor": "-8",
+      "kernel_dimension": 2,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "1"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-2"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "4"
+            ]
+          ],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+          "variational_signature": [
+            [
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "2"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 0,
+      "raw_jets": 1,
+      "raw_kernel_replay_sha256": "b2523cee1aa6ce1e78ca8673e9c7bc2f5846d28de4ea9bb5a435341c015dbff8",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 1,
+      "weight": 4
+    },
+    "6": {
+      "candidates": 4,
+      "discovered_matches_generated_factor": "-32",
+      "kernel_dimension": 3,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "-2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "2"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "-2"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  2
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "12"
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ]
+              ],
+              "-9"
+            ]
+          ],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+          "variational_signature": [
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "2"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "-6"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 1,
+      "raw_jets": 2,
+      "raw_kernel_replay_sha256": "a25c044db81b67b0cbbff194c582563fe707da97e4cf2b0f56e34b1fcfdd1df1",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 2,
+      "weight": 6
+    },
+    "8": {
+      "candidates": 7,
+      "discovered_matches_generated_factor": "-128",
+      "kernel_dimension": 5,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "5"
+            ],
+            [
+              1,
+              "-5"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "-5"
+            ],
+            [
+              1,
+              "5"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              0,
+              "5"
+            ],
+            [
+              1,
+              "-5"
+            ],
+            [
+              5,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [
+        {
+          "density": [
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-5"
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ]
+              ],
+              "5"
+            ]
+          ],
+          "flux": [
+            [
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "1"
+            ],
+            [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-14"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "-1"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "28"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "14"
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "11"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-50"
+            ],
+            [
+              [
+                [
+                  0,
+                  5
+                ]
+              ],
+              "24"
+            ]
+          ],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+          "variational_signature": [
+            [
+              [
+                [
+                  4,
+                  1
+                ]
+              ],
+              "2"
+            ],
+            [
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "-10"
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "-20"
+            ],
+            [
+              [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "20"
+            ]
+          ]
+        }
+      ],
+      "nontrivial_dimension": 1,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 2,
+      "raw_jets": 3,
+      "raw_kernel_replay_sha256": "4c6cddd54fcdf4b14e6b38590c3038359f69237ac3362eadb12e9ca5eecf98a1",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 4,
+      "weight": 8
+    }
+  },
+  "negative_controls": {
+    "raw_mismatch_refused": true,
+    "raw_only": {
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "relations": [],
+      "status": "PROVISIONAL"
+    },
+    "total_derivative_not_new_law": [
+      [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        "1"
+      ],
+      [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "1"
+      ]
+    ],
+    "viscous_mutation_stale_residual": [
+      [
+        [
+          [
+            2,
+            1
+          ]
+        ],
+        "-1/2000000000000"
+      ]
+    ]
+  },
+  "release_authorized": false,
+  "schema": "local-field-recognition-laws/1"
+}
