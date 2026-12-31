@@ -1,0 +1,4155 @@
+{
+  "baseline": {
+    "anchors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "conditional_guards": [
+      {
+        "degree": 1,
+        "guard_polynomial": [
+          0,
+          2
+        ],
+        "scope": "all integer x with guard_polynomial(x)=0",
+        "u": "",
+        "v": "b",
+        "witness": 1
+      },
+      {
+        "degree": 2,
+        "guard_polynomial": [
+          0,
+          1,
+          -1
+        ],
+        "scope": "all integer x with guard_polynomial(x)=0",
+        "u": "",
+        "v": "c",
+        "witness": 2
+      },
+      {
+        "degree": 4,
+        "guard_polynomial": [
+          0,
+          2,
+          -5,
+          4,
+          -1
+        ],
+        "scope": "all integer x with guard_polynomial(x)=0",
+        "u": "bac",
+        "v": "bacc",
+        "witness": 3
+      }
+    ],
+    "depth": 4,
+    "direct_arithmetic_checks": 2046,
+    "final_groups": 175,
+    "global_laws": [
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "",
+        "v": "bb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "",
+        "v": "abab"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "",
+        "v": "baba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "",
+        "v": "bbbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          1
+        ],
+        "right": [
+          1,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "a",
+        "v": "abb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          1
+        ],
+        "right": [
+          1,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "a",
+        "v": "bba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "b",
+        "v": "aba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "b",
+        "v": "bbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "bc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "bbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "cbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "abac"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "bbbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "bcbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          2
+        ],
+        "right": [
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "d",
+        "v": "bbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          2
+        ],
+        "right": [
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "d",
+        "v": "bdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          2
+        ],
+        "right": [
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "d",
+        "v": "dbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          1
+        ],
+        "right": [
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aa",
+        "v": "aabb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          1
+        ],
+        "right": [
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aa",
+        "v": "abba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          1
+        ],
+        "right": [
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aa",
+        "v": "bbaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          -1
+        ],
+        "right": [
+          -1,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ab",
+        "v": "aaba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          -1
+        ],
+        "right": [
+          -1,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ab",
+        "v": "abbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          -1
+        ],
+        "right": [
+          -1,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ab",
+        "v": "bbab"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2,
+          1
+        ],
+        "right": [
+          1,
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ac",
+        "v": "abc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2,
+          1
+        ],
+        "right": [
+          1,
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ac",
+        "v": "abbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2,
+          1
+        ],
+        "right": [
+          1,
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ac",
+        "v": "acbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2,
+          1
+        ],
+        "right": [
+          1,
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ac",
+        "v": "bbac"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ad",
+        "v": "daa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ad",
+        "v": "abbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ad",
+        "v": "abdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ad",
+        "v": "adbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ad",
+        "v": "bbad"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -1
+        ],
+        "right": [
+          1,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ba",
+        "v": "abaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -1
+        ],
+        "right": [
+          1,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ba",
+        "v": "babb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -1
+        ],
+        "right": [
+          1,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ba",
+        "v": "bbba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "db"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "abad"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "bbbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "bbdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "bdbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "daba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "dbbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ca",
+        "v": "bca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ca",
+        "v": "bbca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ca",
+        "v": "cabb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ca",
+        "v": "cbba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cb",
+        "v": "bcb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cb",
+        "v": "bbcb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cb",
+        "v": "caba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cb",
+        "v": "cbbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cc",
+        "v": "bcc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cc",
+        "v": "cbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cc",
+        "v": "bbcc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cc",
+        "v": "bcbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cc",
+        "v": "cbbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cc",
+        "v": "ccbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cd",
+        "v": "bcd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cd",
+        "v": "bbcd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cd",
+        "v": "cbbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cd",
+        "v": "cbdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cd",
+        "v": "cdbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2
+        ],
+        "right": [
+          1,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "da",
+        "v": "bbda"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2
+        ],
+        "right": [
+          1,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "da",
+        "v": "bdba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2
+        ],
+        "right": [
+          1,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "da",
+        "v": "dabb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          2
+        ],
+        "right": [
+          1,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "da",
+        "v": "dbba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "bdc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "cdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "dbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "bbdc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "bcdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "bdbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "dbbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dc",
+        "v": "dcbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          4
+        ],
+        "right": [
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dd",
+        "v": "bbdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          4
+        ],
+        "right": [
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dd",
+        "v": "bdbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          4
+        ],
+        "right": [
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dd",
+        "v": "bddb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          4
+        ],
+        "right": [
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dd",
+        "v": "dbbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          4
+        ],
+        "right": [
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dd",
+        "v": "dbdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          4
+        ],
+        "right": [
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dd",
+        "v": "ddbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          4,
+          1
+        ],
+        "right": [
+          4,
+          4,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aac",
+        "v": "aabc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          2
+        ],
+        "right": [
+          4,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aad",
+        "v": "adaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          -2
+        ],
+        "right": [
+          -2,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "abd",
+        "v": "adb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          -2
+        ],
+        "right": [
+          -2,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "abd",
+        "v": "daab"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2,
+          1
+        ],
+        "right": [
+          2,
+          2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aca",
+        "v": "abca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          -2,
+          -1
+        ],
+        "right": [
+          -1,
+          -2,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "acb",
+        "v": "abcb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "right": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "acc",
+        "v": "abcc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "right": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "acc",
+        "v": "acbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          4,
+          2
+        ],
+        "right": [
+          2,
+          4,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "acd",
+        "v": "abcd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          3,
+          2
+        ],
+        "right": [
+          3,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ada",
+        "v": "daaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          8,
+          4
+        ],
+        "right": [
+          4,
+          8,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "adc",
+        "v": "abdc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          8,
+          4
+        ],
+        "right": [
+          4,
+          8,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "adc",
+        "v": "acdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          8,
+          4
+        ],
+        "right": [
+          4,
+          8,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "adc",
+        "v": "adbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          8,
+          4
+        ],
+        "right": [
+          4,
+          8,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "adc",
+        "v": "daac"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          4,
+          4
+        ],
+        "right": [
+          4,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "add",
+        "v": "daad"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -2,
+          1
+        ],
+        "right": [
+          1,
+          -2,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bac",
+        "v": "babc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          -2
+        ],
+        "right": [
+          2,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bad",
+        "v": "bdaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          -2
+        ],
+        "right": [
+          2,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bad",
+        "v": "dbaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -2
+        ],
+        "right": [
+          1,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bda",
+        "v": "dba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdd",
+        "v": "dbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdd",
+        "v": "ddb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          0,
+          1
+        ],
+        "right": [
+          2,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "caa",
+        "v": "bcaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          0,
+          -1
+        ],
+        "right": [
+          -1,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cab",
+        "v": "bcab"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cac",
+        "v": "bcac"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cac",
+        "v": "cabc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          0,
+          2
+        ],
+        "right": [
+          2,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cad",
+        "v": "bcad"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          0,
+          2
+        ],
+        "right": [
+          2,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cad",
+        "v": "cdaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          -1
+        ],
+        "right": [
+          1,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cba",
+        "v": "bcba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cbd",
+        "v": "cdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cbd",
+        "v": "bcbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cbd",
+        "v": "bcdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cca",
+        "v": "bcca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cca",
+        "v": "cbca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccb",
+        "v": "bccb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccb",
+        "v": "cbcb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccc",
+        "v": "bccc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccc",
+        "v": "cbcc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccc",
+        "v": "ccbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccd",
+        "v": "bccd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccd",
+        "v": "cbcd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          2
+        ],
+        "right": [
+          1,
+          0,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cda",
+        "v": "bcda"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cdc",
+        "v": "bcdc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cdc",
+        "v": "cbdc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cdc",
+        "v": "ccdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cdc",
+        "v": "cdbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          -2
+        ],
+        "right": [
+          -1,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dab",
+        "v": "abda"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          -2
+        ],
+        "right": [
+          -1,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dab",
+        "v": "adba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          4,
+          4
+        ],
+        "right": [
+          1,
+          4,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dac",
+        "v": "dabc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          4
+        ],
+        "right": [
+          2,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dad",
+        "v": "ddaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          4
+        ],
+        "right": [
+          1,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dca",
+        "v": "bdca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          4
+        ],
+        "right": [
+          1,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dca",
+        "v": "cdda"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          4
+        ],
+        "right": [
+          1,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dca",
+        "v": "dbca"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcb",
+        "v": "bdcb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcb",
+        "v": "cbdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcb",
+        "v": "cdbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcb",
+        "v": "cddb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          0,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcb",
+        "v": "dbcb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcc",
+        "v": "bdcc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcc",
+        "v": "cddc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcc",
+        "v": "dbcc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcc",
+        "v": "dcbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          8
+        ],
+        "right": [
+          0,
+          0,
+          8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcd",
+        "v": "bdcd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          8
+        ],
+        "right": [
+          0,
+          0,
+          8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcd",
+        "v": "cddd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          8
+        ],
+        "right": [
+          0,
+          0,
+          8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcd",
+        "v": "dbcd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ddc",
+        "v": "bddc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ddc",
+        "v": "dbdc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ddc",
+        "v": "dcdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          16
+        ],
+        "right": [
+          0,
+          0,
+          16
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ddc",
+        "v": "ddbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -4,
+          -2
+        ],
+        "right": [
+          -4,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "aabd",
+        "v": "aadb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -4,
+          -4
+        ],
+        "right": [
+          -4,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "abdd",
+        "v": "adbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -4,
+          -4
+        ],
+        "right": [
+          -4,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "abdd",
+        "v": "addb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          -4,
+          -2
+        ],
+        "right": [
+          -2,
+          -4,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "acbd",
+        "v": "acdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          2
+        ],
+        "right": [
+          -2,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "babd",
+        "v": "badb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -1,
+          2
+        ],
+        "right": [
+          -1,
+          2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdab",
+        "v": "dbab"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -4,
+          4
+        ],
+        "right": [
+          1,
+          -4,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdac",
+        "v": "dbac"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          -4
+        ],
+        "right": [
+          2,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdad",
+        "v": "dbad"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -4
+        ],
+        "right": [
+          1,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdda",
+        "v": "dbda"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -4
+        ],
+        "right": [
+          1,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdda",
+        "v": "ddba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -8
+        ],
+        "right": [
+          0,
+          -8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bddd",
+        "v": "dbdd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -8
+        ],
+        "right": [
+          0,
+          -8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bddd",
+        "v": "ddbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -8
+        ],
+        "right": [
+          0,
+          -8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bddd",
+        "v": "dddb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          0,
+          -2
+        ],
+        "right": [
+          -2,
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cabd",
+        "v": "cadb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          0,
+          -2
+        ],
+        "right": [
+          1,
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cbda",
+        "v": "cdba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          0,
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          0,
+          0,
+          0,
+          -2
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ccbd",
+        "v": "ccdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          0,
+          4
+        ],
+        "right": [
+          2,
+          0,
+          4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cdad",
+        "v": "dcaa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          -4
+        ],
+        "right": [
+          -2,
+          -4
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dabd",
+        "v": "dadb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          0,
+          -8
+        ],
+        "right": [
+          0,
+          0,
+          -8
+        ],
+        "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "dcbd",
+        "v": "dcdb"
+      }
+    ],
+    "independent_context_checks": 8134,
+    "initial_groups": 14,
+    "law_count": 166,
+    "matched_fixed_grid_queries": 5797,
+    "proof_service_calls": 169,
+    "query_count": 1364,
+    "reference_classes": 175,
+    "reference_max_degree": 16,
+    "refinement_trace": [
+      {
+        "anchor": 1,
+        "contrast_proof": {
+          "difference": [
+            0,
+            2
+          ],
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            -1
+          ],
+          "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+          "status": "NOT_GLOBAL",
+          "u": "",
+          "v": "b"
+        },
+        "groups_after": 97,
+        "groups_before": 14,
+        "reports": [
+          1,
+          -1
+        ],
+        "u": "",
+        "v": "b"
+      },
+      {
+        "anchor": 2,
+        "contrast_proof": {
+          "difference": [
+            0,
+            1,
+            -1
+          ],
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            0,
+            1
+          ],
+          "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+          "status": "NOT_GLOBAL",
+          "u": "",
+          "v": "c"
+        },
+        "groups_after": 174,
+        "groups_before": 97,
+        "reports": [
+          2,
+          4
+        ],
+        "u": "",
+        "v": "c"
+      },
+      {
+        "anchor": 3,
+        "contrast_proof": {
+          "difference": [
+            0,
+            2,
+            -5,
+            4,
+            -1
+          ],
+          "left": [
+            1,
+            -2,
+            1
+          ],
+          "right": [
+            1,
+            -4,
+            6,
+            -4,
+            1
+          ],
+          "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+          "status": "NOT_GLOBAL",
+          "u": "bac",
+          "v": "bacc"
+        },
+        "groups_after": 175,
+        "groups_before": 174,
+        "reports": [
+          4,
+          16
+        ],
+        "u": "bac",
+        "v": "bacc"
+      }
+    ],
+    "representatives": [
+      "",
+      "a",
+      "b",
+      "c",
+      "d",
+      "aa",
+      "ab",
+      "ac",
+      "ad",
+      "ba",
+      "bd",
+      "ca",
+      "cb",
+      "cc",
+      "cd",
+      "da",
+      "dc",
+      "dd",
+      "aaa",
+      "aab",
+      "aac",
+      "aad",
+      "abd",
+      "aca",
+      "acb",
+      "acc",
+      "acd",
+      "ada",
+      "adc",
+      "add",
+      "baa",
+      "bab",
+      "bac",
+      "bad",
+      "bda",
+      "bdd",
+      "caa",
+      "cab",
+      "cac",
+      "cad",
+      "cba",
+      "cbd",
+      "cca",
+      "ccb",
+      "ccc",
+      "ccd",
+      "cda",
+      "cdc",
+      "dab",
+      "dac",
+      "dad",
+      "dca",
+      "dcb",
+      "dcc",
+      "dcd",
+      "dda",
+      "ddc",
+      "ddd",
+      "aaaa",
+      "aaab",
+      "aaac",
+      "aaad",
+      "aabd",
+      "aaca",
+      "aacb",
+      "aacc",
+      "aacd",
+      "aada",
+      "aadc",
+      "aadd",
+      "abdd",
+      "acaa",
+      "acab",
+      "acac",
+      "acad",
+      "acba",
+      "acbd",
+      "acca",
+      "accb",
+      "accc",
+      "accd",
+      "acda",
+      "acdc",
+      "adab",
+      "adac",
+      "adad",
+      "adca",
+      "adcb",
+      "adcc",
+      "adcd",
+      "adda",
+      "addc",
+      "addd",
+      "baaa",
+      "baab",
+      "baac",
+      "baad",
+      "babd",
+      "baca",
+      "bacb",
+      "bacc",
+      "bacd",
+      "bada",
+      "badc",
+      "badd",
+      "bdab",
+      "bdac",
+      "bdad",
+      "bdda",
+      "bddd",
+      "caaa",
+      "caab",
+      "caac",
+      "caad",
+      "cabd",
+      "caca",
+      "cacb",
+      "cacc",
+      "cacd",
+      "cada",
+      "cadc",
+      "cadd",
+      "cbaa",
+      "cbab",
+      "cbac",
+      "cbad",
+      "cbda",
+      "ccaa",
+      "ccab",
+      "ccac",
+      "ccad",
+      "ccba",
+      "ccbd",
+      "ccca",
+      "cccb",
+      "cccc",
+      "cccd",
+      "ccda",
+      "ccdc",
+      "cdab",
+      "cdac",
+      "cdad",
+      "cdca",
+      "cdcb",
+      "cdcc",
+      "cdcd",
+      "dabd",
+      "daca",
+      "dacb",
+      "dacc",
+      "dacd",
+      "dada",
+      "dadc",
+      "dadd",
+      "dcab",
+      "dcac",
+      "dcad",
+      "dcba",
+      "dcbd",
+      "dcca",
+      "dccb",
+      "dccc",
+      "dccd",
+      "dcda",
+      "dcdc",
+      "ddab",
+      "ddac",
+      "ddad",
+      "ddca",
+      "ddcb",
+      "ddcc",
+      "ddcd",
+      "ddda",
+      "dddc",
+      "dddd"
+    ],
+    "scope": "every proved identity holds in arbitrary integer state/context; catalogue finite, not exhaustive over all words",
+    "status": "EXACT_FOR_ENUMERATED_WORDS",
+    "words": 341
+  },
+  "changed_source": {
+    "anchors": [
+      0,
+      1,
+      2
+    ],
+    "conditional_guards": [
+      {
+        "degree": 1,
+        "guard_polynomial": [
+          0,
+          2
+        ],
+        "scope": "all integer x with guard_polynomial(x)=0",
+        "u": "",
+        "v": "b",
+        "witness": 1
+      },
+      {
+        "degree": 2,
+        "guard_polynomial": [
+          0,
+          -1,
+          1
+        ],
+        "scope": "all integer x with guard_polynomial(x)=0",
+        "u": "c",
+        "v": "d",
+        "witness": 2
+      }
+    ],
+    "depth": 3,
+    "direct_arithmetic_checks": 510,
+    "final_groups": 66,
+    "global_laws": [
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "",
+        "v": "bb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          1
+        ],
+        "right": [
+          1,
+          1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "a",
+        "v": "abb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          1
+        ],
+        "right": [
+          1,
+          1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "a",
+        "v": "bba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          -1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "b",
+        "v": "aba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          -1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "b",
+        "v": "bbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "abc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "bbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          1,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "c",
+        "v": "cbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          2
+        ],
+        "right": [
+          0,
+          2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "d",
+        "v": "bbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          2
+        ],
+        "right": [
+          0,
+          2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "d",
+        "v": "bdb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          2
+        ],
+        "right": [
+          0,
+          2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "d",
+        "v": "dbb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "ad",
+        "v": "daa"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2
+        ],
+        "right": [
+          0,
+          -2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bd",
+        "v": "db"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          -2,
+          -2
+        ],
+        "right": [
+          -2,
+          -2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "abd",
+        "v": "adb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          1,
+          -2
+        ],
+        "right": [
+          1,
+          -2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bda",
+        "v": "dba"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2,
+          4
+        ],
+        "right": [
+          0,
+          -2,
+          4
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdc",
+        "v": "dbc"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          -4
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdd",
+        "v": "dbd"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -4
+        ],
+        "right": [
+          0,
+          -4
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "bdd",
+        "v": "ddb"
+      },
+      {
+        "difference": [
+          0
+        ],
+        "left": [
+          0,
+          -2,
+          -2
+        ],
+        "right": [
+          0,
+          -2,
+          -2
+        ],
+        "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+        "status": "PROVED_ALL_INTEGER_STATES",
+        "u": "cbd",
+        "v": "cdb"
+      }
+    ],
+    "independent_context_checks": 931,
+    "initial_groups": 8,
+    "law_count": 19,
+    "matched_fixed_grid_queries": 765,
+    "proof_service_calls": 21,
+    "query_count": 255,
+    "reference_classes": 66,
+    "reference_max_degree": 8,
+    "refinement_trace": [
+      {
+        "anchor": 1,
+        "contrast_proof": {
+          "difference": [
+            0,
+            2
+          ],
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            0,
+            -1
+          ],
+          "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+          "status": "NOT_GLOBAL",
+          "u": "",
+          "v": "b"
+        },
+        "groups_after": 41,
+        "groups_before": 8,
+        "reports": [
+          1,
+          -1
+        ],
+        "u": "",
+        "v": "b"
+      },
+      {
+        "anchor": 2,
+        "contrast_proof": {
+          "difference": [
+            0,
+            -1,
+            1
+          ],
+          "left": [
+            0,
+            1,
+            1
+          ],
+          "right": [
+            0,
+            2
+          ],
+          "source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+          "status": "NOT_GLOBAL",
+          "u": "c",
+          "v": "d"
+        },
+        "groups_after": 66,
+        "groups_before": 41,
+        "reports": [
+          6,
+          4
+        ],
+        "u": "c",
+        "v": "d"
+      }
+    ],
+    "representatives": [
+      "",
+      "a",
+      "b",
+      "c",
+      "d",
+      "aa",
+      "ab",
+      "ac",
+      "ad",
+      "ba",
+      "bc",
+      "bd",
+      "ca",
+      "cb",
+      "cc",
+      "cd",
+      "da",
+      "dc",
+      "dd",
+      "aaa",
+      "aab",
+      "aac",
+      "aad",
+      "abd",
+      "aca",
+      "acb",
+      "acc",
+      "acd",
+      "ada",
+      "adc",
+      "add",
+      "baa",
+      "bab",
+      "bac",
+      "bad",
+      "bca",
+      "bcb",
+      "bcc",
+      "bcd",
+      "bda",
+      "bdc",
+      "bdd",
+      "caa",
+      "cab",
+      "cac",
+      "cad",
+      "cba",
+      "cbc",
+      "cbd",
+      "cca",
+      "ccb",
+      "ccc",
+      "ccd",
+      "cda",
+      "cdc",
+      "cdd",
+      "dab",
+      "dac",
+      "dad",
+      "dca",
+      "dcb",
+      "dcc",
+      "dcd",
+      "dda",
+      "ddc",
+      "ddd"
+    ],
+    "scope": "every proved identity holds in arbitrary integer state/context; catalogue finite, not exhaustive over all words",
+    "status": "EXACT_FOR_ENUMERATED_WORDS",
+    "words": 85
+  },
+  "changed_source_sha256": "c73bb8324cb3b47b0ddf12032d04ada09855f777ce1c41f7fcd263f838357947",
+  "deep_context_proof": {
+    "difference": [
+      0
+    ],
+    "left": [
+      -427,
+      -32
+    ],
+    "right": [
+      -427,
+      -32
+    ],
+    "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d",
+    "status": "PROVED_ALL_INTEGER_STATES",
+    "u": "aaaaaaaaaaaaadabdabdabdabdab",
+    "v": "aaaaaaaaaaaaabbdabdabdabdabdab"
+  },
+  "degree_witnesses": {
+    "0": 1,
+    "1": 2,
+    "2": 4,
+    "3": 8,
+    "4": 16,
+    "5": 32,
+    "6": 64,
+    "7": 128,
+    "8": 256
+  },
+  "extended_catalogue": {
+    "anchors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "depth": 5,
+    "direct_arithmetic_checks": 8190,
+    "final_groups": 512,
+    "full_catalogue_sha256": "56244575fb007483d3c3df46b67b94e5d93248b3f2b98d1fbcc4d55afa750dfe",
+    "independent_context_checks": 41797,
+    "initial_groups": 30,
+    "law_count": 853,
+    "matched_fixed_grid_queries": 45045,
+    "proof_service_calls": 856,
+    "query_count": 5460,
+    "reference_max_degree": 32,
+    "words": 1365
+  },
+  "first_drift_witness": {
+    "anchor": 1,
+    "new": [
+      2,
+      0
+    ],
+    "old": [
+      1,
+      1
+    ],
+    "u": "c",
+    "v": "bc"
+  },
+  "implementation_sha256": {
+    "cli.py": "e1c2a17e655985e2e5ddaeede177266a03c35347773e0f321f3f4955a8fb0782",
+    "discover.py": "6f2ff1a4f4419e7656e6ac31936f288393ee304f992dd4b5b7b46c772e9755fe",
+    "replay.py": "8f4cb0d914d10684653a3e13a0a02339b43e58e462412bf0c43318c0b2dcc845",
+    "source.py": "5793ff54d2d74a49a12e972c5ca1693c02a7001cc2e34c3307892d602d730c44"
+  },
+  "lost_old_law_count": 68,
+  "negative_controls": {
+    "finite_anchor_collision": {
+      "anchors": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "difference": [
+        0,
+        -6,
+        11,
+        -6,
+        1
+      ],
+      "witness": 4
+    },
+    "fixed_vs_adaptive_resolution": [
+      {
+        "adaptive_detector": true,
+        "fixed_detector": false,
+        "normalized": "1/2",
+        "retained": "1",
+        "scale": 2
+      },
+      {
+        "adaptive_detector": true,
+        "fixed_detector": false,
+        "normalized": "1/4",
+        "retained": "1",
+        "scale": 4
+      },
+      {
+        "adaptive_detector": true,
+        "fixed_detector": false,
+        "normalized": "1/16",
+        "retained": "1",
+        "scale": 16
+      },
+      {
+        "adaptive_detector": true,
+        "fixed_detector": false,
+        "normalized": "1/64",
+        "retained": "1",
+        "scale": 64
+      },
+      {
+        "adaptive_detector": true,
+        "fixed_detector": false,
+        "normalized": "1/256",
+        "retained": "1",
+        "scale": 256
+      }
+    ],
+    "mismatched_source_refused": true,
+    "raw_only": {
+      "anchors": [
+        0
+      ],
+      "candidate_groups": 4,
+      "global_laws": [],
+      "query_count": 21,
+      "status": "PROVISIONAL",
+      "words": 21
+    }
+  },
+  "rank_witnesses": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8
+  },
+  "release_authorized": false,
+  "schema": "open-depth-recognition-law/1",
+  "source_sha256": "7c75ba48aa15b88186fa4076a3c88528823ad4fc244536877c333ec6a2769a0d"
+}

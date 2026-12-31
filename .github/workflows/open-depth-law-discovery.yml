@@ -1,0 +1,23 @@
+name: Open-depth exact law discovery
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  exact-open-depth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Preserve bounded source replay
+        run: python -B -m ai_trust_enablement.law_discovery.replay --check
+      - name: Open-depth exact proof and negative controls
+        run: |
+          python -B -m ai_trust_enablement.law_discovery.open_depth.replay
+          python -OB -m ai_trust_enablement.law_discovery.open_depth.replay
+          python -B -m ai_trust_enablement.law_discovery.open_depth.cli prove ad daa
+          python -B -m ai_trust_enablement.law_discovery.open_depth.cli discover --depth 3 --raw-only

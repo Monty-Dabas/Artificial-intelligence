@@ -10,3 +10,7 @@ The learner takes raw labels and exact sequential reports only. A justified
 rank cap and exact repeatability are required for all-depth law admission;
 without them it must refuse. No existing API is modified. The replay commands
 and scope are documented in the theorem.
+
+## Open-depth extension (31 December)
+
+[ODRL-1–8](open_depth/THEOREM.md) removes the fixed finite-rank restriction for an explicitly declared integer-polynomial source. The raw discovery routine, separate proof service, adaptive contrast, source drift, exact certificates and CLI are provided in [open_depth](open_depth/). The original bounded verifier replay remains unchanged. No proof from unbounded black-box samples alone.
