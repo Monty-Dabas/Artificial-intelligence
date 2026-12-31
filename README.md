@@ -1,5 +1,8 @@
 # Recognition Null Kernel Engine (RNKE)
 
+**31 December — [Future-complete Recognition memory](ai_trust_enablement/law_discovery/relations/FUTURE_MEMORY.md).** For declared polynomial feature actions, 5 independent running coordinates instead of 6, exact optimal rank and transport, 558 matched responses; conventional word-bank rank ties. No neural-memory, autonomous physical-law or energy claim.
+
+
 **31 December — [RSE v0.2 modular candidate-law gate](ai_trust_enablement/law_discovery/relations/MODULAR_GRID.md).** Six-index full-rank grid recognizes pointwise residual zero exactly; a DC-zero two-violation control is detected and a smaller blind grid cannot certify zero. Matched pointwise ties; no law generalization claim.
 
 **31 December — [Recognition Spectral Engine: candidate-law residual audit](ai_trust_enablement/law_discovery/relations/SPECTRAL.md).** Exact circular query bank on the existing ORQ synthetic observations, independent pointwise and direct spectral baselines, and a two-violation control that cancels at four quarter-turn queries. No autonomous law proof or compute saving claim.

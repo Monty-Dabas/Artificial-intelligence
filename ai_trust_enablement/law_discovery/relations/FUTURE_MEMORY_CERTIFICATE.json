@@ -1,0 +1,21 @@
+{
+  "bytes_or_joules_measured": false,
+  "enumerated_rows": 63,
+  "extra_over_present": 4,
+  "full_coordinates": 6,
+  "implementation_sha256": "b2c4d7dc5a168d7f6caeb8cae2da77e0ea1fcea583d5776d272c17758719bc64",
+  "matched_response_checks": 558,
+  "matched_word_enumeration_rank": 5,
+  "minimal_future_coordinates": 5,
+  "observations": 12,
+  "other_controls": 8,
+  "physical_law_inferred": false,
+  "rank_history": [
+    1,
+    3,
+    5,
+    5
+  ],
+  "schema": "orq-future-memory/1",
+  "source_sha256": "14121a50c20791a40eb2571609b8547a572f7a7a1c97a05e0e98fbdad6aaf767"
+}
