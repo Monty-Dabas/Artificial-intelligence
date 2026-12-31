@@ -1,5 +1,7 @@
 # Recognition Null Kernel Engine (RNKE)
 
+**31 December — [RSE v0.2 modular candidate-law gate](ai_trust_enablement/law_discovery/relations/MODULAR_GRID.md).** Six-index full-rank grid recognizes pointwise residual zero exactly; a DC-zero two-violation control is detected and a smaller blind grid cannot certify zero. Matched pointwise ties; no law generalization claim.
+
 **31 December — [Recognition Spectral Engine: candidate-law residual audit](ai_trust_enablement/law_discovery/relations/SPECTRAL.md).** Exact circular query bank on the existing ORQ synthetic observations, independent pointwise and direct spectral baselines, and a two-violation control that cancels at four quarter-turn queries. No autonomous law proof or compute saving claim.
 
 **31 December — [Streaming rank recognition for AI law discovery](ai_trust_enablement/law_discovery/relations/STREAMING.md).** Incremental exact row banks preserve ORQ's stationary and blind polynomial kernels and trace signatures, with per-bank rank-minimal rows while retaining anchors and original evidence. Existing observed fixtures and 128 matched synthetic cases are exercised by the new replay. Optimized conventional echelon streaming ties; no neural-memory, physical-law or energy claim.

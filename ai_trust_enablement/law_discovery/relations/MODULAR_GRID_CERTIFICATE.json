@@ -1,0 +1,40 @@
+{
+  "cases": {
+    "r1_correct": {
+      "energy": "0",
+      "pointwise_nonzero": 0,
+      "status": "CERTIFIED_ZERO"
+    },
+    "r1_wrong": {
+      "energy": "198",
+      "pointwise_nonzero": 6,
+      "status": "NONZERO"
+    },
+    "r2_correct": {
+      "energy": "0",
+      "pointwise_nonzero": 0,
+      "status": "CERTIFIED_ZERO"
+    },
+    "r2_wrong": {
+      "energy": "550",
+      "pointwise_nonzero": 6,
+      "status": "NONZERO"
+    }
+  },
+  "grid": [
+    3,
+    4
+  ],
+  "limits": "Known finite exact synthetic points, not unstated physical law proof or model generalization.",
+  "minimum_channels": 6,
+  "negative": {
+    "grid_detects_both": true,
+    "pointwise_acceptance_retained": true,
+    "smaller_grid_blind": true,
+    "two_violations_dc_zero": true
+  },
+  "occupied_bins": 7,
+  "rank": 6,
+  "source_sha256": "14121a50c20791a40eb2571609b8547a572f7a7a1c97a05e0e98fbdad6aaf767",
+  "status": "PASS"
+}
