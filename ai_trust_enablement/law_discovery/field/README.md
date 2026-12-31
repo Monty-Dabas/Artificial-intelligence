@@ -5,7 +5,7 @@
 Recover differential-polynomial PDE generators from exact formal-jet reports,
 find conserved density/flux pairs, quotient out total derivatives, and
 generate the classical KdV infinite conservation hierarchy via a Riccati
-recurrence. The complete all-degree obstruction for heat, viscous Burgers
+recurrence and prove completeness of its local polynomial density quotient at every weight. The complete all-degree obstruction for heat, viscous Burgers
 and viscous KdV is proved using symmetric polynomial symbols. Airy has a
 separate complete mass/quadratic classification.
 

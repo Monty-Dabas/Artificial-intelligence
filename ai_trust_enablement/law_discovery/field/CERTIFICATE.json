@@ -3031,7 +3031,901 @@
     "discover.py": "9b3d9c96aca8cae6acbec8d750909cbe321b0919f710902164b5a07d2522c697",
     "hierarchy.py": "4e5373c22b6ee185aec953b1f5049f2c16c362c53b0838803b67fb17f036a045",
     "jets.py": "1bbcdc88aeeb097a1366ca4f6bbfba2bca54c3af5f895b3512483ad6597aecb4",
-    "replay.py": "a50c1d497bcdb37689ff0f0fb3f90642ab15da27334103f5f84e2b0a815d8c2b"
+    "replay.py": "830935d2ea7f27805212a9a1cb83426db33d2360b89f2d97d0d85f5a5a4b8ac7"
+  },
+  "kdv_odd_weight_controls": {
+    "11": {
+      "candidates": 14,
+      "kernel_dimension": 12,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              4,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              5,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "-1"
+            ],
+            [
+              6,
+              "10"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "-2"
+            ],
+            [
+              8,
+              "5"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              9,
+              "5"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              10,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              11,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              12,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              13,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [],
+      "nontrivial_dimension": 0,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 2,
+      "raw_jets": 3,
+      "raw_kernel_replay_sha256": "578e6b28879480ce4632c51c366e9f386c260f808bf3c83d3ad6be07c6d8c524",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 12,
+      "weight": 11
+    },
+    "13": {
+      "candidates": 24,
+      "kernel_dimension": 21,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "4"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              4,
+              "6"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              5,
+              "3"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "-1"
+            ],
+            [
+              6,
+              "15"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "-2"
+            ],
+            [
+              8,
+              "15"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ],
+            [
+              9,
+              "15"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ],
+            [
+              10,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "-3"
+            ],
+            [
+              11,
+              "14"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ],
+            [
+              12,
+              "14"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              13,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              14,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "-2"
+            ],
+            [
+              15,
+              "7"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ],
+            [
+              16,
+              "7"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "-1"
+            ],
+            [
+              17,
+              "7"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              18,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              19,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              20,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              21,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              22,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              23,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [],
+      "nontrivial_dimension": 0,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 3,
+      "raw_jets": 4,
+      "raw_kernel_replay_sha256": "14c6a08d19de9ede6be2a05f66eaabc0caa8df5df1a55f14168baaaa574f228a",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 21,
+      "weight": 13
+    },
+    "3": {
+      "candidates": 1,
+      "kernel_dimension": 1,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [],
+      "nontrivial_dimension": 0,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 0,
+      "raw_jets": 1,
+      "raw_kernel_replay_sha256": "8fe86dbfe004560fe7923aaf491e583950def2e2646783262496064c7ae374c0",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 1,
+      "weight": 3
+    },
+    "5": {
+      "candidates": 2,
+      "kernel_dimension": 2,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [],
+      "nontrivial_dimension": 0,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 0,
+      "raw_jets": 1,
+      "raw_kernel_replay_sha256": "b2523cee1aa6ce1e78ca8673e9c7bc2f5846d28de4ea9bb5a435341c015dbff8",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 2,
+      "weight": 5
+    },
+    "7": {
+      "candidates": 4,
+      "kernel_dimension": 4,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              2,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [],
+      "nontrivial_dimension": 0,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 0,
+      "raw_jets": 1,
+      "raw_kernel_replay_sha256": "57e0fb8bd17db7abbb84bb5df323202756f6720a486fd3e0d661736a171c3fc1",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 4,
+      "weight": 7
+    },
+    "9": {
+      "candidates": 8,
+      "kernel_dimension": 7,
+      "kernel_relations": [
+        {
+          "relation": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "2"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              5,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              6,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        },
+        {
+          "relation": [
+            [
+              7,
+              "1"
+            ]
+          ],
+          "residual": [],
+          "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2"
+        }
+      ],
+      "laws": [],
+      "nontrivial_dimension": 0,
+      "points": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 1,
+      "raw_jets": 2,
+      "raw_kernel_replay_sha256": "271dd7e6ab30bfc4a3238781d8b3d4dba8a564f7aba78e487a23db7c50e5e385",
+      "source_sha256": "376a296d7d98bbe4424148b9bc92274abe2163e47d77ac78e7cda76e3d645af2",
+      "through": false,
+      "trivial_dimension": 7,
+      "weight": 9
+    }
   },
   "kdv_weights": {
     "10": {

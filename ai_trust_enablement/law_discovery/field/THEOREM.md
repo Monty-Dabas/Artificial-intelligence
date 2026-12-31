@@ -137,7 +137,7 @@ baseline, with no raw probes necessary if the full K is already known.
 The replay certifies equality with that baseline, not a superiority claim
 over symbolic computation. At KdV weights 2,4,6,8,10,12, the candidate
 counts are 1,2,4,7,12,21; adaptive residual evaluations 1,1,2,3,4,7;
-and each complete weighted quotient has dimension one. Every relation and
+and each complete weighted quotient has dimension one. The all-weight completeness theorem below proves why. Every relation and
 point is preserved in the replay certificate. Raw-only reports refuse,
 and a fabricated all-zero raw response contradicts the exact contrast.
 
@@ -274,7 +274,7 @@ The recurrence is the classical Riccati generating construction, used
 here as a proof-carrying open-depth extension of the discovered finite
 classes. The source remains KdV, not a newly proposed natural law.
 
-## LFRI-9. Infinite independent nontrivial classes and exact even-degree removal
+## LFRI-9. Infinite independent nontrivial classes, even-coefficient removal and all-degree completeness
 
 Every odd coefficient r_{2j+1}, j>=0, is nontrivial, and these classes
 are linearly independent. Every even coefficient is a total derivative.
@@ -314,9 +314,36 @@ therefore has well-defined differential-polynomial coefficients by its
 formal power series. The left side contains precisely twice the even
 coefficients. Each is a total derivative. □
 
-No claim is made here that this sequence exhausts all possible KdV local
-conservation classes at all weights; the finite exact quotient result
-LFRI-3 proves completeness only for the replayed trial sectors.
+**Proof (completeness of the local polynomial quotient).** KdV is homogeneous:
+T raises the weight by three; X raises it by one. Thus every weight
+component of a conserved density is conserved separately, since the ideal
+of total derivatives is graded. Fix one weight w>0 and a nontrivial class.
+Remove all trivial lower-degree homogeneous parts, using commutation of
+T and X. Its lowest ordinary polynomial degree d cannot exceed two:
+if d>=3, the lowest-degree part of the conservation condition is the
+linear Airy action (the quadratic KdV field term raises degree).
+LFRI-6 shows its symbol is multiplied by a nonzero s_3 modulo s_1
+for d>=3; the quotient domain forces that lowest component to be a
+total derivative, contradicting selection. A linear term contributes
+only mass at weight two, since u_j=Xu_{j-1} for j>=1. Thus for w>2 any
+nontrivial homogeneous class has a nontrivial quadratic component.
+The map from weight-w conservation classes to their quadratic symbol
+class is linear and injective by the preceding lowest-degree obstruction.
+At weight w its symbol has degree w-4 in xi_1,xi_2. Restriction to
+(t,-t) is even (by symmetry), so the image space has dimension zero
+if w<4 or w is odd, and at most one if w>=4 is even. For each even
+w>=4 the generated r_{w-1} has nonzero quadratic symbol by the proof
+above, supplying exactly one dimension. Weight two is mass; weight zero
+is constant/trivial and weight one contains nothing. Summing finitely
+many weight components proves that the odd Riccati coefficients form
+a complete vector-space basis of **all** translation-invariant local
+differential-polynomial conservation densities modulo total derivatives
+and constants for the declared KdV equation. □
+
+This classification does not cover nonlocal, explicitly space/time
+dependent, nonpolynomial or multi-field densities. The finite replay is
+an independent check of the class dimension and generator agreement,
+not the basis of the all-order proof.
 
 ## LFRI-10. Discovery/generation agreement and source-change refusal
 
@@ -325,7 +352,9 @@ same six weight-2 through weight-12 KdV density classes. The finite search
 supplies explicit representatives and fluxes; independent Euler signatures
 match the generated representatives up to nonzero rational scalars.
 Generated coefficients r_1 through r_15 pass exact local flux equality,
-with eight odd nontrivial classes and seven even trivial classes.
+with eight odd nontrivial classes and seven even trivial classes. Odd
+weights 3,5,7,9,11,13 are independently searched and have zero nontrivial
+classes, as predicted by the all-weight classification.
 The proof of LFRI-8–9 covers every finite order, not just these checks.
 
 The mutation to viscous KdV produces a nonzero Euler residual for the

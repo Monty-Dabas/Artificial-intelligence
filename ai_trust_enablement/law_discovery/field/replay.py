@@ -44,6 +44,11 @@ def build():
         n=w-1
         k["discovered_matches_generated_factor"]=str(proportional(euler(rho),euler(hierarchy[n])))
         kdv[str(w)]=k
+    odd={}
+    for w in (3,5,7,9,11,13):
+        _,_,k=run(bank["kdv"],w)
+        require(k["nontrivial_dimension"]==0,"odd weight gained nontrivial class")
+        odd[str(w)]=k
     control={}
     for name in ("heat","airy","burgers","viscous_kdv"):
         _,_,k=run(bank[name],8,True)
@@ -75,7 +80,7 @@ def build():
     except ValueError:mismatch=True
     else:raise ValueError("false raw source accepted")
     return {"schema":"local-field-recognition-laws/1","implementation_sha256":{k:digest(ROOT/k) for k in ("jets.py","discover.py","hierarchy.py","replay.py","cli.py")},
-            "generators":generators,"kdv_weights":kdv,"controls":control,"generated_hierarchy":generated,
+            "generators":generators,"kdv_weights":kdv,"kdv_odd_weight_controls":odd,"controls":control,"generated_hierarchy":generated,
             "negative_controls":{"total_derivative_not_new_law":compact(total),"viscous_mutation_stale_residual":compact(stale),
                                  "raw_only":raw,"raw_mismatch_refused":mismatch},"release_authorized":False}
 

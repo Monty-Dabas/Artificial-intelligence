@@ -29,4 +29,4 @@ and scope are documented in the theorem.
 
 ## Local field recognition and integrability extension (31 December)
 
-[LFRI-1–10](field/THEOREM.md) recovers formal PDE generators and exact local density/flux pairs, quotients total derivatives and extends finite KdV discovery by the classical all-order Riccati generating proof. Complete all-degree heat, Airy, Burgers and viscous KdV classifications; explicit source-change refusal. [Certificate](field/CERTIFICATE.json) · [CLI](field/cli.py). Source models explicitly declared, no new foundation or unrestricted physical-law inference.
+[LFRI-1–10](field/THEOREM.md) recovers formal PDE generators and exact local density/flux pairs, quotients total derivatives and extends finite KdV discovery by the classical all-order Riccati generating proof and a complete all-weight polynomial density classification. Complete all-degree heat, Airy, Burgers and viscous KdV classifications; explicit source-change refusal. [Certificate](field/CERTIFICATE.json) · [CLI](field/cli.py). Source models explicitly declared, no new foundation or unrestricted physical-law inference.
