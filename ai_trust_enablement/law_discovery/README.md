@@ -46,3 +46,6 @@ and scope are documented in the theorem.
 ## Source-free observed relation discovery (31 December)
 
 [ORQ-1–8](relations/THEOREM.md) · [Source-free CLI](relations/README.md) · [Certificate](relations/CERTIFICATE.json). Exact observational quotient by sample blindness and constants, adaptive rank updates, heldout class lifts and normalized interval exclusion. No governing field supplied, no global physical-law certification. Finite sample and trial-space scope; NIST interpolation control.
+
+
+**[31 December — Circular recognition checkpoint pilot](crd_checkpoint/README.md).** Exact relative additive checkpoints of declared categories, matched conventional omit-last comparison, negative controls and certificate. Counts of candidate, normalized outer, and excluded statuses; no law proof or release authority. Keep all ORQ proof objects and source traces. No physical energy saving claimed.
