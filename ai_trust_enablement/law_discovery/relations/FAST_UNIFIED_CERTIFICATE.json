@@ -1,0 +1,10 @@
+{
+  "baseline_reduced_rank": 5,
+  "fixture_sha256": "14121a50c20791a40eb2571609b8547a572f7a7a1c97a05e0e98fbdad6aaf767",
+  "long_outputs": 18,
+  "long_steps": 100,
+  "memory_rank": 5,
+  "physical_joules_measured": false,
+  "schema": "orq-ure-v11/1",
+  "short_outputs": 558
+}
