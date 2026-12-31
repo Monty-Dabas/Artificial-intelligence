@@ -18,3 +18,7 @@ and scope are documented in the theorem.
 ## Differential and nonlinear dynamics extension (31 December)
 
 [ADRL-1–8](differential/THEOREM.md): exact adaptive linear kernel discovery of polynomial differential operators; noncommuting path comparisons, infinite-dimensional Lie closure and local nonlinear ODE jets. [Certificate](differential/CERTIFICATE.json). The earlier bounded and open-depth source certificates remain unchanged.
+
+## Invariant, symmetry and rational-law extension (31 December)
+
+[IRDD](invariant/THEOREM.md) recovers exact conservation laws, commuting symmetries, dissipative balance, fields and complementary observer memory. It proves all-degree polynomial classifications in declared source families. [RERL](rational/THEOREM.md) extends discovery to rational laws through an exterior kernel and explicit decomposability and denominator gates. [IRDD certificate](invariant/CERTIFICATE.json) · [RERL certificate](rational/CERTIFICATE.json). Prior law discovery evidence remains unchanged.
