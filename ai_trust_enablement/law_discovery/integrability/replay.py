@@ -6,7 +6,7 @@ import json,sys
 from ..invariant.polynomial import require,add,scale,constant,evaluate,degree
 from ..field.jets import N,u,compact,euler
 from ..field.discover import generator_source,learn_generator
-from .discriminator import power,classify,learn_function,source,density
+from .discriminator import power,classify,learn_function,source,density,common_order_two,inverse_from_storage,recover_clock_transport
 from .formal import verify
 from ..field.hierarchy import riccati,proportional
 ROOT=Path(__file__).parent
@@ -45,11 +45,24 @@ def build():
                    "fixed_degree4_queries":5,"classification":result}
     rho,_,_=density(fixtures()["kdv"],1)
     kdv_match=str(proportional(euler(rho),euler(riccati(7)[7])))
+    f=fixtures()["kdv"];g=add(f,constant(N,7))
+    same=common_order_two(f,g)
+    different=common_order_two(f,fixtures()["tiny_cubic"])
+    require(same["same_full_local_law_space"] and same["common_order_two_dimension"]==4,"transport gauge")
+    require(not different["same_full_local_law_space"] and different["common_order_two_dimension"]==2,"distinct source common space")
+    nonlinear=common_order_two(fixtures()["cubic"],add(fixtures()["cubic"],constant(N,7)))
+    require(nonlinear["same_full_local_law_space"] and nonlinear["common_order_two_dimension"]==3,"nonquadratic transport gauge")
+    _,_,B=density(g,0,1);canonical_f=inverse_from_storage(B)
+    require(canonical_f==f,"inverse storage failed")
+    b=F(3,2);a=F(-7,5)
+    clock_drift=add(scale(source(f),b),scale(u(1),a))
+    recovered,measurements=recover_clock_transport(canonical_f,lambda pt:evaluate(clock_drift,pt))
+    require(recovered==clock_drift,"clock / transport recovery failed")
     raw,compare=functions(fixtures()["tiny_cubic"])
     require(learn_function(raw,None)["status"]=="PROVISIONAL","raw-only function admitted")
     require(learn_function(raw,compare,2)["status"]=="DEGREE_BUDGET_EXHAUSTED","cubic term rounded away")
     return {"schema":"generalized-field-integrability/1","implementation_sha256":{k:digest(ROOT/k) for k in ("discriminator.py","formal.py","replay.py","cli.py")},
-            "universal_symbolic_certificate":verify(),"kdv_second_order_matches_Riccati_factor":kdv_match,"sources":out,"negative_controls":{"raw_only_refused":True,"degree2_cap_cubic_refused":True},"release_authorized":False}
+            "universal_symbolic_certificate":verify(),"kdv_second_order_matches_Riccati_factor":kdv_match,"sources":out,"inverse_law_recognition":{"same_transport_gauge":same,"different_cubic":different,"nonquadratic_transport_gauge":nonlinear,"normalized_source":compact(canonical_f),"measurements":measurements},"negative_controls":{"raw_only_refused":True,"degree2_cap_cubic_refused":True},"release_authorized":False}
 
 if __name__=="__main__":
     p=ROOT/"CERTIFICATE.json";s=json.dumps(build(),sort_keys=True,indent=2)+"\n"

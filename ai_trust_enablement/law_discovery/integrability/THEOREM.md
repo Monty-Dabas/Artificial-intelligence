@@ -1,4 +1,4 @@
-# Generalized field integrability discriminator (GFID-1–7)
+# Generalized field integrability discriminator (GFID-1–9)
 
 31 December 2026 — extension of [LFRI](../field/THEOREM.md) and
 [UARL](../uncertain/THEOREM.md). The generator discovery now asks not only
@@ -266,3 +266,90 @@ framework foundations or conversion of information counts to physical
 joules is made. Physical application would require validation that
 the observed field is governed by the declared family, with quantified
 source errors and boundary conditions.
+
+## GFID-8. Exact observational equivalence of entire conservation catalogues
+
+For two polynomial sources with unit dispersion,
+K_f=f(u_0)u_1-u_3 and K_g=g(u_0)u_1-u_3, the following are equivalent:
+
+1. f-g is constant.
+2. Their complete conservation-density quotients through derivative order
+   two agree.
+3. Their entire translation-invariant local differential-polynomial
+   conservation-density quotients, at arbitrary finite order, agree.
+
+If f-g is not constant, their common derivative-order-two conservation
+quotient is exactly the span of mass and momentum.
+
+**Proof.** If f-g=C is constant, T_f-T_g=C X on every generator u_j
+and hence on every differential polynomial. For any density rho,
+their residuals differ by the total derivative C Xrho; thus they
+define exactly the same local conservation classes at all orders.
+This proves (1) implies (3) and (3) implies (2).
+If the order-two spaces agree, the first-order energy density of f
+is also conserved for g. GFID-4 applied with c=0,A=1 gives
+B'''=2g' whereas for f it gives B'''=2f'. Thus f'=g' and f-g
+is constant, proving (2) implies (1).
+
+For a common density, its normal form from GFID-3 gives
+A'=5c f'/6=5c g'/6. If f' differs from g', the polynomial domain has
+no zero divisors, so c=0. Then A=C and B'''=2C f'=2C g' forces C=0.
+Consequently B is at most quadratic; modulo constants it is a
+combination of mass and momentum. Those two classes are common
+for every f,g by GFID-5. □
+
+This is a complete equivalence test for the **entire** local polynomial
+conservation catalogue without enumerating all its higher-order laws.
+The blind direction is a genuine uniform spatial transport term.
+A catalogue need not reconstruct the generator; a distinction between
+the invariant law and the rate/transport of motion remains necessary.
+
+## GFID-9. Inverse recognition, missing clock and minimum complementary reports
+
+Extend the family to K=F(u_0)u_1-bu_3 with nonzero rational b.
+Divide by b: the normalized coefficient is f=F/b.
+Multiplying a derivation by a nonzero constant does not change its
+conservation quotient, so GFID-8 gives the exact equivalence criterion
+for sources (F,b),(G,d), b,d nonzero:
+
+```
+F/b - G/d is constant.
+```
+
+The normalized first-order density rho=u_1²+B(u_0) determines
+f'=B'''/2 and hence its zero-constant representative f_*=I(B'''/2).
+It can, for example, be normalized from the complete quotient through
+derivative order one by setting the u_1² coefficient to one and
+removing mass and momentum; adding those two classes does not affect
+B'''. Thus a conservation catalogue identifies the normalized nonlinear
+shape while leaving a clock scale and uniform transport unresolved.
+
+Once f_* is known, all compatible sources have
+
+```
+K = b(f_* u_1-u_3)+a u_1,       b nonzero.
+```
+
+A formal jet with u_1=0,u_3=1 gives -b; a second at u_0=0,u_1=1,u_3=0
+gives a, because f_*(0)=0. These two scalar exact observations recover
+the full field uniquely.
+
+**Proof.** Normalization by b is a nonzero scalar multiplication of the
+evolutionary derivation, preserving precisely its local conservation
+classes. GFID-8 proves both directions of the equivalence. The
+normalized density condition from GFID-4 yields the exact derivative
+f', and the only kernel of the ordinary derivative on polynomials is
+the constant. Each formal scalar generator report in the declared
+two-parameter family is a linear functional of (b,a). A single report
+cannot identify two freely variable parameters: its nullspace has
+dimension at least one and small rational displacements from any
+b!=0 remain in the domain. Two independent specified rows recover
+them, proving minimality within this exact scalar port contract. □
+
+The replay checks the entire order-two common kernel using the earlier
+complete representative basis, shows that a tiny cubic change leaves
+only the two common mass/momentum classes while addition of a constant
+preserves all classes, and recovers a field with b=3/2, a=-7/5 from two
+reports. This is a precise target-relative complementary-memory/
+observer-identification result; no assumption of arbitrary observer
+invariance or physical clock-free dynamics is made.

@@ -33,4 +33,4 @@ and scope are documented in the theorem.
 
 ## Generalized field integrability discriminator (31 December)
 
-[GFID-1–7](integrability/THEOREM.md) upgrades the field discovery into a source-family classifier. Exact adaptive recovery of nonlinear coefficient f, complete normal form through derivative order two, a sharp f''' gate, symbolic function-jet certificate and seven fixture classifications. [Certificate](integrability/CERTIFICATE.json) · [CLI](integrability/cli.py).
+[GFID-1–9](integrability/THEOREM.md) upgrades the field discovery into a source-family classifier. Exact adaptive recovery of nonlinear coefficient f, complete normal form through derivative order two, a sharp f''' gate, symbolic function-jet certificate and seven fixture classifications and entire-catalogue inverse equivalence with a minimum complementary report theorem. [Certificate](integrability/CERTIFICATE.json) · [CLI](integrability/cli.py).

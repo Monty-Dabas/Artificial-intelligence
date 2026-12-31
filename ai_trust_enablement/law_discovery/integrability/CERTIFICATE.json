@@ -1,9 +1,238 @@
 {
   "implementation_sha256": {
     "cli.py": "db0c20fc95e0d977a23528274b43913a499ef7c076997524c6da910a032b27d9",
-    "discriminator.py": "bcfe9a91a88d579945e60fff15c9310f3393b7b67b60d71b761a5d3e7bec6301",
+    "discriminator.py": "ce788eca1326d0b3d8aab5e883d564fa14a8dd91a2c73f7ee5f36a43528aac95",
     "formal.py": "70ea67a019a62ea75c8a4d0314be22db3e196f48f9e72c530ece0151942a6eb9",
-    "replay.py": "f81411ec03707b17fd48f30ae88f52c1d1aee2eda2e22648dcbce1e02f6dfb3c"
+    "replay.py": "28956bac597e3d18eaddc697ce51362f4b00bdd8cf9e48c280a76ce7efa0d126"
+  },
+  "inverse_law_recognition": {
+    "different_cubic": {
+      "common_order_two_dimension": 2,
+      "derivative_difference": [
+        [
+          [
+            [
+              0,
+              2
+            ]
+          ],
+          "-3/1000000000000"
+        ]
+      ],
+      "laws": [
+        [
+          [
+            [
+              [
+                0,
+                1
+              ]
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            "1/2"
+          ]
+        ]
+      ],
+      "same_full_local_law_space": false
+    },
+    "measurements": {
+      "dispersion": "3/2",
+      "probes": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transport": "-7/5"
+    },
+    "nonquadratic_transport_gauge": {
+      "common_order_two_dimension": 3,
+      "derivative_difference": [],
+      "laws": [
+        [
+          [
+            [
+              [
+                0,
+                1
+              ]
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            "1/2"
+          ]
+        ],
+        [
+          [
+            [
+              [
+                1,
+                2
+              ]
+            ],
+            "1"
+          ],
+          [
+            [
+              [
+                0,
+                5
+              ]
+            ],
+            "1/10"
+          ]
+        ]
+      ],
+      "same_full_local_law_space": true
+    },
+    "normalized_source": [
+      [
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        "6"
+      ]
+    ],
+    "same_transport_gauge": {
+      "common_order_two_dimension": 4,
+      "derivative_difference": [],
+      "laws": [
+        [
+          [
+            [
+              [
+                0,
+                1
+              ]
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            "1/2"
+          ]
+        ],
+        [
+          [
+            [
+              [
+                1,
+                2
+              ]
+            ],
+            "1"
+          ],
+          [
+            [
+              [
+                0,
+                3
+              ]
+            ],
+            "2"
+          ]
+        ],
+        [
+          [
+            [
+              [
+                2,
+                2
+              ]
+            ],
+            "1/2"
+          ],
+          [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "5"
+          ],
+          [
+            [
+              [
+                0,
+                4
+              ]
+            ],
+            "5/2"
+          ]
+        ]
+      ],
+      "same_full_local_law_space": true
+    }
   },
   "kdv_second_order_matches_Riccati_factor": "-64",
   "negative_controls": {

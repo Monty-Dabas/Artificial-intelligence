@@ -104,3 +104,35 @@ def learn_function(raw,compare=None,max_degree=8):
         require(evaluate(p,(x,)+(0,)*(N-1))!=vals[-1],"function contrast failed")
         trace.append({"degree":d0,"status":"CONTRAST","point":x,"residual":proof["residual"]})
     return {"status":"DEGREE_BUDGET_EXHAUSTED","points":pts,"trace":trace,"function":None}
+
+def common_order_two(f,g):
+    """Exact common local polynomial quotient through order two."""
+    coeffs=[(0,0,1,0),(0,0,0,1),(0,1,0,0)]
+    if not d(f,3):coeffs.append((1,0,0,0))
+    densities=[density(f,*v)[0] for v in coeffs]
+    cols=[euler(evolve(p,source(g))) for p in densities]
+    inds,rels=columns_kernel(cols)
+    laws=[]
+    for r in rels:
+        p={}
+        for i,c in r.items():p=add(p,densities[i],c)
+        require(not euler(evolve(p,source(f))) and not euler(evolve(p,source(g))),"common law residual")
+        laws.append(compact(p))
+    same=not d(add(f,g,-1))
+    require(len(laws)==(len(densities) if same else 2),"source equivalence classification mismatch")
+    return {"same_full_local_law_space":same,"common_order_two_dimension":len(laws),"laws":laws,
+            "derivative_difference":compact(d(add(f,g,-1)))}
+
+def inverse_from_storage(B):
+    """Given normalized first-order storage rho=u1²+B(u), recover f modulo constant."""
+    f_only(B)
+    return scale(antiderivative(d(B,3)),F(1,2))
+
+def recover_clock_transport(normalized_zero_constant_f,raw):
+    """Two formal-jet reports recover dispersion b and drift a."""
+    require(evaluate(normalized_zero_constant_f,(0,)*N)==0,"constant gauge not removed")
+    q0=(0,0,0,1)+(0,)*(N-4)
+    q1=(0,1)+(0,)*(N-2)
+    b=-raw(q0);a=raw(q1)
+    require((type(b) is int or isinstance(b,F)) and (type(a) is int or isinstance(a,F)) and b,"invalid exact transport reports")
+    return add(scale(source(normalized_zero_constant_f),b),scale(u(1),a)),{"dispersion":str(b),"transport":str(a),"probes":[list(q0),list(q1)]}
