@@ -38,3 +38,7 @@ and scope are documented in the theorem.
 ## Run the integrated laboratory on a new mathematical source
 
 [Laboratory guide](lab/README.md) · [Four exact source profiles](lab/EXAMPLES.json) · [Integration certificate](lab/CERTIFICATE.json). One offline CLI over the new engines, with strict JSON source contracts, explicit refusal and provisional modes, source-bound output hashes and deterministic replay. Historical certificates are unchanged.
+
+## Observation-first model and adaptive law recognition (31 December)
+
+[OCAL-1–9](observed/THEOREM.md) · [Observation laboratory](observed/README.md) · [Certificate](observed/CERTIFICATE.json). State/rate intervals and time snapshots, derivative-free necessary constraints, exact incremental polytope exclusion, conditional common law kernels, off-trajectory ambiguity, minimax target-specific experiments and distinct validated trajectory witnesses. Public NIST BoxBOD observed-data pilot under explicitly hypothetical uncertainty scenarios. No experimental source authentication or physical-law certification.

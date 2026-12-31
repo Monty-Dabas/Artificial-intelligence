@@ -1,0 +1,3823 @@
+{
+  "binary_float_refused": true,
+  "controlled": {
+    "constant": {
+      "full_output_sha256": "131ec2fe071b48a64f5a2ec29e7ad8abb533f27e15206b41cd6c1aaa9f5dea35",
+      "input_sha256": "f3adb362896a93c83aa27ef313ee1f3e234e733d56211fd9ce7513482a2b96f0",
+      "models": {
+        "constant": {
+          "heldout_region": {
+            "affine_dimension": 0,
+            "parameter_bounds": [
+              [
+                "2",
+                "2"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "train:0:integral:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "label": "train:0:integral:0:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "hold:0:integral:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "hold:0:integral:0:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "hold:0:trapezoid:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "hold:0:trapezoid:0:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "2"
+              ]
+            ]
+          },
+          "heldout_status": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+          "train_laws": {
+            "affine_basis_size": 1,
+            "degree": 2,
+            "dimension_including_constant": 1,
+            "laws": [
+              [
+                [
+                  [
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "scope": "all fixed polynomial laws in finite degree space common to the rational OUTER parameter set"
+          },
+          "train_region": {
+            "affine_dimension": 0,
+            "parameter_bounds": [
+              [
+                "2",
+                "2"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "train:0:integral:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "label": "train:0:integral:0:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "train:0:trapezoid:0:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "2"
+              ]
+            ]
+          }
+        }
+      },
+      "shared_training_laws": {
+        "dimension_including_constant": 1,
+        "laws": [
+          [
+            [
+              [
+                0
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "scope": "only named source library, declared interval contract and polynomial trial degree; no claim of an unrestricted physical law",
+        "status": "CONDITIONAL_COMMON_LAWS"
+      }
+    },
+    "exact_target_probe": {
+      "full_output_sha256": "f88d7b849d1509ffe2ce81b5a8a3b6ea4a25838d7e7acb43eade220c75113ebf",
+      "input_sha256": "b87eddb0f136bafcf4747547c5d63d32e5034f51cf6b83a1a2fb85a821b4183b",
+      "models": {
+        "damped": {
+          "heldout_region": {
+            "affine_dimension": 1,
+            "parameter_bounds": [
+              [
+                "19881059/19950045",
+                "20052341/19950045"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 5,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 5,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 7,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 7,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 8,
+                "label": "damping_probe:rate:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 6,
+                "label": "damping_probe:rate:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "19881059/19950045",
+                "0"
+              ],
+              [
+                "20052341/19950045",
+                "0"
+              ]
+            ]
+          },
+          "heldout_status": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+          "train_laws": {
+            "affine_basis_size": 2,
+            "degree": 2,
+            "dimension_including_constant": 2,
+            "laws": [
+              [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "1"
+                ]
+              ],
+              [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    2,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "scope": "all fixed polynomial laws in finite degree space common to the rational OUTER parameter set"
+          },
+          "train_region": {
+            "affine_dimension": 1,
+            "parameter_bounds": [
+              [
+                "19881059/19950045",
+                "20052341/19950045"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 5,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 5,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 7,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 7,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 8,
+                "label": "damping_probe:rate:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 6,
+                "label": "damping_probe:rate:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "19881059/19950045",
+                "0"
+              ],
+              [
+                "20052341/19950045",
+                "0"
+              ]
+            ]
+          }
+        }
+      },
+      "shared_training_laws": {
+        "dimension_including_constant": 2,
+        "laws": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              "1"
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                2
+              ],
+              "1"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "scope": "only named source library, declared interval contract and polynomial trial degree; no claim of an unrestricted physical law",
+        "status": "CONDITIONAL_COMMON_LAWS"
+      }
+    },
+    "heldout_leakage_control": true,
+    "off_orbit": {
+      "annihilator": [
+        [
+          [
+            0,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          "1"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "1"
+        ]
+      ],
+      "off_orbit_residual": [
+        [
+          [
+            0,
+            2
+          ],
+          "-1/5"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "-1/5"
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          "1/5"
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          "2/5"
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          "1/5"
+        ]
+      ],
+      "shared_analytic_trajectory": true
+    },
+    "rate_interval_test": true,
+    "rotation": {
+      "design": {
+        "largest_raw_width_choice": "off_orbit_far",
+        "minimax_choice": "off_orbit_far",
+        "prior_target_width": "1/5",
+        "probes": [
+          {
+            "id": "on_orbit",
+            "measurement_row": [
+              "0",
+              "0"
+            ],
+            "noise_radius": "1/100",
+            "raw_response_width": "0",
+            "shared_report": "0",
+            "witness_minus": [
+              "1285628374047602487/1330003000000000000",
+              "-1/10"
+            ],
+            "witness_plus": [
+              "3214070912398615981/3325007500000000000",
+              "1/10"
+            ],
+            "worst_remaining_target_width": "1/5"
+          },
+          {
+            "id": "off_orbit_far",
+            "measurement_row": [
+              "0",
+              "6"
+            ],
+            "noise_radius": "1/100",
+            "raw_response_width": "6/5",
+            "shared_report": "0",
+            "witness_minus": [
+              "771377021747555444293/798001800000000000000",
+              "-1/600"
+            ],
+            "witness_plus": [
+              "771377021656673883347/798001800000000000000",
+              "1/600"
+            ],
+            "worst_remaining_target_width": "1/300"
+          },
+          {
+            "id": "clock_only",
+            "measurement_row": [
+              "1",
+              "0"
+            ],
+            "noise_radius": "1/100",
+            "raw_response_width": "341137262804152057/4987511250000000000",
+            "shared_report": "3993340/3990009",
+            "witness_minus": [
+              "395343991/399000900",
+              "-1/10"
+            ],
+            "witness_plus": [
+              "403324009/399000900",
+              "1/10"
+            ],
+            "worst_remaining_target_width": "1/5"
+          }
+        ],
+        "scope": "one future direct scalar rate measurement with bounded additive error; not a measured experimental result",
+        "target_row": [
+          "0",
+          "1"
+        ]
+      },
+      "full_output_sha256": "d8705490143fa140a7039cfa1eba643abed2bcd8fa0916c16ca7fffd74f9937b",
+      "input_sha256": "e6a4fe3c99cbd0f942f0ca33cb0005f85256b51bb06c737349cef1a26f311162",
+      "models": {
+        "damped": {
+          "heldout_region": {
+            "affine_dimension": 2,
+            "parameter_bounds": [
+              [
+                "2692388123914049989/2703513725408400000",
+                "63236154194556977/62872412218800000"
+              ],
+              [
+                "-11836926016259099/901171241802800000",
+                "275482847075793/20957470739600000"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 5,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 5,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 7,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 7,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "rot_hold:0:integral:0:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "rot_hold:0:integral:0:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "rot_hold:0:trapezoid:0:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "rot_hold:0:trapezoid:0:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "rot_hold:0:integral:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "rot_hold:0:integral:1:lower"
+              },
+              {
+                "after": 9,
+                "before": 8,
+                "label": "rot_hold:0:trapezoid:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 9,
+                "label": "rot_hold:0:trapezoid:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:1:lower"
+              },
+              {
+                "after": 11,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:1:upper"
+              },
+              {
+                "after": 12,
+                "before": 11,
+                "label": "rot_hold:1:trapezoid:1:lower"
+              },
+              {
+                "after": 12,
+                "before": 12,
+                "label": "rot_hold:2:integral:0:upper"
+              },
+              {
+                "after": 12,
+                "before": 12,
+                "label": "rot_hold:2:integral:0:lower"
+              },
+              {
+                "after": 12,
+                "before": 12,
+                "label": "rot_hold:2:trapezoid:0:upper"
+              },
+              {
+                "after": 12,
+                "before": 12,
+                "label": "rot_hold:2:trapezoid:0:lower"
+              },
+              {
+                "after": 12,
+                "before": 12,
+                "label": "rot_hold:2:integral:1:upper"
+              },
+              {
+                "after": 12,
+                "before": 12,
+                "label": "rot_hold:2:integral:1:lower"
+              },
+              {
+                "after": 13,
+                "before": 12,
+                "label": "rot_hold:2:trapezoid:1:upper"
+              },
+              {
+                "after": 14,
+                "before": 13,
+                "label": "rot_hold:2:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "2692388123914049989/2703513725408400000",
+                "-11836926016259099/901171241802800000"
+              ],
+              [
+                "39697343584529669/39833657758500000",
+                "9512775198021/13277885919500000"
+              ],
+              [
+                "77838980378549/78105242310000",
+                "39195118813/48815776443750"
+              ],
+              [
+                "7939915187765183/7966727239740000",
+                "232625596514503/239001817192200000"
+              ],
+              [
+                "79402494834443419/79667107458200000",
+                "6536257438037/5975033059365000"
+              ],
+              [
+                "59554900269473753/59750326939800000",
+                "6822943858123/5690507327600000"
+              ],
+              [
+                "19853721116340307/19916774468800000",
+                "163723983568003/119500646812800000"
+              ],
+              [
+                "20013701923659693/19916774468800000",
+                "-157738671568003/119500646812800000"
+              ],
+              [
+                "60043995698526247/59750326939800000",
+                "-7063003858123/5690507327600000"
+              ],
+              [
+                "80064779877556581/79667107458200000",
+                "-6466876438037/5975033059365000"
+              ],
+              [
+                "8006944387434817/7966727239740000",
+                "-221706724514503/239001817192200000"
+              ],
+              [
+                "78501794421451/78105242310000",
+                "-2026579309463/2489604598631250"
+              ],
+              [
+                "13345492731156777/13277885919500000",
+                "-9531553198021/13277885919500000"
+              ],
+              [
+                "63236154194556977/62872412218800000",
+                "275482847075793/20957470739600000"
+              ]
+            ]
+          },
+          "heldout_status": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+          "train_laws": {
+            "affine_basis_size": 3,
+            "degree": 2,
+            "dimension_including_constant": 1,
+            "laws": [
+              [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "scope": "all fixed polynomial laws in finite degree space common to the rational OUTER parameter set"
+          },
+          "train_region": {
+            "affine_dimension": 2,
+            "parameter_bounds": [
+              [
+                "469357960534816511/471651642930400000",
+                "474733106241183489/471651642930400000"
+              ],
+              [
+                "-13243757624847203/471651642930400000",
+                "13249315360847203/471651642930400000"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 5,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 5,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 7,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 7,
+                "label": "rot_train:3:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "469357960534816511/471651642930400000",
+                "-13243757624847203/471651642930400000"
+              ],
+              [
+                "39697343584529669/39833657758500000",
+                "9512775198021/13277885919500000"
+              ],
+              [
+                "77838980378549/78105242310000",
+                "39195118813/48815776443750"
+              ],
+              [
+                "7939915187765183/7966727239740000",
+                "232625596514503/239001817192200000"
+              ],
+              [
+                "8006944387434817/7966727239740000",
+                "-221706724514503/239001817192200000"
+              ],
+              [
+                "78501794421451/78105242310000",
+                "-2026579309463/2489604598631250"
+              ],
+              [
+                "13345492731156777/13277885919500000",
+                "-9531553198021/13277885919500000"
+              ],
+              [
+                "474733106241183489/471651642930400000",
+                "13249315360847203/471651642930400000"
+              ]
+            ]
+          }
+        },
+        "off_orbit": {
+          "heldout_region": {
+            "affine_dimension": 2,
+            "parameter_bounds": [
+              [
+                "3214070912398615981/3325007500000000000",
+                "10324487262804152057/9975022500000000000"
+              ],
+              [
+                "-1/10",
+                "1/10"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_hold:2:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "3214070912398615981/3325007500000000000",
+                "1/10"
+              ],
+              [
+                "1285628374047602487/1330003000000000000",
+                "-1/10"
+              ],
+              [
+                "4129794877857192539/3990009000000000000",
+                "1/10"
+              ],
+              [
+                "10324487262804152057/9975022500000000000",
+                "-1/10"
+              ]
+            ]
+          },
+          "heldout_status": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+          "train_laws": {
+            "affine_basis_size": 3,
+            "degree": 2,
+            "dimension_including_constant": 1,
+            "laws": [
+              [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "scope": "all fixed polynomial laws in finite degree space common to the rational OUTER parameter set"
+          },
+          "train_region": {
+            "affine_dimension": 2,
+            "parameter_bounds": [
+              [
+                "3214070912398615981/3325007500000000000",
+                "10324487262804152057/9975022500000000000"
+              ],
+              [
+                "-1/10",
+                "1/10"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:3:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "3214070912398615981/3325007500000000000",
+                "1/10"
+              ],
+              [
+                "1285628374047602487/1330003000000000000",
+                "-1/10"
+              ],
+              [
+                "4129794877857192539/3990009000000000000",
+                "1/10"
+              ],
+              [
+                "10324487262804152057/9975022500000000000",
+                "-1/10"
+              ]
+            ]
+          }
+        },
+        "radial_wrong": {
+          "heldout_region": {
+            "affine_dimension": null,
+            "parameter_bounds": [],
+            "status": "EXCLUDED",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 0,
+                "before": 2,
+                "exclusion_min": "4356981/8000000",
+                "label": "rot_train:0:trapezoid:0:upper"
+              }
+            ],
+            "vertices": []
+          },
+          "heldout_status": "NOT_EVALUATED_TRAIN_EXCLUDED",
+          "train_laws": null,
+          "train_region": {
+            "affine_dimension": null,
+            "parameter_bounds": [],
+            "status": "EXCLUDED",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 0,
+                "before": 2,
+                "exclusion_min": "4356981/8000000",
+                "label": "rot_train:0:trapezoid:0:upper"
+              }
+            ],
+            "vertices": []
+          }
+        },
+        "rotation": {
+          "heldout_region": {
+            "affine_dimension": 1,
+            "parameter_bounds": [
+              [
+                "3977006/3990009",
+                "1336558/1330003"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:0:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:1:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_hold:2:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "3977006/3990009"
+              ],
+              [
+                "1336558/1330003"
+              ]
+            ]
+          },
+          "heldout_status": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+          "train_laws": {
+            "affine_basis_size": 2,
+            "degree": 2,
+            "dimension_including_constant": 2,
+            "laws": [
+              [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "1"
+                ]
+              ],
+              [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    2,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "scope": "all fixed polynomial laws in finite degree space common to the rational OUTER parameter set"
+          },
+          "train_region": {
+            "affine_dimension": 1,
+            "parameter_bounds": [
+              [
+                "3977006/3990009",
+                "1336558/1330003"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "rot_train:3:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "3977006/3990009"
+              ],
+              [
+                "1336558/1330003"
+              ]
+            ]
+          }
+        }
+      },
+      "shared_training_laws": {
+        "dimension_including_constant": 1,
+        "laws": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "scope": "only named source library, declared interval contract and polynomial trial degree; no claim of an unrestricted physical law",
+        "status": "CONDITIONAL_COMMON_LAWS"
+      }
+    },
+    "scalar_reversal_refusal": true,
+    "uncertain_target_probe": {
+      "full_output_sha256": "7a702f2246c330e61f04b43559c3124bc188ba611399b209dc0954489e19d38d",
+      "input_sha256": "0bc13fa060c22814665a603c1216dd134864548b50f3704c32296f57fb9a200f",
+      "models": {
+        "damped": {
+          "heldout_region": {
+            "affine_dimension": 2,
+            "parameter_bounds": [
+              [
+                "3976012133/3990009000",
+                "1336889289/1330003000"
+              ],
+              [
+                "-1/1000",
+                "1/1000"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 5,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 5,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 7,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 7,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:lower"
+              },
+              {
+                "after": 9,
+                "before": 8,
+                "label": "damping_probe:rate:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 9,
+                "label": "damping_probe:rate:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:integral:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:integral:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:trapezoid:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:trapezoid:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:integral:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:integral:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:trapezoid:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:0:trapezoid:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:integral:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:1:trapezoid:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:integral:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:integral:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:trapezoid:0:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:trapezoid:0:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:integral:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:integral:1:lower"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:trapezoid:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 10,
+                "label": "rot_hold:2:trapezoid:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "3976012133/3990009000",
+                "-1/1000"
+              ],
+              [
+                "39697343584529669/39833657758500000",
+                "9512775198021/13277885919500000"
+              ],
+              [
+                "77838980378549/78105242310000",
+                "39195118813/48815776443750"
+              ],
+              [
+                "7939915187765183/7966727239740000",
+                "232625596514503/239001817192200000"
+              ],
+              [
+                "374020050333/375279400000",
+                "1/1000"
+              ],
+              [
+                "377163949667/375279400000",
+                "-1/1000"
+              ],
+              [
+                "8006944387434817/7966727239740000",
+                "-221706724514503/239001817192200000"
+              ],
+              [
+                "78501794421451/78105242310000",
+                "-2026579309463/2489604598631250"
+              ],
+              [
+                "13345492731156777/13277885919500000",
+                "-9531553198021/13277885919500000"
+              ],
+              [
+                "1336889289/1330003000",
+                "1/1000"
+              ]
+            ]
+          },
+          "heldout_status": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+          "train_laws": {
+            "affine_basis_size": 3,
+            "degree": 2,
+            "dimension_including_constant": 1,
+            "laws": [
+              [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "scope": "all fixed polynomial laws in finite degree space common to the rational OUTER parameter set"
+          },
+          "train_region": {
+            "affine_dimension": 2,
+            "parameter_bounds": [
+              [
+                "3976012133/3990009000",
+                "1336889289/1330003000"
+              ],
+              [
+                "-1/1000",
+                "1/1000"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:0:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:integral:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:1:trapezoid:1:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:0:lower"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:upper"
+              },
+              {
+                "after": 4,
+                "before": 4,
+                "label": "rot_train:2:integral:1:lower"
+              },
+              {
+                "after": 5,
+                "before": 4,
+                "label": "rot_train:2:trapezoid:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 5,
+                "label": "rot_train:2:trapezoid:1:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:0:lower"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:upper"
+              },
+              {
+                "after": 6,
+                "before": 6,
+                "label": "rot_train:3:integral:1:lower"
+              },
+              {
+                "after": 7,
+                "before": 6,
+                "label": "rot_train:3:trapezoid:1:upper"
+              },
+              {
+                "after": 8,
+                "before": 7,
+                "label": "rot_train:3:trapezoid:1:lower"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:upper"
+              },
+              {
+                "after": 8,
+                "before": 8,
+                "label": "damping_probe:rate:0:lower"
+              },
+              {
+                "after": 9,
+                "before": 8,
+                "label": "damping_probe:rate:1:upper"
+              },
+              {
+                "after": 10,
+                "before": 9,
+                "label": "damping_probe:rate:1:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "3976012133/3990009000",
+                "-1/1000"
+              ],
+              [
+                "39697343584529669/39833657758500000",
+                "9512775198021/13277885919500000"
+              ],
+              [
+                "77838980378549/78105242310000",
+                "39195118813/48815776443750"
+              ],
+              [
+                "7939915187765183/7966727239740000",
+                "232625596514503/239001817192200000"
+              ],
+              [
+                "374020050333/375279400000",
+                "1/1000"
+              ],
+              [
+                "377163949667/375279400000",
+                "-1/1000"
+              ],
+              [
+                "8006944387434817/7966727239740000",
+                "-221706724514503/239001817192200000"
+              ],
+              [
+                "78501794421451/78105242310000",
+                "-2026579309463/2489604598631250"
+              ],
+              [
+                "13345492731156777/13277885919500000",
+                "-9531553198021/13277885919500000"
+              ],
+              [
+                "1336889289/1330003000",
+                "1/1000"
+              ]
+            ]
+          }
+        }
+      },
+      "shared_training_laws": {
+        "dimension_including_constant": 1,
+        "laws": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "scope": "only named source library, declared interval contract and polynomial trial degree; no claim of an unrestricted physical law",
+        "status": "CONDITIONAL_COMMON_LAWS"
+      }
+    },
+    "unprocessed_tube_refusal": true
+  },
+  "design": {
+    "largest_raw_width_choice": "irrelevant_high_gain",
+    "minimax_choice": "direct_target",
+    "prior_target_width": "2",
+    "probes": [
+      {
+        "id": "irrelevant_high_gain",
+        "measurement_row": [
+          "100",
+          "0"
+        ],
+        "noise_radius": "1/10",
+        "raw_response_width": "400",
+        "shared_report": "0",
+        "witness_minus": [
+          "-1/1000",
+          "-1"
+        ],
+        "witness_plus": [
+          "1/1000",
+          "1"
+        ],
+        "worst_remaining_target_width": "2"
+      },
+      {
+        "id": "direct_target",
+        "measurement_row": [
+          "0",
+          "1"
+        ],
+        "noise_radius": "1/10",
+        "raw_response_width": "2",
+        "shared_report": "0",
+        "witness_minus": [
+          "-29/20",
+          "-1/10"
+        ],
+        "witness_plus": [
+          "-31/20",
+          "1/10"
+        ],
+        "worst_remaining_target_width": "1/5"
+      },
+      {
+        "id": "mixed",
+        "measurement_row": [
+          "1",
+          "1"
+        ],
+        "noise_radius": "1/10",
+        "raw_response_width": "4",
+        "shared_report": "0",
+        "witness_minus": [
+          "9/10",
+          "-1"
+        ],
+        "witness_plus": [
+          "-9/10",
+          "1"
+        ],
+        "worst_remaining_target_width": "2"
+      }
+    ],
+    "product_baseline": [
+      {
+        "id": "irrelevant_high_gain",
+        "product_optimum": "2"
+      },
+      {
+        "id": "direct_target",
+        "product_optimum": "1/5"
+      },
+      {
+        "id": "mixed",
+        "product_optimum": "2"
+      },
+      {
+        "id": "exact",
+        "product_optimum": "0"
+      }
+    ],
+    "scope": "one future direct scalar rate measurement with bounded additive error; not a measured experimental result",
+    "target_row": [
+      "0",
+      "1"
+    ]
+  },
+  "geometry": {
+    "exhaustive_comparisons": 128,
+    "lower_dimension_singleton_and_empty": true,
+    "redundant_slabs": 60
+  },
+  "implementation_sha256": {
+    "BOXBOD.csv": "ca0f78b94b256a5652d38b0a2dbc3235605341da5979e2057834dcfbb7ad96be",
+    "EXAMPLES.json": "94538b7e8b86358d7e655b1b528ce6768d05b0cbb416b3c4393a7d188378bd1b",
+    "audit.py": "19acc6bb448162a4d58ccbd00dcad8ea36cb019db0fcc3eef8fa7eb2f9d17e3d",
+    "cli.py": "453f22800b92450f2efe6e332439050545b5c5b194832dcf0b7f1033620970dc",
+    "design.py": "fb858df84c47badd693ec51b7b0f7fd0e1678021246d7fcefccab44b332ddaa7",
+    "fixtures.py": "09e31f12f0772e34700595d96f45f787a020b865eef8bef143945f9a19081563",
+    "interval.py": "0fc5bb7454e4d9f5b0f61e44b0cb239fe758eeba6c406220a8628d14b9941ff8",
+    "model.py": "e89f5c706caeb629cf995c083c7bbc057a698cfe3e650024637149742408a2a4",
+    "polytope.py": "3bf5f12833db2e6abe0500138c6f08b4da8ac7cdc93133a6dfdf2559c32ab0e0",
+    "replay.py": "f3f124e68ee4440010706e5cf242ba1cb74cf3f1892d029c1c878b5a05c8d12d",
+    "witness.py": "8516a8ed277445c293fda2ca3c6ece99181754e99f6c83200317a9e80b321cd1"
+  },
+  "physical_law_certified": false,
+  "public_measurement_pilot": {
+    "constant_rate_exact_minimax": {
+      "all": {
+        "independent_interpolation_lower_bound": "139/9",
+        "initial_state_at_day_1": "1120/9",
+        "minimum_uniform_half_width": "139/9",
+        "predictions": [
+          [
+            1,
+            "1120/9"
+          ],
+          [
+            2,
+            "1235/9"
+          ],
+          [
+            3,
+            "150"
+          ],
+          [
+            5,
+            "1580/9"
+          ],
+          [
+            7,
+            "1810/9"
+          ],
+          [
+            10,
+            "2155/9"
+          ]
+        ],
+        "slope": "115/9"
+      },
+      "train": {
+        "independent_interpolation_lower_bound": "10",
+        "initial_state_at_day_1": "119",
+        "minimum_uniform_half_width": "10",
+        "predictions": [
+          [
+            1,
+            "119"
+          ],
+          [
+            2,
+            "139"
+          ],
+          [
+            3,
+            "159"
+          ],
+          [
+            5,
+            "199"
+          ]
+        ],
+        "slope": "20"
+      }
+    },
+    "heldout_days": [
+      7,
+      10
+    ],
+    "interpretation": "only compatibility under a chosen exploratory scalar-autonomous scenario; no physical law or validated uncertainty",
+    "proposals": {
+      "fixed_grid_proposal": {
+        "a_b": [
+          "50",
+          "-1/5"
+        ],
+        "checks": [
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "109",
+              "109"
+            ],
+            "time": "1"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "134558963/1000000",
+              "33639741/250000"
+            ],
+            "time": "2"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "155484873/1000000",
+              "77742437/500000"
+            ],
+            "time": "3"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "23330577/125000",
+              "186644617/1000000"
+            ],
+            "time": "5"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "6485363/31250",
+              "207531617/1000000"
+            ],
+            "time": "7"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "28336607/125000",
+              "226692857/1000000"
+            ],
+            "time": "10"
+          }
+        ],
+        "heldout_inside": true,
+        "initial_state": "109",
+        "train_inside": true
+      },
+      "left_secant_OLS": {
+        "a_b": [
+          "9631/80",
+          "-59/80"
+        ],
+        "checks": [
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "109",
+              "109"
+            ],
+            "time": "1"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "34323787/250000",
+              "137295149/1000000"
+            ],
+            "time": "2"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "3016579/20000",
+              "150828951/1000000"
+            ],
+            "time": "3"
+          },
+          {
+            "disjoint": true,
+            "inside": false,
+            "prediction": [
+              "40099631/250000",
+              "6415941/40000"
+            ],
+            "time": "5"
+          },
+          {
+            "disjoint": true,
+            "inside": false,
+            "prediction": [
+              "162587839/1000000",
+              "508087/3125"
+            ],
+            "time": "7"
+          },
+          {
+            "disjoint": true,
+            "inside": false,
+            "prediction": [
+              "163166221/1000000",
+              "81583111/500000"
+            ],
+            "time": "10"
+          }
+        ],
+        "heldout_inside": false,
+        "initial_state": "109",
+        "train_inside": false
+      },
+      "midpoint_secant_OLS": {
+        "a_b": [
+          "110611/1261",
+          "-569/1261"
+        ],
+        "checks": [
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "109",
+              "109"
+            ],
+            "time": "1"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "35002947/250000",
+              "140011789/1000000"
+            ],
+            "time": "2"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "159761487/1000000",
+              "9985093/62500"
+            ],
+            "time": "3"
+          },
+          {
+            "disjoint": false,
+            "inside": true,
+            "prediction": [
+              "180348893/1000000",
+              "90174447/500000"
+            ],
+            "time": "5"
+          },
+          {
+            "disjoint": true,
+            "inside": false,
+            "prediction": [
+              "188698557/1000000",
+              "94349279/500000"
+            ],
+            "time": "7"
+          },
+          {
+            "disjoint": true,
+            "inside": false,
+            "prediction": [
+              "192924007/1000000",
+              "24115501/125000"
+            ],
+            "time": "10"
+          }
+        ],
+        "heldout_inside": false,
+        "initial_state": "109",
+        "train_inside": true
+      }
+    },
+    "provenance": "NIST/ITL StRD observed BoxBOD.dat, six published values",
+    "sensitivity": {
+      "0": {
+        "input_sha256": "6189695c5f8635cf77524502bca65474fb24890c021fcd5728d84fe5be7b1be4",
+        "models": {
+          "affine": {
+            "holdout": "NOT_EVALUATED_TRAIN_EXCLUDED",
+            "train": "EXCLUDED",
+            "train_parameter_bounds": []
+          },
+          "constant": {
+            "holdout": "NOT_EVALUATED_TRAIN_EXCLUDED",
+            "train": "EXCLUDED",
+            "train_parameter_bounds": []
+          },
+          "quadratic": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "250"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1/100",
+                "1/149"
+              ]
+            ]
+          }
+        },
+        "result_sha256": "ea5153df5ec1c132396de96d38a47192d2aa919f69895705ca8f3af83620309a"
+      },
+      "10": {
+        "input_sha256": "87a43f3006e40e7e8eea7521c31d516f8092657f1eaab25a297450a6f01b596f",
+        "models": {
+          "affine": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "179"
+              ],
+              [
+                "-1",
+                "30/149"
+              ]
+            ]
+          },
+          "constant": {
+            "holdout": "EXCLUDED_BY_HELDOUT",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "20",
+                "20"
+              ]
+            ]
+          },
+          "quadratic": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "250"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1/100",
+                "36/3845"
+              ]
+            ]
+          }
+        },
+        "result_sha256": "7eace8f003b4dc791d3ac65b495eeea08fb9f1e7130dfdde276cc8ba207eba05"
+      },
+      "20": {
+        "input_sha256": "a9bac960aba268999896e3898c39f12de1ccf947d57c1ab0ba172996398dbc96",
+        "models": {
+          "affine": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "209"
+              ],
+              [
+                "-1",
+                "60/149"
+              ]
+            ]
+          },
+          "constant": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "1",
+                "40"
+              ]
+            ]
+          },
+          "quadratic": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "250"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1/100",
+                "1/100"
+              ]
+            ]
+          }
+        },
+        "result_sha256": "8378e0a7229ec8b3ddd59d28d37085effc57ca08dd308a33a49ef6b31c717631"
+      },
+      "30": {
+        "input_sha256": "6f1493d012bfdcc1484b96af08e2fd510119bc07fd140697bd0d6df281a379dd",
+        "models": {
+          "affine": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "239"
+              ],
+              [
+                "-1",
+                "3/5"
+              ]
+            ]
+          },
+          "constant": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "51"
+              ]
+            ]
+          },
+          "quadratic": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "250"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1/100",
+                "1/100"
+              ]
+            ]
+          }
+        },
+        "result_sha256": "b7dfb5c710e19792ec41ac2f1ff7fb1f4de20258815546c8680e102c78bb1ba1"
+      },
+      "5": {
+        "input_sha256": "d945d3548a115b2e0865f51ccc457be30fb5829c034c98ea5a046cca3aa550b0",
+        "models": {
+          "affine": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "164"
+              ],
+              [
+                "-1",
+                "15/149"
+              ]
+            ]
+          },
+          "constant": {
+            "holdout": "NOT_EVALUATED_TRAIN_EXCLUDED",
+            "train": "EXCLUDED",
+            "train_parameter_bounds": []
+          },
+          "quadratic": {
+            "holdout": "NOT_EXCLUDED_BY_HELDOUT_NECESSARY_TEST",
+            "train": "OUTER_NONEMPTY",
+            "train_parameter_bounds": [
+              [
+                "0",
+                "250"
+              ],
+              [
+                "-1",
+                "1"
+              ],
+              [
+                "-1/100",
+                "1789/222260"
+              ]
+            ]
+          }
+        },
+        "result_sha256": "89a119a3b1fa77ec829b460f50274fa57bba60a145feaeca055b7d2b32947682"
+      }
+    },
+    "source_url": "https://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/BoxBOD.dat",
+    "train_days": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "witness_band_radius": "20 (hypothetical, not metrological)"
+  },
+  "release_authorized": false,
+  "schema": "observation-first-replay/1"
+}
