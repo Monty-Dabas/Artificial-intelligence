@@ -1,0 +1,10 @@
+{
+  "schema":"polynomial-differential-ports/1",
+  "carrier":"Q[x]",
+  "ports":{
+    "a":[[0,1,1]],
+    "b":[[1,0,1]],
+    "c":[[2,1,1]],
+    "d":[[3,1,1]]
+  }
+}
