@@ -1,0 +1,1001 @@
+{
+  "adaptive_noise_free": {
+    "final": {
+      "affine_dimension": 0,
+      "status": "FEASIBLE",
+      "vertices": [
+        [
+          "1",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "prior": {
+      "affine_dimension": 3,
+      "status": "FEASIBLE",
+      "vertices": [
+        [
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "2",
+          "-1"
+        ],
+        [
+          "0",
+          "2",
+          "1"
+        ],
+        [
+          "2",
+          "0",
+          "-1"
+        ],
+        [
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "2",
+          "2",
+          "-1"
+        ],
+        [
+          "2",
+          "2",
+          "1"
+        ]
+      ]
+    },
+    "queries": 3,
+    "trace": [
+      {
+        "actual_report": "10",
+        "after": {
+          "affine_dimension": 2,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "5/4",
+              "-1"
+            ],
+            [
+              "0",
+              "5/4",
+              "1"
+            ],
+            [
+              "2",
+              "3/4",
+              "-1"
+            ],
+            [
+              "2",
+              "3/4",
+              "1"
+            ]
+          ]
+        },
+        "before": {
+          "affine_dimension": 3,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2",
+              "-1"
+            ],
+            [
+              "0",
+              "2",
+              "1"
+            ],
+            [
+              "2",
+              "0",
+              "-1"
+            ],
+            [
+              "2",
+              "0",
+              "1"
+            ],
+            [
+              "2",
+              "2",
+              "-1"
+            ],
+            [
+              "2",
+              "2",
+              "1"
+            ]
+          ]
+        },
+        "probe": [
+          2,
+          0
+        ],
+        "response_interval": [
+          "0",
+          "20"
+        ],
+        "response_width": "20"
+      },
+      {
+        "actual_report": "0",
+        "after": {
+          "affine_dimension": 1,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "5/4",
+              "0"
+            ],
+            [
+              "2",
+              "3/4",
+              "0"
+            ]
+          ]
+        },
+        "before": {
+          "affine_dimension": 2,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "5/4",
+              "-1"
+            ],
+            [
+              "0",
+              "5/4",
+              "1"
+            ],
+            [
+              "2",
+              "3/4",
+              "-1"
+            ],
+            [
+              "2",
+              "3/4",
+              "1"
+            ]
+          ]
+        },
+        "probe": [
+          0,
+          2
+        ],
+        "response_interval": [
+          "-2",
+          "2"
+        ],
+        "response_width": "4"
+      },
+      {
+        "actual_report": "2",
+        "after": {
+          "affine_dimension": 0,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "1",
+              "1",
+              "0"
+            ]
+          ]
+        },
+        "before": {
+          "affine_dimension": 1,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "5/4",
+              "0"
+            ],
+            [
+              "2",
+              "3/4",
+              "0"
+            ]
+          ]
+        },
+        "probe": [
+          1,
+          0
+        ],
+        "response_interval": [
+          "5/4",
+          "11/4"
+        ],
+        "response_width": "3/2"
+      }
+    ]
+  },
+  "blind_exact": {
+    "affine_dimension": 2,
+    "status": "FEASIBLE",
+    "vertices": [
+      [
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "0",
+        "-1"
+      ],
+      [
+        "2",
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "conservative": {
+    "gamma_range": [
+      "0",
+      "0"
+    ],
+    "parametric_identity": "D_theta E_theta = -2 gamma y^2",
+    "status": "CONSERVATIVE_FAMILY"
+  },
+  "fixed_noise_free": {
+    "queries": 4,
+    "rank_aware_final": {
+      "affine_dimension": 0,
+      "status": "FEASIBLE",
+      "vertices": [
+        [
+          "1",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "rank_aware_queries": 3,
+    "trace": [
+      {
+        "dimension_after": 2,
+        "dimension_before": 3,
+        "probe": [
+          1,
+          0
+        ]
+      },
+      {
+        "dimension_after": 2,
+        "dimension_before": 2,
+        "probe": [
+          -1,
+          0
+        ]
+      },
+      {
+        "dimension_after": 1,
+        "dimension_before": 2,
+        "probe": [
+          2,
+          0
+        ]
+      },
+      {
+        "dimension_after": 0,
+        "dimension_before": 1,
+        "probe": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "implementation_sha256": {
+    "cli.py": "60da41b42977c1df1265ac0dee388edca2b1aaf9b946c3e2a99859b1eeb87dd6",
+    "discover.py": "d4878b390d0b1f5c78e631fc196a4f60acf75002770cf2fb39685a663007ba36",
+    "polytope.py": "c4deef9d43c6647d8d3b9e477951c8ce31dd0db6fe7a8dc6e45b6b6e9e5df133",
+    "replay.py": "25f651d98da5e928d0a9532f1d0b05a13e165fdfed3802c02626ead079b31053"
+  },
+  "known": {
+    "2": {
+      "degree": 2,
+      "dimension": 1,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 5,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    },
+    "4": {
+      "degree": 4,
+      "dimension": 2,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            "2"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "2"
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 13,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    },
+    "8": {
+      "degree": 8,
+      "dimension": 3,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            "2"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "2"
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            "-8"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-8"
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            "4"
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            "8"
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            "4"
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            "4"
+          ],
+          [
+            [
+              8,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 42,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    }
+  },
+  "negative_controls": {
+    "float_refused": true,
+    "inconsistent": {
+      "affine_dimension": null,
+      "status": "INCONSISTENT",
+      "vertices": []
+    },
+    "inconsistent_refused": true
+  },
+  "noisy": {
+    "common_laws": {
+      "degree": 4,
+      "dimension": 1,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 14,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    },
+    "error_each": "1/100",
+    "final": {
+      "affine_dimension": 3,
+      "status": "FEASIBLE",
+      "vertices": [
+        [
+          "197/200",
+          "201/200",
+          "-1/200"
+        ],
+        [
+          "197/200",
+          "201/200",
+          "1/200"
+        ],
+        [
+          "593/600",
+          "601/600",
+          "-1/200"
+        ],
+        [
+          "593/600",
+          "601/600",
+          "1/200"
+        ],
+        [
+          "607/600",
+          "599/600",
+          "-1/200"
+        ],
+        [
+          "607/600",
+          "599/600",
+          "1/200"
+        ],
+        [
+          "203/200",
+          "199/200",
+          "-1/200"
+        ],
+        [
+          "203/200",
+          "199/200",
+          "1/200"
+        ]
+      ]
+    },
+    "nominal_energy_residual": [
+      {
+        "max": "1/100",
+        "max_at": [
+          "197/200",
+          "201/200",
+          "-1/200"
+        ],
+        "min": "-1/100",
+        "min_at": [
+          "197/200",
+          "201/200",
+          "1/200"
+        ],
+        "power": [
+          0,
+          2
+        ]
+      },
+      {
+        "max": "3/100",
+        "max_at": [
+          "197/200",
+          "201/200",
+          "-1/200"
+        ],
+        "min": "-3/100",
+        "min_at": [
+          "203/200",
+          "199/200",
+          "-1/200"
+        ],
+        "power": [
+          1,
+          1
+        ]
+      },
+      {
+        "max": "1/100",
+        "max_at": [
+          "203/200",
+          "199/200",
+          "-1/200"
+        ],
+        "min": "-1/100",
+        "min_at": [
+          "197/200",
+          "201/200",
+          "-1/200"
+        ],
+        "power": [
+          3,
+          1
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "probe": [
+          2,
+          0
+        ],
+        "state": {
+          "affine_dimension": 3,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "999/800",
+              "-1"
+            ],
+            [
+              "0",
+              "999/800",
+              "1"
+            ],
+            [
+              "0",
+              "1001/800",
+              "-1"
+            ],
+            [
+              "0",
+              "1001/800",
+              "1"
+            ],
+            [
+              "2",
+              "599/800",
+              "-1"
+            ],
+            [
+              "2",
+              "599/800",
+              "1"
+            ],
+            [
+              "2",
+              "601/800",
+              "-1"
+            ],
+            [
+              "2",
+              "601/800",
+              "1"
+            ]
+          ]
+        },
+        "width": "20"
+      },
+      {
+        "probe": [
+          0,
+          2
+        ],
+        "state": {
+          "affine_dimension": 3,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "0",
+              "999/800",
+              "-1/200"
+            ],
+            [
+              "0",
+              "999/800",
+              "1/200"
+            ],
+            [
+              "0",
+              "1001/800",
+              "-1/200"
+            ],
+            [
+              "0",
+              "1001/800",
+              "1/200"
+            ],
+            [
+              "2",
+              "599/800",
+              "-1/200"
+            ],
+            [
+              "2",
+              "599/800",
+              "1/200"
+            ],
+            [
+              "2",
+              "601/800",
+              "-1/200"
+            ],
+            [
+              "2",
+              "601/800",
+              "1/200"
+            ]
+          ]
+        },
+        "width": "4"
+      },
+      {
+        "probe": [
+          1,
+          0
+        ],
+        "state": {
+          "affine_dimension": 3,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "197/200",
+              "201/200",
+              "-1/200"
+            ],
+            [
+              "197/200",
+              "201/200",
+              "1/200"
+            ],
+            [
+              "593/600",
+              "601/600",
+              "-1/200"
+            ],
+            [
+              "593/600",
+              "601/600",
+              "1/200"
+            ],
+            [
+              "607/600",
+              "599/600",
+              "-1/200"
+            ],
+            [
+              "607/600",
+              "599/600",
+              "1/200"
+            ],
+            [
+              "203/200",
+              "199/200",
+              "-1/200"
+            ],
+            [
+              "203/200",
+              "199/200",
+              "1/200"
+            ]
+          ]
+        },
+        "width": "601/400"
+      },
+      {
+        "probe": [
+          -1,
+          0
+        ],
+        "state": {
+          "affine_dimension": 3,
+          "status": "FEASIBLE",
+          "vertices": [
+            [
+              "197/200",
+              "201/200",
+              "-1/200"
+            ],
+            [
+              "197/200",
+              "201/200",
+              "1/200"
+            ],
+            [
+              "593/600",
+              "601/600",
+              "-1/200"
+            ],
+            [
+              "593/600",
+              "601/600",
+              "1/200"
+            ],
+            [
+              "607/600",
+              "599/600",
+              "-1/200"
+            ],
+            [
+              "607/600",
+              "599/600",
+              "1/200"
+            ],
+            [
+              "203/200",
+              "199/200",
+              "-1/200"
+            ],
+            [
+              "203/200",
+              "199/200",
+              "1/200"
+            ]
+          ]
+        },
+        "width": "1/50"
+      }
+    ]
+  },
+  "parametric_identity": [
+    [
+      [
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "-2"
+    ]
+  ],
+  "release_authorized": false,
+  "schema": "uncertain-recognition-laws/1",
+  "source_family": "dx=y; dy=-k*x-a*x^3-g*y",
+  "strict_loss": {
+    "gamma_range": [
+      "1/1000000000000",
+      "1/500000000000"
+    ],
+    "parametric_identity": "D_theta E_theta = -2 gamma y^2",
+    "status": "STRICT_LOSS_WHEN_Y_NONZERO"
+  },
+  "target_only": {
+    "fixed_laws": {
+      "degree": 4,
+      "dimension": 1,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 14,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    },
+    "probe": [
+      0,
+      2
+    ],
+    "queries": 1,
+    "region": {
+      "affine_dimension": 2,
+      "status": "FEASIBLE",
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "2",
+          "0"
+        ]
+      ]
+    },
+    "storage": {
+      "gamma_range": [
+        "0",
+        "0"
+      ],
+      "parametric_identity": "D_theta E_theta = -2 gamma y^2",
+      "status": "CONSERVATIVE_FAMILY"
+    }
+  },
+  "tiny_ambiguity": {
+    "absolute_residual_bound": "9/500000000000",
+    "box": [
+      [
+        "-2",
+        "2"
+      ],
+      [
+        "-3",
+        "3"
+      ]
+    ],
+    "coefficient_bounds": [
+      {
+        "max": "1/500000000000",
+        "max_at": [
+          "1",
+          "1",
+          "-1/1000000000000"
+        ],
+        "min": "-1/500000000000",
+        "min_at": [
+          "1",
+          "1",
+          "1/1000000000000"
+        ],
+        "power": [
+          0,
+          2
+        ]
+      }
+    ],
+    "epsilon": "1/1000000000000",
+    "storage": {
+      "gamma_range": [
+        "-1/1000000000000",
+        "1/1000000000000"
+      ],
+      "parametric_identity": "D_theta E_theta = -2 gamma y^2",
+      "status": "SIGN_UNRESOLVED"
+    }
+  },
+  "tiny_ambiguous": {
+    "2": {
+      "degree": 2,
+      "dimension": 1,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 5,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    },
+    "4": {
+      "degree": 4,
+      "dimension": 1,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 14,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    },
+    "8": {
+      "degree": 8,
+      "dimension": 1,
+      "laws": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "rank": 44,
+      "scope": "common fixed coefficient polynomial laws of every feasible source"
+    }
+  }
+}
