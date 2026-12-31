@@ -1,0 +1,11 @@
+{
+  "schema": "integer-polynomial-ports/1",
+  "carrier": "all integers; exact evaluation",
+  "initial": 0,
+  "ports": {
+    "a": [1, 1],
+    "b": [0, -1],
+    "c": [0, 0, 1],
+    "d": [0, 2]
+  }
+}
