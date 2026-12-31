@@ -1,0 +1,21 @@
+name: ORQ streaming recognition
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -B -m ai_trust_enablement.law_discovery.relations.streaming_replay > normal.json
+          python -OB -m ai_trust_enablement.law_discovery.relations.streaming_replay > optimized.json
+          cmp normal.json optimized.json
+          cat normal.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: orq-streaming-certificate
+          path: normal.json
