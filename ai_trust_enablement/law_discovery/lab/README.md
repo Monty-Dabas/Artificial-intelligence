@@ -86,6 +86,10 @@ and observation caps are explicit, not claims of global scalability.
   not changed by this dispatch layer. The new certificate is integration
   evidence, not a new mathematical theorem.
 
-A real-data source port, authenticated measurement/error contract, broad
-source-family selection, independent empirical validation and physical
-hardware benchmarks remain separate development tasks.
+An [observation-first laboratory](../observed/README.md) now accepts
+state/rate intervals and time snapshots without known source coefficients,
+retains/excludes a declared source library and designs target-directed
+probes. It includes an exploratory public-data pilot, not metrological
+certification. Authenticated measurement/error contracts, broader source
+families, independent empirical validation and physical hardware benchmarks
+remain separate development tasks.

@@ -1,0 +1,21 @@
+name: Observation-first recognition laws
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact interval evidence and public-data pilot
+        run: |
+          python -B -m ai_trust_enablement.law_discovery.observed.replay
+          python -OB -m ai_trust_enablement.law_discovery.observed.replay
+          python -B -m ai_trust_enablement.law_discovery.observed.cli --example rotation > /tmp/recognition-observed-rotation.json
+          python -B -m ai_trust_enablement.law_discovery.observed.cli --example boxbod > /tmp/recognition-observed-boxbod.json
