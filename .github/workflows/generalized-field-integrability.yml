@@ -1,0 +1,20 @@
+name: Generalized field integrability discriminator
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact generalized field family, universal algebra and source controls
+        run: |
+          python -B -m ai_trust_enablement.law_discovery.integrability.replay
+          python -OB -m ai_trust_enablement.law_discovery.integrability.replay
+          python -B -m ai_trust_enablement.law_discovery.integrability.cli --fixture tiny_cubic > /tmp/integrability.json
