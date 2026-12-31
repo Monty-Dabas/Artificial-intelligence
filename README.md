@@ -1,5 +1,7 @@
 # Recognition Null Kernel Engine (RNKE)
 
+**31 December — [URE v1.1 ORQ sparse execution](ai_trust_enablement/law_discovery/relations/FAST_UNIFIED.md).** 558 short + 18 long exact outputs; local median 6.1–8.2x faster than v1.0, not faster than all same-kernel conventional baselines.
+
 **31 December — [ORQ Unified Recognition v1.0](ai_trust_enablement/law_discovery/relations/UNIFIED.md).** Shared URE, 558 exact matched outputs; five retained coordinates, same conventional rank, full-space spectral gate and hidden-direction refusal. Local pilot slower; no physical energy or neural memory claim.
 
 **31 December — [Future-complete Recognition memory](ai_trust_enablement/law_discovery/relations/FUTURE_MEMORY.md).** For declared polynomial feature actions, 5 independent running coordinates instead of 6, exact optimal rank and transport, 558 matched responses; conventional word-bank rank ties. No neural-memory, autonomous physical-law or energy claim.
