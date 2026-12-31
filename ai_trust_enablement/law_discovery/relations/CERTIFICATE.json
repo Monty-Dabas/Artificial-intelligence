@@ -1,0 +1,1309 @@
+{
+  "examples": {
+    "boxbod": {
+      "candidate_count": 10,
+      "evidence_mode": "exact_points",
+      "heldout": {
+        "joint_sample_blind_dimension": 4,
+        "joint_stationary_dimension": 5,
+        "representative_lifts": [],
+        "scope": "same trial space and existing trace anchors, not a physical-law validation",
+        "surviving_training_quotient_rank": 0
+      },
+      "input_sha256": "cf3ba85a466d6d33ded67914378c86bc237545a209387f840f0d348eba35a711",
+      "physical_law_certified": false,
+      "provenance": "NIST StRD BoxBOD observed pairs (incubation day, mg/L); numerical values treated as exact records ONLY for interpolation audit; not hard physical measurements or necessarily one trajectory. https://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/BoxBOD.dat",
+      "release_authorized": false,
+      "sample_blind_basis": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "4835"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-55"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "-1223"
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            "27"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-560"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "455153"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-7540"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "57400"
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            "27"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-11480"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "-46"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-4"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "697"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-242"
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            "27"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "2965"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-65"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "5600"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-2461"
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            "9"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1330660"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-17060"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "409973"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-201880"
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            "27"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "120608860"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-1616447"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "25772600"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-5154520"
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            "27"
+          ]
+        ]
+      ],
+      "sample_blind_dimension": 6,
+      "sample_stationary_basis": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "-55"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "-1223"
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            "27"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-560"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "-7540"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "57400"
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            "27"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-11480"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "-4"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "697"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-242"
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            "27"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "-65"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "5600"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-2461"
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            "9"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "-17060"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "409973"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-201880"
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            "27"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "-1616447"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "25772600"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "-5154520"
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            "27"
+          ]
+        ]
+      ],
+      "sample_stationary_dimension": 7,
+      "schema": "recognition-source-free-result/1",
+      "status": "OBSERVATIONAL_CANDIDATES_ONLY",
+      "trace_separating_quotient_dimension": 0,
+      "trace_separating_representatives": [],
+      "trial_degree": 3
+    },
+    "circles": {
+      "candidate_count": 6,
+      "evidence_mode": "exact_points",
+      "input_sha256": "a0f8626def83d6cdec3eed27474a3f7d030817525e4d3ca029840ccce53211bb",
+      "physical_law_certified": false,
+      "provenance": "Controlled exact points on two circles; trajectory labels supplied.",
+      "release_authorized": false,
+      "sample_blind_basis": [],
+      "sample_blind_dimension": 0,
+      "sample_stationary_basis": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "sample_stationary_dimension": 2,
+      "schema": "recognition-source-free-result/1",
+      "status": "OBSERVATIONAL_CANDIDATES_ONLY",
+      "trace_separating_quotient_dimension": 1,
+      "trace_separating_representatives": [
+        {
+          "anchor_signature": [
+            "3"
+          ],
+          "polynomial": [
+            [
+              [
+                0,
+                2
+              ],
+              "1"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "trial_degree": 2
+    },
+    "exact_boxes": {
+      "charts": [
+        {
+          "pivot": 0,
+          "region": {
+            "affine_dimension": 0,
+            "parameter_bounds": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "circle_1:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "label": "circle_1:0:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:1:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:1:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:2:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:2:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:3:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:3:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:4:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:4:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:5:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:5:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:6:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:6:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:7:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:7:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:8:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:8:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:9:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:9:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:10:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:10:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:11:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:11:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:12:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:12:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:13:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:13:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:14:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:14:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "1",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "pivot": 1,
+          "region": {
+            "affine_dimension": 0,
+            "parameter_bounds": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "status": "OUTER_NONEMPTY",
+            "trace": [
+              {
+                "after": 1,
+                "before": 2,
+                "label": "circle_1:0:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:0:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:1:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:1:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:2:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:2:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:3:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:3:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:4:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:4:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:5:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:5:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:6:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:6:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:7:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:7:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:8:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:8:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:9:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:9:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:10:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:10:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:11:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:11:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:12:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:12:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:13:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:13:lower"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:14:upper"
+              },
+              {
+                "after": 1,
+                "before": 1,
+                "label": "circle_1:14:lower"
+              }
+            ],
+            "vertices": [
+              [
+                "1",
+                "1"
+              ]
+            ]
+          }
+        }
+      ],
+      "evidence_mode": "interval_boxes",
+      "fixed_candidate": {
+        "circle_1": {
+          "intersection": [
+            "1",
+            "1"
+          ],
+          "ranges": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "status": "SAMPLE_CONSTANT_FOR_ALL_STATES_IN_BOXES"
+        }
+      },
+      "input_sha256": "6da4ca05f7ae6804c298c0f0970a337d0c5f03559e06d9c69dcc8e00f775dd8b",
+      "monomials": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "pair_count": 15,
+      "physical_law_certified": false,
+      "provenance": "Synthetic degenerate intervals on a circle; sample signature only.",
+      "release_authorized": false,
+      "schema": "recognition-source-free-result/1",
+      "scope": "necessary interval constraints for stationary observed values in a projective coefficient library; no source model supplied",
+      "status": "NORMALIZED_OUTER_CANDIDATES_ONLY"
+    },
+    "lift": {
+      "candidate_count": 3,
+      "evidence_mode": "exact_points",
+      "heldout": {
+        "joint_sample_blind_dimension": 0,
+        "joint_stationary_dimension": 2,
+        "representative_lifts": [
+          {
+            "class_survives": true,
+            "lift": [
+              [
+                [
+                  0,
+                  1
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                "1"
+              ]
+            ],
+            "representative_passes": false,
+            "status": "REPRESENTATIVE_FAILS_CLASS_SURVIVES",
+            "training_representative": [
+              [
+                [
+                  1,
+                  0
+                ],
+                "1"
+              ]
+            ]
+          }
+        ],
+        "scope": "same trial space and existing trace anchors, not a physical-law validation",
+        "surviving_training_quotient_rank": 1
+      },
+      "input_sha256": "3326464fdb8d34c492a530abac4a1d366cf01e8707d9cccc59039d1b491b67f6",
+      "physical_law_certified": false,
+      "provenance": "Synthetic exact sample grouping with heldout ambiguity.",
+      "release_authorized": false,
+      "sample_blind_basis": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "sample_blind_dimension": 1,
+      "sample_stationary_basis": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "sample_stationary_dimension": 3,
+      "schema": "recognition-source-free-result/1",
+      "status": "OBSERVATIONAL_CANDIDATES_ONLY",
+      "trace_separating_quotient_dimension": 1,
+      "trace_separating_representatives": [
+        {
+          "anchor_signature": [
+            "1"
+          ],
+          "polynomial": [
+            [
+              [
+                1,
+                0
+              ],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "trial_degree": 1
+    },
+    "noise": {
+      "charts": [
+        {
+          "pivot": 0,
+          "region": {
+            "affine_dimension": null,
+            "parameter_bounds": [],
+            "status": "EXCLUDED",
+            "trace": [
+              {
+                "after": 0,
+                "before": 2,
+                "exclusion_min": "3/5",
+                "label": "a:0:upper"
+              }
+            ],
+            "vertices": []
+          }
+        },
+        {
+          "pivot": 1,
+          "region": {
+            "affine_dimension": null,
+            "parameter_bounds": [],
+            "status": "EXCLUDED",
+            "trace": [
+              {
+                "after": 2,
+                "before": 2,
+                "label": "a:0:upper"
+              },
+              {
+                "after": 2,
+                "before": 2,
+                "label": "a:0:lower"
+              },
+              {
+                "after": 0,
+                "before": 2,
+                "exclusion_min": "3/5",
+                "label": "a:1:upper"
+              }
+            ],
+            "vertices": []
+          }
+        }
+      ],
+      "evidence_mode": "interval_boxes",
+      "fixed_candidate": {
+        "a": {
+          "intersection": null,
+          "ranges": [
+            [
+              "-1/10",
+              "1/10"
+            ],
+            [
+              "9/10",
+              "11/10"
+            ],
+            [
+              "-1/10",
+              "1/10"
+            ]
+          ],
+          "status": "EXCLUDED"
+        }
+      },
+      "input_sha256": "f164f449a2e938e44bac4445d302eb8134a35063885557941db62ad6ce4a44b8",
+      "monomials": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "pair_count": 3,
+      "physical_law_certified": false,
+      "provenance": "Synthetic state intervals for one trace, hard bounds by construction.",
+      "release_authorized": false,
+      "schema": "recognition-source-free-result/1",
+      "scope": "necessary interval constraints for stationary observed values in a projective coefficient library; no source model supplied",
+      "status": "ALL_NONCONSTANT_CANDIDATES_EXCLUDED"
+    }
+  },
+  "excluded_lift": {
+    "candidate_count": 3,
+    "evidence_mode": "exact_points",
+    "heldout": {
+      "joint_sample_blind_dimension": 0,
+      "joint_stationary_dimension": 1,
+      "representative_lifts": [
+        {
+          "class_survives": false,
+          "representative_passes": false,
+          "status": "CLASS_EXCLUDED_IN_JOINT_TRIAL",
+          "training_representative": [
+            [
+              [
+                1,
+                0
+              ],
+              "1"
+            ]
+          ]
+        }
+      ],
+      "scope": "same trial space and existing trace anchors, not a physical-law validation",
+      "surviving_training_quotient_rank": 0
+    },
+    "input_sha256": "4237125e03fab88e3ebc3111d0b831292966d5c3779367ef2f780a01efb6d5d4",
+    "physical_law_certified": false,
+    "provenance": "Synthetic exact sample grouping with heldout ambiguity.",
+    "release_authorized": false,
+    "sample_blind_basis": [
+      [
+        [
+          [
+            0,
+            1
+          ],
+          "1"
+        ]
+      ]
+    ],
+    "sample_blind_dimension": 1,
+    "sample_stationary_basis": [
+      [
+        [
+          [
+            0,
+            0
+          ],
+          "1"
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            0
+          ],
+          "1"
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            1
+          ],
+          "1"
+        ]
+      ]
+    ],
+    "sample_stationary_dimension": 3,
+    "schema": "recognition-source-free-result/1",
+    "status": "OBSERVATIONAL_CANDIDATES_ONLY",
+    "trace_separating_quotient_dimension": 1,
+    "trace_separating_representatives": [
+      {
+        "anchor_signature": [
+          "1"
+        ],
+        "polynomial": [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ]
+        ]
+      }
+    ],
+    "trial_degree": 1
+  },
+  "finite_interpolation_counterexample": {
+    "off_sample_value": 6,
+    "sample_values": [
+      0,
+      0,
+      0
+    ]
+  },
+  "float_refused": true,
+  "implementation_sha256": {
+    "EXAMPLES.json": "14121a50c20791a40eb2571609b8547a572f7a7a1c97a05e0e98fbdad6aaf767",
+    "cli.py": "e5850a5ac7c565f5345caa4658d2a8318909f9e2d4838749a5b4e7f4fd409a59",
+    "exact.py": "7b91cab5501a9d2c4ba02f8bc49c1e7e85debe787a8a2778c3d18b08c1167c16",
+    "fixtures.py": "2641c1cac6fbfbc96a0e5dae65646bd81156d8df1a9d691a764df2b5c635bd79",
+    "replay.py": "64f1406b905bc106b25bca44c79c5a5f638aa0d785bdadfd1c4dc42058e1e2db",
+    "uncertain.py": "2748a89a3e4126d8c52b0ac775e7e6c78db13430d241b8615798612727fc4300"
+  },
+  "independent_rank_cases": 128,
+  "physical_law_certified": false,
+  "rank_updates": [
+    {
+      "blind_change": -1,
+      "new_trace": false,
+      "quotient_change": 0,
+      "stationary_change": -1
+    },
+    {
+      "blind_change": 0,
+      "new_trace": false,
+      "quotient_change": -1,
+      "stationary_change": -1
+    },
+    {
+      "blind_change": -1,
+      "new_trace": true,
+      "quotient_change": 1,
+      "stationary_change": 0
+    }
+  ],
+  "release_authorized": false,
+  "schema": "source-free-relations-replay/1",
+  "single_circle": {
+    "candidate_count": 6,
+    "evidence_mode": "exact_points",
+    "input_sha256": "5301dfab49874f256c001f4d237e7621225d16a9f07f7780ca198247afe60bae",
+    "physical_law_certified": false,
+    "provenance": "Controlled exact points on two circles; trajectory labels supplied.",
+    "release_authorized": false,
+    "sample_blind_basis": [
+      [
+        [
+          [
+            0,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          "1"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "1"
+        ]
+      ]
+    ],
+    "sample_blind_dimension": 1,
+    "sample_stationary_basis": [
+      [
+        [
+          [
+            0,
+            0
+          ],
+          "1"
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            2
+          ],
+          "1"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "1"
+        ]
+      ]
+    ],
+    "sample_stationary_dimension": 2,
+    "schema": "recognition-source-free-result/1",
+    "status": "OBSERVATIONAL_CANDIDATES_ONLY",
+    "trace_separating_quotient_dimension": 0,
+    "trace_separating_representatives": [],
+    "trial_degree": 2
+  }
+}

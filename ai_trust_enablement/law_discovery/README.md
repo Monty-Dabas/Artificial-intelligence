@@ -42,3 +42,7 @@ and scope are documented in the theorem.
 ## Observation-first model and adaptive law recognition (31 December)
 
 [OCAL-1–9](observed/THEOREM.md) · [Observation laboratory](observed/README.md) · [Certificate](observed/CERTIFICATE.json). State/rate intervals and time snapshots, derivative-free necessary constraints, exact incremental polytope exclusion, conditional common law kernels, off-trajectory ambiguity, minimax target-specific experiments and distinct validated trajectory witnesses. Public NIST BoxBOD observed-data pilot under explicitly hypothetical uncertainty scenarios. No experimental source authentication or physical-law certification.
+
+## Source-free observed relation discovery (31 December)
+
+[ORQ-1–8](relations/THEOREM.md) · [Source-free CLI](relations/README.md) · [Certificate](relations/CERTIFICATE.json). Exact observational quotient by sample blindness and constants, adaptive rank updates, heldout class lifts and normalized interval exclusion. No governing field supplied, no global physical-law certification. Finite sample and trial-space scope; NIST interpolation control.

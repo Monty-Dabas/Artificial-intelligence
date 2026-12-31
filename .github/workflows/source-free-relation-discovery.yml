@@ -1,0 +1,22 @@
+name: Source-free observed relations
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact quotient, lift and interval controls
+        run: |
+          python -B -m ai_trust_enablement.law_discovery.relations.replay
+          python -OB -m ai_trust_enablement.law_discovery.relations.replay
+          python -B -m ai_trust_enablement.law_discovery.relations.cli --example circles > /tmp/recognition-circles.json
+          python -B -m ai_trust_enablement.law_discovery.relations.cli --example noise > /tmp/recognition-noise.json
+          python -B -m ai_trust_enablement.law_discovery.relations.cli --example boxbod > /tmp/recognition-boxbod.json
