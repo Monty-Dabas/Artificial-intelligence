@@ -30,3 +30,7 @@ and scope are documented in the theorem.
 ## Local field recognition and integrability extension (31 December)
 
 [LFRI-1–10](field/THEOREM.md) recovers formal PDE generators and exact local density/flux pairs, quotients total derivatives and extends finite KdV discovery by the classical all-order Riccati generating proof and a complete all-weight polynomial density classification. Complete all-degree heat, Airy, Burgers and viscous KdV classifications; explicit source-change refusal. [Certificate](field/CERTIFICATE.json) · [CLI](field/cli.py). Source models explicitly declared, no new foundation or unrestricted physical-law inference.
+
+## Generalized field integrability discriminator (31 December)
+
+[GFID-1–7](integrability/THEOREM.md) upgrades the field discovery into a source-family classifier. Exact adaptive recovery of nonlinear coefficient f, complete normal form through derivative order two, a sharp f''' gate, symbolic function-jet certificate and seven fixture classifications. [Certificate](integrability/CERTIFICATE.json) · [CLI](integrability/cli.py).
