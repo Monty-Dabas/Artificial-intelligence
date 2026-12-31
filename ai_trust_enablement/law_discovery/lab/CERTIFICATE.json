@@ -1,0 +1,46 @@
+{
+  "implementation_sha256": {
+    "EXAMPLES.json": "6f232e4b85fae318ce34a5c789794feceb5c0d877f116799d4aa66efbb9fa3c9",
+    "cli.py": "5bf092464576591096bcfd609588ae8470e1c0e0c54f7da3e2b48c3f7f7994b4",
+    "engine.py": "de0f1da4d26b4075fbce81bd7952616cf93ea7c0e434b4de01ba94e89d474929",
+    "replay.py": "f40521cddff3dea53ec1a831ddc8d2b305ed330e7c022f491a8420823b3ee78b"
+  },
+  "outputs": {
+    "generalized_kdv": {
+      "input_sha256": "c5ffadeaf66de769db63370ccc17120fa11c14a84cc1b2df13df2691a75d3f5d",
+      "result_sha256": "73b52c77bbc82ef55bc87f2af5a4e9cf960a14bb9ca6ca0d2e12f08ff4959442",
+      "source_sha256": "c2add11a5b74246243795231dbdd8e8203e4722aaa8de7b4333891c0ce9e7bab"
+    },
+    "ode": {
+      "input_sha256": "fc51300fe10a63107825b8dd3ad4de95fdb2a702b06c40e78bc41efd02b68c00",
+      "result_sha256": "e5588b5e32b3d9b6cd3cd92ea4ed89582d220ba569bec30b5d014dd7043e94b7",
+      "source_sha256": "bc706b1384a69112451218e7aa5f298bb203c194d98d023f28af43741f153dba"
+    },
+    "pde": {
+      "input_sha256": "dc172afa002058daf86a56052c054e8eb277120a9afc63d38f293e39e8e0b9f2",
+      "result_sha256": "7c5bf8b120c50c454baf3a789f0298c12fca1d33d66cb39d2e76866c7ad095e3",
+      "source_sha256": "aa04134d090e417f1a0ef719ee96c7d743e4a958b7b43a7aed776582fa94ca85"
+    },
+    "uncertain_oscillator": {
+      "input_sha256": "1fe66b1eda45f0bb16ec261b997040b6b37d6b047c2debdbb730420b47a89f38",
+      "result_sha256": "c91d1384dd7cf0c9408ea7e07a0dbdbce608a838b13988a99058951f8a5c5b20",
+      "source_sha256": "4f7951ed9b38b76970f4e456d774fe37176bda71fb67b6097e8e3811a314e6d2"
+    }
+  },
+  "raw_only": {
+    "generalized_kdv": "4e6244d4c7931c4ee209468c2af15aa6c52bfbb96f77144bf94fe42a32a8c7d8",
+    "ode": "bf9da90d2becbcb485f5b01612dd65222a4a9bfa219ab5c69ea95227faa725cf",
+    "pde": "10771f84c369d085e8bb05f3db68b8dd25f339cec0ab29f759b84790fac54e0a"
+  },
+  "refusals": [
+    "invalid integer or budget",
+    "invalid integer or budget",
+    "PDE source must have weights 1..5, no constant",
+    "nonzero dispersion required",
+    "exact rational coefficient required",
+    "uncertain source requires declared interval evidence",
+    "unknown or missing profile field"
+  ],
+  "release_authorized": false,
+  "schema": "recognition-law-lab-replay/1"
+}
