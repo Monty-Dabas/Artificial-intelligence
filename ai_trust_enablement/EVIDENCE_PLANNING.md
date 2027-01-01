@@ -25,3 +25,32 @@ The first observation is redundant; the planner selects site-a. The existing syn
     AI_TRUST_ADAPTIVE_IEL_ROOT=/path/to/iel python -B -m unittest ai_trust_enablement.evidence_planning_suite
 
 Three end-to-end test groups pass locally in normal and optimized Python. The independent matched conventional benchmark is the upstream planner's 127/127 minimum set agreement, not a language model accuracy improvement. The same test set takes more total rank reductions than exhaustive enumeration; one redundancy-heavy joint case benefits. No production service, retrieval latency, hallucination rate or field accuracy measured. Source checkout, catalog and registry must be trusted by the operator; hashes identify supplied code and records, not the physical truth of source readings.
+
+## 1 January — Connect the AI to the canonical recognition engine
+
+The same existing command can now select the current shared engine through
+[IEL's merged evidence interface](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/blob/7fea6042d904d4dd34b25fae0672cb633c47b740/covariant/APPLICATION_GATE.md#use-the-shared-recognition-engine-to-select-the-next-observation).
+Use trusted checkouts of IEL `7fea6042d904d4dd34b25fae0672cb633c47b740`
+and RKF `836b3e3b48605492ac3c52ea80b1e18ba8af4a9b`:
+
+```sh
+python3.12 -B -m ai_trust_enablement.evidence_planning \
+  --iel-checkout /path/to/current-iel --rkf-checkout /path/to/rkf \
+  registry.json catalog.json request.json
+```
+
+The model still supplies exactly a claim ID and candidate value; the operator
+selects the catalog and paths. The old pinned typed release gate always runs
+first. Only REQUEST_EVIDENCE invokes the optional PDRC route; the AI adapter
+checks the new IEL planner bytes and source manifest and binds the result to
+the original receipt and exact engine revision. IEL itself verifies the engine
+source bytes. The earlier legacy path remains available with its original IEL
+checkout by omitting the RKF flag.
+
+In the existing synthetic grid-site example the answer 50 MW initially requires
+evidence, the engine selects the site-A meter, and the unchanged gate evaluates
+50 MW after the archived actual-reading fixture (70 MW) is supplied. The blind
+catalog returns no unsupported answer. This is an operational offline interface,
+not a new release authority, model training, live sensor, API endpoint, or
+general hallucination-rate claim. Ordinary Python 3.12 normal/optimized tests
+exercise both old and new paths. No additional golden certificate.
