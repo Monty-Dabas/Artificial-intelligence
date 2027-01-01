@@ -10,6 +10,8 @@
 
 **1 January — [AI to IEL to the current recognition kernel](ai_trust_enablement/EVIDENCE_PLANNING.md#1-january--connect-the-ai-to-the-canonical-recognition-engine).** The existing offline evidence-planning command can now ask PDRC for the next missing observation while the original typed gate alone controls answer release.
 
+**Fresh-clone reproduction (1 January 2027):** the public AI → IEL → kernel integration passed all four tests in normal and optimized Python. [Run the exact current-interface commands](ai_trust_enablement/EVIDENCE_PLANNING.md#reproduce-the-current-ai--iel--recognition-kernel-tests) · [SDK reproduction and matched benchmark](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/sdk/README.md#fresh-clone-reproduction--1-january-2027). Synthetic tests only; not external review or model accuracy.
+
 **31 December — [URE v1.1 ORQ sparse execution](ai_trust_enablement/law_discovery/relations/FAST_UNIFIED.md).** 558 short + 18 long exact outputs; local median 6.1–8.2x faster than v1.0, not faster than all same-kernel conventional baselines.
 
 **31 December — [ORQ Unified Recognition v1.0](ai_trust_enablement/law_discovery/relations/UNIFIED.md).** Shared URE, 558 exact matched outputs; five retained coordinates, same conventional rank, full-space spectral gate and hidden-direction refusal. Local pilot slower; no physical energy or neural memory claim.

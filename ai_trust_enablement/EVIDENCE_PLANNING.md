@@ -54,3 +54,36 @@ catalog returns no unsupported answer. This is an operational offline interface,
 not a new release authority, model training, live sensor, API endpoint, or
 general hallucination-rate claim. Ordinary Python 3.12 normal/optimized tests
 exercise both old and new paths. No additional golden certificate.
+
+
+### Reproduce the current AI → IEL → Recognition Kernel tests
+
+From the AI repository root, with Python 3.12 and trusted public checkouts of
+IEL and Recognition-Kernel-Framework, supply **both** paths to select the
+current PDRC route rather than the legacy planner:
+
+```sh
+# Replace these with absolute paths to your two public checkouts.
+export AI_TRUST_ADAPTIVE_IEL_ROOT=/path/to/IEL-Information-Entropy-Ledger
+export AI_TRUST_RKF_ROOT=/path/to/Recognition-Kernel-Framework
+python3.12 -B -m unittest ai_trust_enablement.evidence_planning_suite -v
+python3.12 -OB -m unittest ai_trust_enablement.evidence_planning_suite -v
+```
+
+Expected: four passing tests per mode, with no skipped current-engine check:
+minimum grid evidence and typed release, AI blind-catalog refusal, operator
+authority boundaries, and missing-engine-checkout refusal. These tests use
+archived synthetic observations, not a live LLM or sensor. For the legacy
+planner test only, omit `AI_TRUST_RKF_ROOT` and use the older pinned IEL checkout.
+The current adapter verifies the documented pinned source bytes, so a newer
+docs-only checkout is admissible when those bytes match; record actual checkout
+HEADs separately from the manifest's engine/source revision labels. Do not
+relax pin checks if source has changed.
+
+**Fresh-clone result (1 January 2027):** all four tests passed in normal and
+optimized Python using public checkouts of AI `be6a2cef3fac716bb4eda9f6605993afa6fb9567`,
+IEL `4593e2d4f1bea4917dc2f7e48eab090454c8a35d`, and RKF
+`3fb745e1a9cef60464ff0702d054dc67a6c0610a`.
+See the [full fresh-clone reproduction recipe and SDK results](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/sdk/README.md#fresh-clone-reproduction--1-january-2027).
+This was an assistant-run public-source reproduction, not an external laboratory
+or third-party review.
