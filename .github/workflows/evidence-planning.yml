@@ -30,3 +30,21 @@ jobs:
         run: |
           python -B -m unittest ai_trust_enablement.evidence_planning_suite
           python -OB -m unittest ai_trust_enablement.evidence_planning_suite
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/IEL-Information-Entropy-Ledger
+          ref: 7fea6042d904d4dd34b25fae0672cb633c47b740
+          path: current-iel
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 836b3e3b48605492ac3c52ea80b1e18ba8af4a9b
+          path: pinned-rkf
+          persist-credentials: false
+      - env:
+          AI_TRUST_ADAPTIVE_IEL_ROOT: ${{ github.workspace }}/current-iel
+          AI_TRUST_RKF_ROOT: ${{ github.workspace }}/pinned-rkf
+        run: |
+          python -B -m unittest ai_trust_enablement.evidence_planning_suite
+          python -OB -m unittest ai_trust_enablement.evidence_planning_suite
